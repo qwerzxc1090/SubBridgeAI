@@ -1,10 +1,10 @@
 # SubBridgeAI user guide
 
-[Home](../README.md) · [한국어](ko.md) · **v0.1.0-beta.6** · 2026-12-29
+[Home](../README.md) · [한국어](ko.md) · **v0.1.0-beta.7** · 2026-12-29
 
 [Download](#download) · [Work offline](#work-offline) · [API keys](#api-keys) · [Models](#models) · [Translation modes](#translation-modes) · [Glossary](#glossary) · [Review and save](#review-and-save) · [Costs](#costs-and-privacy) · [FAQ](#faq)
 
-This guide covers the **current beta.6 download**. The separate [development section](#development) explains Claude setup and migration from Argon.
+**Claude is available in this download.** [Set up a Claude key](#set-up-a-claude-key) · [Compare 15 models](#choosing-a-model) · [Combine models across stages](#combine-models-across-stages) · [Update](#update)
 
 ## Download
 
@@ -12,21 +12,21 @@ SubBridgeAI is a free Windows 10/11 x64 subtitle editor with a Korean interface.
 
 | File | How to use it |
 | --- | --- |
-| [Portable ZIP · recommended](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.6/SubBridgeAI-v0.1.0-beta.6-windows-x64.zip) | Right-click → **Extract All** → run the EXE. Includes both manuals, license, terms, privacy, security and third-party notices. |
-| [Standalone EXE](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.6/SubBridgeAI-v0.1.0-beta.6-windows-x64.exe) | Save it in a folder of your choice. Verify the file, then double-click it. |
-| [Manuals only](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.6/SubBridgeAI-v0.1.0-beta.6-user-guides-ko-en.zip) | Extract and open `readme_en.txt` or `readme.txt`. No app included. |
+| [Portable ZIP · recommended](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.7/SubBridgeAI-v0.1.0-beta.7-windows-x64.zip) | Right-click → **Extract All** → run the EXE. Includes both manuals, license, terms, privacy, security and third-party notices. |
+| [Standalone EXE](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.7/SubBridgeAI-v0.1.0-beta.7-windows-x64.exe) | Save it in a folder of your choice. Verify the file, then double-click it. |
+| [Manuals only](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.7/SubBridgeAI-v0.1.0-beta.7-user-guides-ko-en.zip) | Extract and open `readme_en.txt` or `readme.txt`. No app included. |
 
-On the [release page](https://github.com/qwerzxc1090/SubBridgeAI/releases/tag/v0.1.0-beta.6), expand **Assets**. Files ending in `.sha256` are checksums. **Source code** and **Code → Download ZIP** contain public documentation only. The app is proprietary [freeware](../LICENSE).
+On the [release page](https://github.com/qwerzxc1090/SubBridgeAI/releases/tag/v0.1.0-beta.7), expand **Assets**. Files ending in `.sha256` are checksums. **Source code** and **Code → Download ZIP** contain public documentation only. The app is proprietary [freeware](../LICENSE).
 
 ### Verify your file
 
-1. Open the matching checksum for the [portable ZIP](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.6/SubBridgeAI-v0.1.0-beta.6-windows-x64.zip.sha256), [EXE](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.6/SubBridgeAI-v0.1.0-beta.6-windows-x64.exe.sha256) or [manuals](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.6/SubBridgeAI-v0.1.0-beta.6-user-guides-ko-en.zip.sha256).
+1. Open the matching checksum for the [portable ZIP](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.7/SubBridgeAI-v0.1.0-beta.7-windows-x64.zip.sha256), [EXE](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.7/SubBridgeAI-v0.1.0-beta.7-windows-x64.exe.sha256) or [manuals](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.7/SubBridgeAI-v0.1.0-beta.7-user-guides-ko-en.zip.sha256).
 2. Open PowerShell in the download folder. Run **only the line for your file**. Adjust the name if your browser renamed it.
 
 ```powershell
-Get-FileHash ".\SubBridgeAI-v0.1.0-beta.6-windows-x64.zip" -Algorithm SHA256
-Get-FileHash ".\SubBridgeAI-v0.1.0-beta.6-windows-x64.exe" -Algorithm SHA256
-Get-FileHash ".\SubBridgeAI-v0.1.0-beta.6-user-guides-ko-en.zip" -Algorithm SHA256
+Get-FileHash ".\SubBridgeAI-v0.1.0-beta.7-windows-x64.zip" -Algorithm SHA256
+Get-FileHash ".\SubBridgeAI-v0.1.0-beta.7-windows-x64.exe" -Algorithm SHA256
+Get-FileHash ".\SubBridgeAI-v0.1.0-beta.7-user-guides-ko-en.zip" -Algorithm SHA256
 ```
 
 3. Compare all 64 characters of **Hash** with the first 64 characters in the matching checksum file. Check a ZIP before extracting it. If they differ, stop and download again from the official release.
@@ -71,6 +71,8 @@ Open the SRT with **파일 열기**, then the TXT with **번역 TXT 열기**. Ch
 
 ![SubBridgeAI with sample data. Timecodes are on the left, Korean source in the middle and sample Russian translations on the right.](images/main.png)
 
+*Screenshots use sample subtitles and simulated responses. The text and timings do not measure API quality or speed.*
+
 ## API keys
 
 **Only AI translation requires a key.** Start with one provider. Keep keys out of posts, chat and screenshots.
@@ -87,9 +89,24 @@ Open the SRT with **파일 열기**, then the TXT with **번역 TXT 열기**. Ch
 2. Choose **Create new secret key** and copy the key when it appears. You can only see the full secret at creation.
 3. Paste it into **F2 → 보안 → ChatGPT API 키**. This field takes an OpenAI API key. [OpenAI key guide](https://help.openai.com/en/articles/4936850-where-do-i-find-my-openai-api-key)
 
+### Set up a Claude key
+
+1. Sign in to the [Anthropic Console](https://platform.claude.com/keys/api-keys). **F2 → 보안 → Claude API 키 → 키 발급** opens the same page.
+2. Choose **Create key**. If asked how to connect, choose **Somewhere else**. Name the key, set an expiration and select yourself (you) under **Linked account**.
+3. Select **one workspace** under **Scope**. The app does not support organization-wide keys. If the button is disabled, check your role with the administrator. [Key creation guide](https://platform.claude.com/docs/en/get-api-key)
+4. Copy the full key when it appears. It is shown only once. Paste it into **Claude API 키**, select **키 유지** (retention) and click **확인** (OK). Use **숨기기** (Hide) before sharing your screen.
+5. Review [usage](https://platform.claude.com/spending/api-usage), [billing and credits](https://platform.claude.com/spending/billing) and [prices](https://platform.claude.com/docs/en/about-claude/pricing). The API may incur charges. Read each provider's first-use notice and proceed only if you agree to the transfer.
+
+<details>
+<summary>See the three key fields in F2 Security</summary>
+
+![F2 Security tab showing three empty fields, retention choices and buttons for obtaining and deleting keys](images/dev-security.png)
+
+</details>
+
 ### Save or remove a key
 
-Under **키 유지** (Key retention), try **이번 실행 동안만** (This session) and click **확인** (OK). **1회 사용 후 삭제** clears the key after one job, including all its stages and retries. **시간제한** postpones expiry during an active job. **이 PC에 암호화 저장** stores an encrypted key for the current Windows account.
+Manage each provider’s key separately. Under **키 유지** (Key retention), try **이번 실행 동안만** (This session) and click **확인** (OK). **1회 사용 후 삭제** clears the key after one job, including all its stages and retries. **시간제한** postpones expiry during an active job. **이 PC에 암호화 저장** uses Windows DPAPI to encrypt the key for the current Windows account.
 
 To delete keys, use the provider's delete button or **모든 API 키 삭제** (Delete all keys), then confirm the settings. Revoke a leaked key at the provider immediately and replace it.
 
@@ -99,14 +116,34 @@ To delete keys, use the provider's delete button or **모든 API 키 삭제** (D
 2. In **모델 노출 → 추천** (Visibility → Recommended), choose a model your account can access. Start with one main model for all stages.
 3. Choose **전체** (All) or **사용자 정의** (Custom) to change the list. You can also edit it in **F2 → 모델** (Models).
 
-| Provider | Recommended list in the app |
-| --- | --- |
-| Gemini | 4 Hydrogen (initial selection), 4 Neon, 3.5 Flash-Lite |
-| OpenAI | GPT-6.2 Sol, GPT-6.1 Terra, GPT-6 Luna |
+### Choosing a model
 
-Try Gemini 3.5 Flash-Lite or GPT-6 Luna on a short draft, then compare the result and cost. The list shows names included in the app. Access and pricing depend on your project and provider.
+A new profile starts with **Gemini 4 Hydrogen**. Existing profiles keep their saved main model, with the Argon change below. Use **F2 → 모델** to switch between Recommended (9), All (15) and Custom.
 
-**Gemini 4 Argon** is still listed in beta.6. Under [Google's policy](https://aistudio.google.com/docs/models/gemini-4-argon), new projects cannot call it as of December 15, 2026. Existing projects route to [Carbon at Carbon rates](https://aistudio.google.com/docs/pricing#gemini-4-carbon). Carbon has no free tier and thinking tokens are billed. Choose an available model yourself under **전체** in beta.6. [Deprecation notice](https://aistudio.google.com/docs/deprecations)
+| Provider | Three recommended models | Additional choices in All |
+| --- | --- | --- |
+| Gemini | Gemini 4 Hydrogen, Gemini 4 Neon, Gemini 3.5 Flash-Lite | Gemini 4 Carbon, Gemini 3.8 Flash, Gemini 3.1 Pro Preview |
+| OpenAI | GPT-6.2 Sol, GPT-6.1 Terra, GPT-6 Luna | GPT-6.3 Astra, GPT-6.2 Astra, GPT-6 Sol |
+| Anthropic | Claude Sonnet 5.6, Claude Opus 5.6, Claude Haiku 5.5 | None |
+
+- **Claude Sonnet 5.6** (`claude-sonnet-5-6`) for everyday dialogue and accuracy checks.
+- **Claude Opus 5.6** (`claude-opus-5-6`) for specialist terminology and detailed subtitle review.
+- **Claude Haiku 5.5** (`claude-haiku-5-5`) for quick drafts and bulk translation.
+
+The app uses `low` effort for all three Claude models. Hover over **?** beside the target language for details. Access depends on your account and workspace. [Anthropic model list](https://platform.claude.com/docs/en/models/overview)
+
+**If you used Gemini 4 Argon** · Under [Google’s policy](https://aistudio.google.com/docs/models/gemini-4-argon), new projects cannot call Argon as of December 15, 2026. Existing requests route to Carbon. [Carbon has no free tier and thinking tokens are billed.](https://aistudio.google.com/docs/pricing#gemini-4-carbon) [Deprecation notice](https://aistudio.google.com/docs/deprecations)
+
+Beta.7 replaces `gemini-4-argon` with `gemini-4-carbon` in saved main, custom and per-stage choices. It removes duplicates and notifies affected users once. Past translations and statistics keep their original names. **Check the actual model and price for each stage before translating.**
+
+<details>
+<summary>See the main window with Claude selected and the F2 model list</summary>
+
+![Main window with Claude Sonnet 5.6 selected and sample subtitles](images/dev-main.png)
+
+![Custom list in F2 with six Gemini, six GPT and three Claude choices](images/dev-models.png)
+
+</details>
 
 ## Translation modes
 
@@ -116,13 +153,31 @@ Try Gemini 3.5 Flash-Lite or GPT-6 Luna on a short draft, then compare the resul
 | 정밀 번역 · Precise **(default)** | Two passes add a check for meaning, omissions, numbers and grammar. |
 | 최고 품질 · Highest quality | Three passes include a final edit for dialogue, punctuation and length. |
 
-In **F2 → 번역 단계** (Translation stages), enable **단계별 AI 모델 직접 지정** to assign each stage a model. **메인 모델 사용** follows changes to the main model. Mixing providers requires both keys and consent for each provider.
+By default all stages use the main model. In **F2 → 번역 단계** (Translation stages), enable **단계별 AI 모델 직접 지정** to choose a model for each stage. **메인 모델 사용** follows changes to the main model.
 
-![Example settings with the main model for stages one and three and a separate model for stage two.](images/stages.png)
+![Claude settings with the main model Sonnet 5.6 for translation, Sonnet 5.6 for review and Opus 5.6 for editing.](images/stages.png)
 
 - To try a **range**, turn off **모두 번역** (Translate all). Enter subtitle numbers such as `1-3` or `1,3,5` under **번역 범위** (Range). Select at most 50 subtitles at once.
 - For **the rest of the file**, enable **모두 번역** and enter one starting number. Repeating a range can incur more charges.
 - Check **프롬프트 미리보기** (Prompt preview) for instructions and terms. Press **AI 번역** or Ctrl+Enter, review the data transfer notice and continue if you agree. A request already sent may finish even after you stop the job.
+
+### Combine models across stages
+
+To try the combinations below, open **F2 → 번역 단계**, choose **최고 품질** (three stages) and enable **단계별 AI 모델 직접 지정**. Check the **실제 사용 모델** (actual model) column and press **확인**.
+
+| Example | 1. Translation | 2. Accuracy review | 3. Subtitle editing |
+| --- | --- | --- | --- |
+| A · Claude only | Claude Sonnet 5.6 | Claude Sonnet 5.6 | Claude Opus 5.6 |
+| B · GPT and Claude | GPT-6.2 Sol | Claude Sonnet 5.6 | GPT-6.3 Astra |
+| C · Gemini and Claude | Gemini 4 Hydrogen | Claude Sonnet 5.6 | Claude Opus 5.6 |
+
+![Three-provider example with GPT-6.2 Sol translating, Claude Sonnet 5.6 reviewing and Gemini 4 Hydrogen editing](images/dev-mixed.png)
+
+- The example above needs a key and transfer consent for each of the three providers. Two-stage mode skips providers used only in stage three. Turn off per-stage selection to use the main model throughout.
+- Check models and terms in **프롬프트 미리보기** (prompt preview). Later providers may receive surrounding subtitles, earlier translations and review findings. Opus 5.6 requires 30-day retention unless your organization qualifies for zero data retention. [Data retention](https://platform.claude.com/docs/en/manage-claude/api-and-data-retention)
+- **미해결 용어집 오류 자동 재검수** checks only affected cues once more at most, using the last active model. This can add time and cost.
+- The app does not switch models on failure. Check credentials and credits for authentication or billing errors. Retries are limited for rate limits, overload and timeouts. The app rejects output cut short by the token limit. Try a smaller range. [Official error guide](https://platform.claude.com/docs/en/api/errors)
+- If review fails, the last valid result stays in place. Right-click the row, select **단계별 번역 결과 보기** (Compare stages) and choose **적용** (Apply) to restore a version.
 
 ## Glossary
 
@@ -146,22 +201,32 @@ Select several terms with Ctrl or Shift and use **개별 강도** below the list
 3. Double-click translations to make corrections. Fill every translation cell, then click **병합하기** (Merge) or press Ctrl+S in the main window to save under a new name. The SRT contains the current translation and original timing, without stage history.
 4. Save before opening another source and check that the associated TXT belongs to the new file.
 
+<details>
+<summary>See per-stage results and restore buttons</summary>
+
+![Compare and apply a Sonnet translation and review or an Opus edit for one sample cue](images/dev-compare.png)
+
+</details>
+
 ## Costs and privacy
 
 The program is free. [OpenAI bills API usage separately from ChatGPT](https://help.openai.com/en/articles/9039756-managing-billing-for-chatgpt-and-the-api-platform). Cost depends on the model, input, output, stages, glossary review and retries. One stage can involve several requests.
 
 - **Gemini** · [Usage](https://aistudio.google.com/usage) · [Billing](https://aistudio.google.com/billing) · [Prices](https://aistudio.google.com/docs/pricing) · [Billing guide](https://aistudio.google.com/docs/billing)
 - **OpenAI** · [Usage](https://platform.openai.com/usage) · [Billing](https://platform.openai.com/settings/organization/billing/overview) · [Prices](https://developers.openai.com/api/docs/pricing) · [Permissions and reporting delays](https://help.openai.com/en/articles/10478918-reviewing-api-usage-and-costs)
+- **Claude** · [Usage](https://platform.claude.com/spending/api-usage) · [Billing and credits](https://platform.claude.com/spending/billing) · [Prices](https://platform.claude.com/docs/en/about-claude/pricing) · [Retention policy](https://platform.claude.com/docs/en/manage-claude/api-and-data-retention)
 
 Check the correct organization, project and date range. AI requests may include instructions, related terms, up to five source subtitles on either side of the selection, previous translations and review findings. A later provider can receive another provider's output. Only send material you are authorized to share. [Privacy notice](../PRIVACY.md)
 
 ## Update
 
-There is no automatic updater. Save and close the app. Choose the new file from [Releases](https://github.com/qwerzxc1090/SubBridgeAI/releases), [verify it](#verify-your-file) and run it from a fresh folder. Settings and glossary remain under `%LOCALAPPDATA%\안김 소프트\SubBridgeAI` for the same Windows user. Export your glossary and check compatibility before reverting to [beta.5](https://github.com/qwerzxc1090/SubBridgeAI/releases/tag/v0.1.0-beta.5).
+There is no automatic updater. Save and close the app. Choose the new file from [Releases](https://github.com/qwerzxc1090/SubBridgeAI/releases), [verify it](#verify-your-file) and run it from a fresh folder. Settings and glossary remain under `%LOCALAPPDATA%\안김 소프트\SubBridgeAI` for the same Windows user. Export your glossary and check compatibility before reverting to [v0.1.0-beta.6](https://github.com/qwerzxc1090/SubBridgeAI/releases/tag/v0.1.0-beta.6).
 
 ## FAQ
 
-**Where is Claude?** The download supports Gemini and GPT. Claude is in the [development version](#development) and planned for the next public update.
+**Where is Claude?** Check for `0.1.0-beta.7` in the window title. If you have beta.6 or earlier, [update the app](#update). Load an SRT, select **모델 노출 → 전체** (All) and look for Claude. [Add your key in F2 Security](#set-up-a-claude-key) before translating.
+
+**Do I need three keys for Claude?** One Claude key is enough. Choose Claude as the main model and turn off per-stage selection. If you assign models by stage, check the **실제 사용 모델** (actual model) for every active stage.
 
 **Can I use the app without a key?** Yes. [Try opening and saving two cues](#work-offline). AI translation needs a key for each provider you use.
 
@@ -183,77 +248,6 @@ Use short invented examples. Keep keys, logs, settings and private subtitles out
 
 ## Development
 
-**v0.1.0-beta.7-dev · planned for the next public update**
-
-The beta.6 download has no Claude field or automatic Argon migration. These screenshots show the development version with sample subtitles and simulated replies. The text and timings do not measure API quality or speed.
-
-### Choosing a model
-
-A new profile starts with **Gemini 4 Hydrogen**. Existing profiles keep their saved main model, with the Argon change below. Use **F2 → 모델** to switch between Recommended (9), All (15) and Custom.
-
-| Provider | Three recommended models | Additional choices in All |
-| --- | --- | --- |
-| Gemini | Gemini 4 Hydrogen, Gemini 4 Neon, Gemini 3.5 Flash-Lite | Gemini 4 Carbon, Gemini 3.8 Flash, Gemini 3.1 Pro Preview |
-| OpenAI | GPT-6.2 Sol, GPT-6.1 Terra, GPT-6 Luna | GPT-6.3 Astra, GPT-6.2 Astra, GPT-6 Sol |
-| Anthropic | Claude Sonnet 5.6, Claude Opus 5.6, Claude Haiku 5.5 | None |
-
-- **Claude Sonnet 5.6** (`claude-sonnet-5-6`) for everyday dialogue and accuracy checks.
-- **Claude Opus 5.6** (`claude-opus-5-6`) for specialist terminology and detailed subtitle review.
-- **Claude Haiku 5.5** (`claude-haiku-5-5`) for quick drafts and bulk translation.
-
-The app uses `low` effort for all three Claude models. Hover over **?** beside the target language for details. Access depends on your account and workspace. [Anthropic model list](https://platform.claude.com/docs/en/models/overview)
-
-**If you used Argon**, the app replaces `gemini-4-argon` with `gemini-4-carbon` in main, custom and all three stage selections. It removes duplicates and notifies affected users once. Translation history and past statistics keep their original model names. [Carbon has no free tier and thinking tokens are billed.](https://aistudio.google.com/docs/pricing#gemini-4-carbon) Check each active stage before translating.
-
-<details>
-<summary>See the development window and F2 model list</summary>
-
-![Main window with Claude Sonnet 5.6 selected and sample subtitles](images/dev-main.png)
-
-![Custom list in F2 with six Gemini, six GPT and three Claude choices](images/dev-models.png)
-
-</details>
-
-### Set up a Claude key
-
-1. Sign in to the [Anthropic Console](https://platform.claude.com/keys/api-keys). **F2 → 보안 → Claude API 키 → 키 발급** opens the same page.
-2. Choose **Create key**. If asked how to connect, choose **Somewhere else**. Name the key, set an expiration and select yourself (you) under **Linked account**.
-3. Select **one workspace** under **Scope**. The app does not support organization-wide keys. If the button is disabled, check your role with the administrator. [Key creation guide](https://platform.claude.com/docs/en/get-api-key)
-4. Copy the full key when it appears. It is shown only once. Paste it into **Claude API 키**, select **키 유지** (retention) and click **확인** (OK). Use **숨기기** (Hide) before sharing your screen.
-5. Review [usage](https://platform.claude.com/spending/api-usage), [billing and credits](https://platform.claude.com/spending/billing) and [prices](https://platform.claude.com/docs/en/about-claude/pricing). The API may incur charges. Read each provider's first-use notice and proceed only if you agree to the transfer.
-
-Manage each key separately. **1회 사용 후 삭제** covers the entire job including reviews and retries. You can also choose **이번 실행 동안만** (this session) or **시간제한** (timed). If a key expires mid-job, it is cleared when the job ends. Only **이 PC에 암호화 저장** persists keys with Windows DPAPI. Remove one key or all keys and press OK. Revoke exposed keys in the provider console as well.
-
-<details>
-<summary>See the three key fields in F2 Security</summary>
-
-![Development Security tab showing three empty fields, retention choices and issue and delete buttons](images/dev-security.png)
-
-</details>
-
-### Combine models across stages
-
-Start with one main model. To try the combinations below, open **F2 → 번역 단계**, choose **최고 품질** (three stages) and enable **단계별 AI 모델 직접 지정**. Check the **실제 사용 모델** (actual model) column and press **확인**.
-
-| Example | 1. Translation | 2. Accuracy review | 3. Subtitle editing |
-| --- | --- | --- | --- |
-| A · Claude only | Claude Sonnet 5.6 | Claude Sonnet 5.6 | Claude Opus 5.6 |
-| B · GPT and Claude | GPT-6.2 Sol | Claude Sonnet 5.6 | GPT-6.3 Astra |
-| C · Gemini and Claude | Gemini 4 Hydrogen | Claude Sonnet 5.6 | Claude Opus 5.6 |
-
-![Three-provider example with GPT-6.2 Sol translating, Claude Sonnet 5.6 reviewing and Gemini 4 Hydrogen editing](images/dev-mixed.png)
-
-- The screenshot uses three providers, so it needs three keys. Two-stage mode skips providers used only in stage three. Turn off per-stage selection to use the main model throughout.
-- Check models and terms in **프롬프트 미리보기** (prompt preview). Later providers may receive surrounding subtitles, earlier translations and review findings. Opus 5.6 requires 30-day retention unless your organization qualifies for zero data retention. [Data retention](https://platform.claude.com/docs/en/manage-claude/api-and-data-retention)
-- **미해결 용어집 오류 자동 재검수** checks only affected cues once more at most, using the last active model. This can add time and cost.
-- The app does not switch models on failure. Check credentials and credits for authentication or billing errors. Retries are limited for rate limits, overload and timeouts. The app rejects output cut short by the token limit. Try a smaller range. [Official error guide](https://platform.claude.com/docs/en/api/errors)
-- If review fails, the last valid result stays in place. Right-click the row, select **단계별 번역 결과 보기** (Compare stages) and choose **적용** (Apply) to restore a version.
-
-<details>
-<summary>See per-stage results and restore buttons</summary>
-
-![Compare and apply a Sonnet translation and review or an Opus edit for one sample cue](images/dev-compare.png)
-
-</details>
+The features previously previewed here, including Claude and automatic Argon migration, shipped in [v0.1.0-beta.7](https://github.com/qwerzxc1090/SubBridgeAI/releases/tag/v0.1.0-beta.7). [Key setup](#set-up-a-claude-key) · [Model combinations](#combine-models-across-stages)
 
 [Current download](#download) · [Practice without a key](#work-offline) · [FAQ](#faq)

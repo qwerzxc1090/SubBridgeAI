@@ -1,25 +1,18 @@
 SubBridgeAI 사용자 설명서 — 한국어
-공개 베타 v0.1.0-beta.6 | 2026-12-29 | 안김 소프트
+공개 베타 v0.1.0-beta.7 | 2026-12-29 | 안김 소프트
 English: readme_en.txt
 그림과 FAQ가 있는 웹 설명서  https://github.com/qwerzxc1090/SubBridgeAI/blob/main/guide/ko.md
 
-다음 공개 업데이트에 포함할 개발 기능 (v0.1.0-beta.7-dev)
-- 현재 다운로드는 v0.1.0-beta.6입니다. 공개 EXE는 Gemini와 GPT를 지원합니다.
-- 개발판에서 Claude Sonnet 5.6, Claude Opus 5.6, Claude Haiku 5.5를 추가했습니다.
-  세 공급자의 모델을 단계마다 직접 고를 수 있습니다. 자세한 방법은 아래 개발판 안내를 참고하세요.
-- 개발판에서는 Argon을 목록에서 빼고 기존 선택을 유료 Gemini 4 Carbon으로 이전합니다.
-  공개 EXE에는 Claude 메뉴와 자동 이전이 없습니다.
-https://github.com/qwerzxc1090/SubBridgeAI/blob/main/guide/ko.md#개발판
-
-개발판에서만 가능한 설정
-[Anthropic 콘솔] https://platform.claude.com/keys/api-keys 에서 사용할 워크스페이스 한 곳의 키를
-발급받고 [F2 → 보안 → Claude API 키]에 입력합니다. AI 번역에는 별도 비용이 들 수 있습니다.
-메인 모델 하나로 시작하고, 조합하려면 [F2 → 번역 단계 → 단계별 AI 모델 직접 지정]을
-켜세요. 예를 들어 GPT-6.2 Sol → Claude Sonnet 5.6 → Gemini 4 Hydrogen을 선택합니다.
-활성 단계에서 사용하는 공급자의 키와 전송 동의만 필요합니다. 다음 공급자는 앞 단계의
-번역도 받습니다. 아래 1~12절은 현재 공개판 v0.1.0-beta.6 사용법입니다.
-
 이번 버전의 주요 변경 사항
+- Claude Sonnet 5.6, Claude Opus 5.6, Claude Haiku 5.5를 추가했습니다.
+  [F2 → 보안]에서 Claude 키를 등록합니다. 발급은 3절, 모델 조합은 6절을 보세요.
+- 기본은 메인 모델 하나입니다. 단계별로 직접 지정하면 Gemini·GPT·Claude를
+  조합할 수 있습니다. 선택한 공급자별로 키와 전송 동의가 필요합니다.
+- Gemini 4 Argon 선택은 유료 전용 Carbon으로 이전합니다. 전송 전에 요금을 확인하세요.
+- 업데이트할 때는 기존 작업을 저장하고 앱을 닫은 뒤 새 폴더에서 실행하세요.
+  같은 Windows 사용자 계정의 설정과 용어집을 이어서 사용합니다.
+
+번역과 검수
 - 1~3단계 번역을 선택합니다. 기본값은 2단계 정밀 번역입니다.
 - 이전에는 용어집 전체를 번역 지시에 넣었습니다. 이제 자막별로 용어를 찾고
   번역 후 표기를 검사합니다. F2에서 자동 재검수를 켜면 표준·엄격 용어 확인이
@@ -30,8 +23,8 @@ https://github.com/qwerzxc1090/SubBridgeAI/blob/main/guide/ko.md#개발판
 1. 프로그램 소개
 
 SubBridgeAI는 SRT 자막의 원문과 번역문을 비교·편집하고, 원본 타임코드에
-번역문을 결합해 새 SRT를 만드는 Windows 프로그램입니다. Gemini 또는
-OpenAI의 API 키를 직접 입력하면 앱 안에서 AI 번역을 사용할 수 있습니다.
+번역문을 결합해 새 SRT를 만드는 Windows 프로그램입니다. Gemini, GPT 또는
+Claude용 API 키를 직접 입력하면 앱 안에서 AI 번역을 사용할 수 있습니다.
 AI 없이 SRT/TXT 열기, 편집, 추출, 병합 기능도 사용할 수 있습니다.
 
 키 없이 저장 연습
@@ -76,7 +69,7 @@ Yes, please.
 3. 처음 실행할 때
 
 앱의 이용약관 안내를 확인합니다. AI 번역을 사용할 경우 F2 또는 상단의
-[설정]을 눌러 [보안] 탭에서 본인의 Gemini/OpenAI API 키를 입력합니다.
+[설정]을 눌러 [보안] 탭에서 사용할 공급자의 API 키를 입력합니다.
 번역을 시작할 때 표시되는 외부 API 전송 안내도 확인하세요.
 
 배포본에는 제작자의 공용 API 키가 들어 있지 않습니다. API 키 발급, 사용료,
@@ -86,10 +79,28 @@ Gemini 키는 [Gemini API 키]에, OpenAI 키는 [ChatGPT API 키]에 입력합�
 사용량 확인  https://aistudio.google.com/usage 또는 https://platform.openai.com/usage
 ChatGPT 구독과 OpenAI API 청구는 별개입니다.
 
-앱에 남아 있는 Gemini 4 Argon은 2026-12-15부터 새 프로젝트에서 호출할 수
-없으며 기존 프로젝트 요청은 Carbon으로 연결됩니다. 요금과 모델을 확인하세요.
-https://aistudio.google.com/docs/models/gemini-4-argon
-Carbon은 유료 전용이며 추론 토큰도 과금됩니다.  https://aistudio.google.com/docs/pricing#gemini-4-carbon
+Claude 키 발급과 등록
+① [F2 → 보안 → Claude API 키 → 키 발급]에서 Anthropic 콘솔에 로그인하세요.
+   https://platform.claude.com/keys/api-keys
+② [Create key]를 누릅니다. 연결 방법을 물으면 [Somewhere else]를 선택합니다.
+   이름과 만료일을 지정하고 Linked account에서 본인(you)을 고릅니다.
+   Scope에서 사용할 워크스페이스 한 곳을 선택하세요. 조직 전체 키는 지원하지 않습니다.
+③ 생성 직후 한 번만 보이는 키를 [Claude API 키]에 붙여넣습니다. 키 유지를 정하고
+   [확인]을 누릅니다. [표시]로 확인했다면 [숨기기]를 누르세요. 첫 전송 전에
+   공급자별 안내를 확인합니다. 키를 게시글, 자막, 로그나 화면에 담지 마세요.
+④ API 요금과 잔액, 워크스페이스의 모델 사용 권한을 확인하세요.
+   발급 안내  https://platform.claude.com/docs/en/get-api-key
+   사용량     https://platform.claude.com/spending/api-usage
+   결제       https://platform.claude.com/spending/billing
+   요금표     https://platform.claude.com/docs/en/about-claude/pricing
+
+Gemini 4 Argon 변경
+2026-12-15부터 신규 프로젝트는 Argon을 호출할 수 없고 기존 프로젝트의 요청은
+Carbon 요금으로 Carbon에 연결됩니다. Carbon은 무료 등급이 없고 추론 토큰도
+과금됩니다. 이 버전은 기존 메인·사용자 정의·단계별 선택을 Carbon으로 바꾸고
+중복을 제거합니다. 해당 사용자에게 한 번 안내하며 과거 이력과 통계는 유지합니다.
+   https://aistudio.google.com/docs/models/gemini-4-argon
+   https://aistudio.google.com/docs/pricing#gemini-4-carbon
 
 키 유지 방식은 다음 중 선택할 수 있습니다.
 - 1회 사용 후 삭제: 한 번의 번역 작업이 끝나면 메모리에서 제거합니다.
@@ -140,9 +151,10 @@ Carbon은 유료 전용이며 추론 토큰도 과금됩니다.  https://aistudi
 
 6. 모델·언어·용어집
 
-Gemini: Gemini 4 Hydrogen, Gemini 4 Neon, Gemini 4 Carbon, Gemini 4 Argon,
+Gemini: Gemini 4 Hydrogen, Gemini 4 Neon, Gemini 4 Carbon,
 Gemini 3.8 Flash, Gemini 3.5 Flash-Lite, Gemini 3.1 Pro Preview
 GPT: GPT-6.2 Sol, GPT-6.3 Astra, GPT-6.2 Astra, GPT-6.1 Terra, GPT-6 Sol, GPT-6 Luna
+Claude: Claude Sonnet 5.6, Claude Opus 5.6, Claude Haiku 5.5
 
 모델 목록에 있어도 계정·지역·요금제·공급자 정책에 따라 사용할 수 없을 수
 있습니다. 번역 언어는 선택한 모델에 맞춰 최대 10개가 표시되며 한국어,
@@ -150,9 +162,14 @@ GPT: GPT-6.2 Sol, GPT-6.3 Astra, GPT-6.2 Astra, GPT-6.1 Terra, GPT-6 Sol, GPT-6 
 AI 번역 대상 언어는 실제 번역 언어를 지정합니다.
 
 모델 목록 아래 [모델 노출]에서 추천(기본값), 전체, 사용자 정의를 선택합니다.
-추천은 Gemini와 GPT에서 각각 3개를 표시합니다. GPT 추천은 6.2 Sol, 6.1 Terra,
+추천은 세 공급자에서 각 3개씩 총 9개입니다. GPT 추천은 6.2 Sol, 6.1 Terra,
 6 Luna입니다. Gemini 추천은 4 Hydrogen, 4 Neon, 3.5 Flash-Lite입니다.
-전체는 앱에 등록된 모든 모델을 표시합니다.
+Claude는 다음 세 모델을 모두 추천 목록에 표시합니다.
+- Claude Sonnet 5.6 (claude-sonnet-5-6)  일반 번역과 정확성 검수
+- Claude Opus 5.6 (claude-opus-5-6)      전문 감수와 정밀 번역
+- Claude Haiku 5.5 (claude-haiku-5-5)    빠른 초벌과 대량 처리
+Claude 추론 노력은 낮음(low)으로 고정합니다. 추론도 출력 한도에 포함됩니다.
+전체는 앱에 등록된 15개 모델을 표시합니다.
 사용자 정의에서는 [모델 선택…]을 눌러 원하는 모델을 최소 1개 선택하고 적용하세요.
 노출 방식과 사용자 정의 목록은 다음 실행에도 유지됩니다. 선택 중인 모델이 숨겨지면
 같은 카테고리의 첫 표시 모델로 전환하며, 해당 카테고리가 없으면 목록 첫 모델을 선택합니다.
@@ -169,6 +186,14 @@ F2 설정의 [모델] 탭에서도 노출 방식과 사용자 정의 목록을 �
 바꾸면 [메인 모델 사용]으로 둔 단계만 바뀝니다. 모델 표시 목록에서 기존 메인 모델을
 제외하면 새 메인 모델로 전송하기 전에 확인을 요청합니다. 직접 지정한 모델을 쓰려면
 해당 공급자의 키와 전송 동의가 필요합니다. 일회용 키는 전체 작업이 끝나면 지웁니다.
+활성 단계에 필요한 키를 시작 전에 모두 확인합니다. 실패 시 다른 모델로 바꾸지 않습니다.
+
+[최고 품질] 3단계 예시 (번역 → 정확성 검수 → 전문 자막 감수)
+A   Claude Sonnet 5.6  → Claude Sonnet 5.6 → Claude Opus 5.6
+B   GPT-6.2 Sol        → Claude Sonnet 5.6 → GPT-6.3 Astra
+C   Gemini 4 Hydrogen  → Claude Sonnet 5.6 → Claude Opus 5.6
+직접 지정을 끄면 다시 메인 모델만 사용합니다. [프롬프트 미리보기]에서
+단계별 모델을 확인하세요. 검수나 감수가 실패해도 직전 정상 번역은 남습니다.
 
 용어집
 F3에서 대상 언어와 템플릿을 고릅니다. 원본과 번역을 입력하고 [추가/수정]을 누릅니다.
@@ -228,9 +253,11 @@ EXE만 복사하면 이전 PC의 설정과 키는 따라가지 않습니다. 앱
 폴더를 삭제하면 로컬 데이터가 제거됩니다. 필요한 설정과 용어집은 먼저
 본인이 관리하는 안전한 위치에 백업하세요.
 
-AI 번역 시 단계에 지정한 Google 또는 OpenAI에 자막과 지시문, 대상 언어, 관련 용어가
+AI 번역 시 단계에 지정한 Google, OpenAI 또는 Anthropic에 자막과 지시문, 대상 언어, 관련 용어가
 전송됩니다. 선택 범위 밖의 앞뒤 원문 각 최대 5개와 앞선 번역, 다른 모델에서 생성한
 이전 단계 결과 및 검수 항목도 포함될 수 있습니다. 전송 권한이 있는 자료만 사용하세요.
+Claude Opus 5.6은 보관 면제 자격이 있는 조직을 제외하고 30일 보관이 필요합니다.
+https://platform.claude.com/docs/en/manage-claude/api-and-data-retention
 앱은 피드백이나 사용 기록을 제작자에게 자동 전송하지 않습니다.
 공급자의 처리 정책과 자세한 내용은 함께 제공한 PRIVACY.md를 확인하세요.
 
@@ -246,6 +273,11 @@ AI 번역 시 단계에 지정한 Google 또는 OpenAI에 자막과 지시문, �
 현재 설정을 백업하고, 이전 버전과의 설정 호환성을 확인하세요.
 
 11. 문제가 생겼을 때
+
+- Claude 키 입력 칸이 없다면 앱 버전을 확인하세요. beta.6에는 없습니다.
+- Claude 인증·결제 오류는 자동으로 반복하지 않습니다. 키와 워크스페이스,
+  API 크레딧과 지출 한도를 확인하세요. 과부하나 시간 초과는 제한적으로 재시도합니다.
+- 출력 한도에 걸린 응답은 적용하지 않습니다. 범위를 줄여 다시 시도하세요.
 
 - 모델 사용 불가/403: 해당 공급자의 키, 모델 접근 권한과 결제 설정을 확인.
 - 429/할당량 초과: 공급자 콘솔에서 속도 제한, 사용량과 잔액을 확인.

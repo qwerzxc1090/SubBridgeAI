@@ -4,25 +4,26 @@
 
 | 버전 / Version | 주요 변경 / Highlights |
 | --- | --- |
-| **[v0.1.0-beta.6](https://github.com/qwerzxc1090/SubBridgeAI/releases/tag/v0.1.0-beta.6)** · 2026-12-29 | 1~3단계 번역, 자막별 용어 확인·추가 검수, 결과 비교와 복원 / Up to three stages, selective glossary review and result comparison |
+| **[v0.1.0-beta.7](https://github.com/qwerzxc1090/SubBridgeAI/releases/tag/v0.1.0-beta.7)** · 2026-12-29 | Claude 모델 3개, 단계별 교차 검수, Argon 설정 이전 / Three Claude models, mixed-provider review and Argon migration |
+| [v0.1.0-beta.6](https://github.com/qwerzxc1090/SubBridgeAI/releases/tag/v0.1.0-beta.6) · 2026-12-29 | 1~3단계 번역, 자막별 용어 확인·추가 검수, 결과 비교와 복원 / Up to three stages, selective glossary review and result comparison |
 | [v0.1.0-beta.5](https://github.com/qwerzxc1090/SubBridgeAI/releases/tag/v0.1.0-beta.5) · 2026-10-27 | 모델 노출 설정, 추천·사용자 정의 목록, 한·영 설명서 / Model visibility, recommended and custom lists, bilingual manuals |
 
-두 버전 모두 미서명 Windows x64 베타입니다. 아래 beta.1~4 항목은 이전 개발 기록이며 현재 공개 다운로드 대상은 위 두 버전입니다.
+세 공개 버전은 모두 미서명 Windows x64 베타입니다. beta.1~4는 과거 개발 기록입니다. [지원 모델 확인](guide/ko.md#모델-선택)
 
-Both downloads are unsigned Windows x64 betas. Earlier entries document development history. For current model availability see the [English guide](guide/en.md#models).
+All three downloads are unsigned Windows x64 betas. Entries for beta.1–4 describe earlier development. [Check current models](guide/en.md#models).
 
+## [0.1.0-beta.7] - 2026-12-29
 
-## [0.1.0-beta.7-dev] 개발 중 / Unreleased
+### Claude API와 단계별 교차 검수
 
-**다음 공개 업데이트 예정입니다.** 현재 [v0.1.0-beta.6 다운로드](https://github.com/qwerzxc1090/SubBridgeAI/releases/tag/v0.1.0-beta.6)에는 Gemini와 GPT가 들어 있으며 Claude와 Argon 자동 이전은 포함되지 않습니다.
+- Claude Sonnet 5.6, Claude Opus 5.6, Claude Haiku 5.5를 추가했습니다. Gemini·GPT·Claude 각 3개씩 9개를 추천합니다. 전체 목록은 15개입니다.
+- [한 워크스페이스용 Claude 키](https://platform.claude.com/keys/api-keys)를 **F2 → 보안 → Claude API 키**에 등록하세요. 각 공급자의 키 보관 방식과 첫 전송 동의를 따로 관리합니다.
+- 기본은 메인 모델 하나입니다. **F2 → 번역 단계 → 단계별 AI 모델 직접 지정**을 켜면 세 공급자를 조합할 수 있습니다. 미해결 용어 재검수에는 마지막 활성 모델을 사용합니다. 후속 검수에 실패해도 직전 정상 결과를 유지합니다.
+- [Gemini 4 Argon](https://aistudio.google.com/docs/models/gemini-4-argon) 항목을 제거하고 기존 선택을 [유료 전용 Carbon](https://aistudio.google.com/docs/pricing#gemini-4-carbon)으로 이전합니다. 중복을 제거하고 최초 한 번 안내합니다. 과거 이력과 통계는 유지합니다.
+- 설정을 닫고 번역할 때 용어집 편집기의 화면 변수가 작업 스레드에서 뒤늦게 정리되던 문제를 수정했습니다.
+- AI 키 없이도 열기·편집·추출·병합이 가능합니다. [다운로드](https://github.com/qwerzxc1090/SubBridgeAI/releases/tag/v0.1.0-beta.7) · [사용 방법과 예시](https://github.com/qwerzxc1090/SubBridgeAI/blob/main/guide/ko.md#단계별-조합) · [개인정보](PRIVACY.md)
 
-- Claude Sonnet 5.6, Claude Opus 5.6, Claude Haiku 5.5를 추가했습니다. 세 공급자에서 각 3개씩 9개를 추천합니다. 전체 목록은 15개입니다.
-- [Claude 키](https://platform.claude.com/keys/api-keys)는 워크스페이스 한 곳을 지정해 발급받고 **F2 → 보안 → Claude API 키**에 등록하세요. 공급자별로 보관 방식과 전송 동의를 관리합니다.
-- 기본은 메인 모델 한 개입니다. **단계별 AI 모델 직접 지정**을 켜면 Gemini·GPT·Claude를 조합할 수 있습니다. 미해결 용어 재검수는 마지막 활성 모델을 사용하며 후속 실패 시 기존 정상 번역을 유지합니다.
-- [Gemini 4 Argon](https://aistudio.google.com/docs/models/gemini-4-argon)은 새 프로젝트에서 호출할 수 없으며 기존 요청은 [유료 Gemini 4 Carbon](https://aistudio.google.com/docs/pricing#gemini-4-carbon)으로 연결됩니다. 개발판은 이전 선택값을 Carbon으로 한 번 이전합니다. 과거 이력·통계는 유지합니다.
-- 키 없이 자막을 편집·추출·병합할 수 있습니다. [설정 예시와 화면](https://github.com/qwerzxc1090/SubBridgeAI/blob/main/guide/ko.md#개발판) · [개인정보](PRIVACY.md)
-
-**Planned for the next update.** The beta.6 download supports Gemini and GPT. Development adds Claude Sonnet 5.6, Opus 5.6 and Haiku 5.5, nine recommendations and 15 models in total. Use a [single-workspace key](https://platform.claude.com/keys/api-keys) in F2 Security. All stages follow one main model unless you specify models by stage. Optional glossary review uses the last active model. A failed review preserves the previous valid result. New projects cannot call Argon. Existing requests route to paid-only Carbon. The app migrates saved choices and keeps historical statistics. Offline editing, extraction and merging still need no key. [Setup and examples](https://github.com/qwerzxc1090/SubBridgeAI/blob/main/guide/en.md#development)
+**English** · This beta adds Claude Sonnet 5.6, Opus 5.6 and Haiku 5.5. Add a [single-workspace Claude key](https://github.com/qwerzxc1090/SubBridgeAI/blob/main/guide/en.md#set-up-a-claude-key) in F2 Security. The main model is used by default. [Select models by stage](https://github.com/qwerzxc1090/SubBridgeAI/blob/main/guide/en.md#combine-models-across-stages) to combine Gemini, GPT and Claude. The last active model handles optional glossary review. Failed reviews preserve valid translations. Saved Argon choices migrate to paid-only Carbon. History is preserved. Closing settings now releases the glossary editor before a translation starts. Offline editing and merging need no key.
 
 ## [0.1.0-beta.6] - 2026-12-29
 

@@ -1,26 +1,19 @@
 SubBridgeAI User Guide — English
-Public beta v0.1.0-beta.6 | 2026-12-29 | 안김 소프트 (Angim Soft)
+Public beta v0.1.0-beta.7 | 2026-12-29 | 안김 소프트 (Angim Soft)
 한국어: readme.txt
 Illustrated guide and FAQ  https://github.com/qwerzxc1090/SubBridgeAI/blob/main/guide/en.md
 
-Planned for the next public update (v0.1.0-beta.7-dev)
-- The current v0.1.0-beta.6 download supports Gemini and GPT.
-- The development version adds Claude Sonnet 5.6, Claude Opus 5.6 and
-  Claude Haiku 5.5. You can mix all three providers across stages.
-  See the development guide below for setup and examples.
-- Development replaces Argon with paid-only Gemini 4 Carbon. The public
-  EXE does not include Claude or automatic migration.
-https://github.com/qwerzxc1090/SubBridgeAI/blob/main/guide/en.md#development
+New in beta.7
+- Claude Sonnet 5.6, Claude Opus 5.6 and Claude Haiku 5.5 are available.
+  Open [F2 → 보안] to add your Claude key. See section 3 for setup and
+  section 6 for model combinations.
+- The main model handles all stages by default. You can choose Gemini, GPT
+  and Claude by stage. Each active provider requires a key and consent.
+- Saved Gemini 4 Argon choices move to paid-only Carbon. Check prices first.
+- To update, save your work, close the app and run the new copy from a fresh
+  folder. The same Windows user keeps their settings and glossary.
 
-Development-only setup
-Create a single-workspace key at https://platform.claude.com/keys/api-keys
-and enter it in [F2 → 보안 → Claude API 키]. API usage may incur charges.
-Start with one main model. Enable [F2 → 번역 단계 → 단계별 AI 모델 직접 지정]
-to combine models such as GPT-6.2 Sol → Claude Sonnet 5.6 → Gemini 4 Hydrogen.
-Only active providers need keys and consent. A later provider may receive
-earlier translations. Sections 1–12 below cover the current v0.1.0-beta.6 download.
-
-New in beta.6
+Translation and review
 - Choose one to three translation stages. Two stages are enabled by default.
 - The app now matches glossary entries per subtitle and checks the output.
   Optional glossary review in F2 uses the final model for up to one extra pass
@@ -32,7 +25,7 @@ New in beta.6
 
 SubBridgeAI is a Windows app for comparing and editing SRT subtitles and their
 translations, then saving a new SRT with the original timecodes. You can translate
-inside the app with your own Gemini or OpenAI API key. Opening, editing,
+inside the app with your own Gemini, OpenAI or Claude API key. Opening, editing,
 extracting, and merging SRT/TXT files can also be used without AI.
 
 The interface is currently in Korean. Korean button names are included below.
@@ -56,7 +49,7 @@ Yes, please.
 Open sample.srt with [파일 열기] and sample.txt with [번역 TXT 열기]. Check both rows,
 then press Ctrl+S and save as sample-en.srt. Expect the original times and two English lines.
 
-2. Download and launch
+2. Download and launch the public beta
 
 Official repository: https://github.com/qwerzxc1090/SubBridgeAI
 Official downloads: https://github.com/qwerzxc1090/SubBridgeAI/releases
@@ -79,7 +72,7 @@ Official downloads: https://github.com/qwerzxc1090/SubBridgeAI/releases
 3. First launch and API keys
 
 Read the terms shown by the app. To use AI translation, press F2 or click
-[설정] (Settings), then enter your own Gemini/OpenAI API key on the [보안]
+[설정] (Settings), then enter a key for your chosen provider on the [보안]
 (Security) tab. Read the external API transmission notice before translating.
 
 The distribution does not include a shared developer API key. Your provider
@@ -89,10 +82,30 @@ Create keys at https://aistudio.google.com/api-keys or https://platform.openai.c
 Check usage at https://aistudio.google.com/usage or https://platform.openai.com/usage
 ChatGPT subscriptions and API usage are billed separately.
 
-Gemini 4 Argon still appears in the app. Since December 15, 2026, new projects
-cannot call Argon and requests from existing projects route to Carbon.
-Check pricing and availability at https://aistudio.google.com/docs/models/gemini-4-argon
-Carbon is paid only. Thinking tokens are billed too.  https://aistudio.google.com/docs/pricing#gemini-4-carbon
+Claude key setup
+1) Open [F2 → 보안 → Claude API 키 → 키 발급] and sign in to Anthropic.
+   https://platform.claude.com/keys/api-keys
+2) Choose Create key and, if asked, Somewhere else. Set a name and expiration.
+   Select yourself (you) under Linked account and one workspace under Scope.
+   Organization-wide keys are not supported by the app.
+3) Copy the key when shown. The full key is shown only once. Paste it into
+   [Claude API 키], select retention and press [확인] (OK). Use [표시] (Show)
+   and [숨기기] (Hide) in private. Review the notice before the first transfer
+   to each provider. Do not put keys in posts, subtitles, logs or screenshots.
+4) Check costs, API credits and access for your workspace.
+   Key guide   https://platform.claude.com/docs/en/get-api-key
+   Usage       https://platform.claude.com/spending/api-usage
+   Billing     https://platform.claude.com/spending/billing
+   Pricing     https://platform.claude.com/docs/en/about-claude/pricing
+
+Gemini 4 Argon changes
+Since December 15, 2026, new projects cannot call Argon. Existing requests
+route to Carbon at Carbon rates. Carbon has no free tier and thinking tokens
+are billable. This version migrates saved main, custom and per-stage choices
+to Carbon, removes duplicates and notifies affected users once. Historical
+translations and statistics retain their original model names.
+   https://aistudio.google.com/docs/models/gemini-4-argon
+   https://aistudio.google.com/docs/pricing#gemini-4-carbon
 
 Choose a key retention mode:
 - [1회 사용 후 삭제] (Remove after one use): removed from memory when the
@@ -145,9 +158,10 @@ correct the file so the counts match before merging.
 
 6. Models, languages, and glossary
 
-Gemini: Gemini 4 Hydrogen, Gemini 4 Neon, Gemini 4 Carbon, Gemini 4 Argon,
+Gemini: Gemini 4 Hydrogen, Gemini 4 Neon, Gemini 4 Carbon,
 Gemini 3.8 Flash, Gemini 3.5 Flash-Lite, Gemini 3.1 Pro Preview
 GPT: GPT-6.2 Sol, GPT-6.3 Astra, GPT-6.2 Astra, GPT-6.1 Terra, GPT-6 Sol, GPT-6 Luna
+Claude: Claude Sonnet 5.6, Claude Opus 5.6, Claude Haiku 5.5
 
 A listed model may still be unavailable because of account, region, billing, or
 provider policy. Up to 10 target languages are shown for the selected model;
@@ -156,8 +170,13 @@ controls the TXT filename. The AI target language controls the translation.
 
 Use [모델 노출] (Model visibility) below the model list to select Recommended
 (default), All, or Custom. Recommended shows Gemini 4 Hydrogen, 4 Neon, and 3.5 Flash-Lite,
-plus GPT 6.2 Sol, 6.1 Terra, and 6 Luna. All shows every model
-registered in the app. In Custom mode, click [모델 선택…] (Select models), choose
+GPT-6.2 Sol, GPT-6.1 Terra and GPT-6 Luna, plus all three Claude models.
+Recommended shows nine models. All shows 15.
+- Claude Sonnet 5.6 (claude-sonnet-5-6) for everyday translation and review
+- Claude Opus 5.6 (claude-opus-5-6) for specialist review and precision
+- Claude Haiku 5.5 (claude-haiku-5-5) for quick drafts and bulk work
+The app sets Claude effort to low. Thinking counts toward the output limit.
+In Custom mode, click [모델 선택…] (Select models), choose
 at least one model, and apply. The mode and custom list are saved for the next launch.
 If the selected model becomes hidden, the first visible model from the same provider
 is selected, or the first model in the list if that provider has no visible models.
@@ -175,7 +194,16 @@ F2 > [번역 단계] (Stages) and enable [단계별 AI 모델 직접 지정] to 
 by stage. Changing the main model affects only linked stages. If the visibility
 list hides the main model, confirm the replacement before sending data.
 Each active provider requires a key and transfer consent. A single-use key
-covers the entire job, including reviews and retries.
+covers the entire job, including reviews and retries. Only active stages
+need keys. The app checks all of them before sending a request. A failure
+never switches to another provider or model.
+
+Examples for [최고 품질] (translation → accuracy review → subtitle editing)
+A   Claude Sonnet 5.6  → Claude Sonnet 5.6 → Claude Opus 5.6
+B   GPT-6.2 Sol        → Claude Sonnet 5.6 → GPT-6.3 Astra
+C   Gemini 4 Hydrogen  → Claude Sonnet 5.6 → Claude Opus 5.6
+Turn off per-stage selection to return to the main model. Check each stage
+in [프롬프트 미리보기]. A failed review leaves the previous valid result intact.
 
 Glossary
 Press F3, select a language and template, enter the source and target terms,
@@ -245,10 +273,12 @@ EXE to another PC does not transfer settings or keys. To remove local data,
 close the app and delete this user-data folder. Back up settings or glossary
 data you want to keep to a safe location under your control first.
 
-Each active provider (Google or OpenAI) receives subtitles, instructions,
+Each active provider (Google, OpenAI or Anthropic) receives subtitles, instructions,
 target language and relevant terms. Context may include up to five subtitles
 on each side outside your selection, earlier translations, output from another
 model and review findings. Use only content you are authorized to transmit.
+Claude Opus 5.6 requires 30-day retention unless your organization qualifies
+for zero data retention. See https://platform.claude.com/docs/en/manage-claude/api-and-data-retention
 The app does not automatically send feedback or usage telemetry to the developer.
 See the included PRIVACY.md and the provider's policies for details.
 
@@ -264,6 +294,11 @@ same Windows user's data folder. Before reverting to an older version, back up
 current settings and check compatibility with that version.
 
 11. Troubleshooting and feedback
+
+- Missing Claude field? Check your version. The beta.6 EXE has no Claude support.
+- The app does not retry authentication or billing failures. Check the key,
+  workspace, credits and spending limits. Overload and timeout retries are limited.
+- Responses cut short by the output limit are discarded. Retry a smaller range.
 
 - Model unavailable/403: check the correct provider key, model access, and billing.
 - 429/quota exceeded: check rate limits, usage, and balance in the provider console.

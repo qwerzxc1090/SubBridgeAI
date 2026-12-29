@@ -8,11 +8,13 @@
 
 ### 자주 묻는 질문
 
-**Claude가 안 보여요.** [현재 다운로드](https://github.com/qwerzxc1090/SubBridgeAI/releases/tag/v0.1.0-beta.6)는 Gemini와 GPT를 지원하는 v0.1.0-beta.6입니다. [개발판 v0.1.0-beta.7-dev](https://github.com/qwerzxc1090/SubBridgeAI/blob/main/guide/ko.md#개발판)의 Claude 지원은 다음 공개 업데이트에 포함할 예정입니다.
+**Claude는 어디서 쓰나요?** [v0.1.0-beta.7 다운로드](https://github.com/qwerzxc1090/SubBridgeAI/releases/tag/v0.1.0-beta.7) 후 SRT를 열고 **AI 모델**에서 Claude Sonnet 5.6, Opus 5.6, Haiku 5.5를 선택하세요. 보이지 않으면 창 제목의 버전과 **모델 노출 → 전체**를 확인하세요. [Claude 키 등록](https://github.com/qwerzxc1090/SubBridgeAI/blob/main/guide/ko.md#claude-키-등록)
 
-**키가 세 개 다 필요한가요?** [두 줄 저장 연습](https://github.com/qwerzxc1090/SubBridgeAI/blob/main/guide/ko.md#키-없이-시작)은 키 없이 할 수 있습니다. AI 번역에는 활성 단계에서 쓸 공급자의 키만 필요합니다. 개발판에서는 [Anthropic 콘솔](https://platform.claude.com/keys/api-keys)에서 한 워크스페이스용 키를 발급받아 **F2 → 보안 → Claude API 키**에 등록합니다. Sonnet 5.6, Opus 5.6, Haiku 5.5 중 하나를 고르거나 **번역 단계 → 단계별 AI 모델 직접 지정**을 켜서 GPT·Gemini와 조합할 수 있습니다.
+**키가 세 개 다 필요한가요?** [키 없이 두 줄로 저장 연습](https://github.com/qwerzxc1090/SubBridgeAI/blob/main/guide/ko.md#키-없이-시작)도 가능합니다. AI 번역에는 활성 단계에서 쓸 공급자의 키만 필요합니다. Claude만 쓴다면 [워크스페이스 한 곳의 키](https://platform.claude.com/keys/api-keys)를 **F2 → 보안 → Claude API 키**에 등록하세요. [단계별 모델 직접 지정](https://github.com/qwerzxc1090/SubBridgeAI/blob/main/guide/ko.md#단계별-조합)을 켜면 Gemini·GPT·Claude를 조합할 수 있습니다.
 
-**Argon을 계속 써도 되나요?** [Google 안내](https://aistudio.google.com/docs/models/gemini-4-argon)에 따라 신규 프로젝트는 사용할 수 없고 기존 프로젝트의 요청은 [유료 Carbon](https://aistudio.google.com/docs/pricing#gemini-4-carbon)으로 연결됩니다. beta.6에서는 사용 전 모델과 요금을 확인하세요. 개발판은 기존 Argon 선택을 Carbon으로 한 번 이전합니다.
+**용어집은 언제 다시 검사하나요?** [F2 → 번역 단계](https://github.com/qwerzxc1090/SubBridgeAI/blob/main/guide/ko.md#용어집)에서 자동 재검수를 켜면 미해결 표준·엄격 용어가 있는 자막만 마지막 활성 모델로 최대 한 번 더 검수합니다. 추가 비용이 들 수 있습니다.
+
+**Argon은 어떻게 바뀌나요?** [Google 안내](https://aistudio.google.com/docs/models/gemini-4-argon)에 따라 신규 프로젝트는 Argon을 호출할 수 없고 기존 요청은 [유료 전용 Carbon](https://aistudio.google.com/docs/pricing#gemini-4-carbon)으로 연결됩니다. beta.7은 저장된 Argon 선택을 자동 이전합니다. 번역 전에 모델과 요금을 확인하세요.
 
 ### 어디에 쓰면 되나요?
 
@@ -32,11 +34,13 @@
 
 ### English
 
-**Where is Claude?** The [v0.1.0-beta.6 download](https://github.com/qwerzxc1090/SubBridgeAI/releases/tag/v0.1.0-beta.6) supports Gemini and GPT. Claude Sonnet 5.6, Opus 5.6 and Haiku 5.5 are in [v0.1.0-beta.7-dev](https://github.com/qwerzxc1090/SubBridgeAI/blob/main/guide/en.md#development), planned for the next public update.
+**Where is Claude?** [Download v0.1.0-beta.7](https://github.com/qwerzxc1090/SubBridgeAI/releases/tag/v0.1.0-beta.7), open an SRT and select Sonnet 5.6, Opus 5.6 or Haiku 5.5. If missing, check your version and select **모델 노출 → 전체** (All). [Set up Claude](https://github.com/qwerzxc1090/SubBridgeAI/blob/main/guide/en.md#set-up-a-claude-key).
 
-**Do I need three keys?** [Try two subtitles offline](https://github.com/qwerzxc1090/SubBridgeAI/blob/main/guide/en.md#work-offline) with no key. AI requires keys only for active providers. In development, create a [single-workspace key](https://platform.claude.com/keys/api-keys), use **F2 → 보안 → Claude API 키** and enable **단계별 AI 모델 직접 지정** only if you want to combine models.
+**Do I need three keys?** [Try two subtitles offline](https://github.com/qwerzxc1090/SubBridgeAI/blob/main/guide/en.md#work-offline) without a key. Only active providers need keys. For Claude alone, add a [single-workspace key](https://platform.claude.com/keys/api-keys) in **F2 → 보안 → Claude API 키**. [Per-stage selection](https://github.com/qwerzxc1090/SubBridgeAI/blob/main/guide/en.md#combine-models-across-stages) lets you combine Gemini, GPT and Claude.
 
-**What about Argon?** [Google](https://aistudio.google.com/docs/models/gemini-4-argon) blocks new projects and routes existing requests to [paid-only Carbon](https://aistudio.google.com/docs/pricing#gemini-4-carbon). Check your selection in beta.6. The development version migrates saved choices automatically.
+**When are terms rechecked?** Enable [glossary review](https://github.com/qwerzxc1090/SubBridgeAI/blob/main/guide/en.md#glossary) to have the final model recheck affected cues with unresolved standard or strict terms at most once. Additional charges may apply.
+
+**What about Argon?** [Google](https://aistudio.google.com/docs/models/gemini-4-argon) blocks new projects from using Argon and routes existing requests to [paid-only Carbon](https://aistudio.google.com/docs/pricing#gemini-4-carbon). Beta.7 migrates saved selections. Check models and costs before translating.
 
 [FAQ](https://github.com/qwerzxc1090/SubBridgeAI/blob/main/guide/en.md#faq) · [Search discussions](https://github.com/qwerzxc1090/SubBridgeAI/discussions) · [Ask a question](https://github.com/qwerzxc1090/SubBridgeAI/discussions/new?category=%EC%A7%88%EB%AC%B8-%EB%8B%B5%EB%B3%80) · [Request a feature](https://github.com/qwerzxc1090/SubBridgeAI/discussions/new?category=%EA%B0%9C%EC%84%A0-%EC%9A%94%EC%B2%AD) · [Share feedback](https://github.com/qwerzxc1090/SubBridgeAI/discussions/new?category=%EC%82%AC%EC%9A%A9%EC%9E%90-%ED%9B%84%EA%B8%B0) · [Share a tip in General](https://github.com/qwerzxc1090/SubBridgeAI/discussions/new?category=general)
 

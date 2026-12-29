@@ -1,10 +1,10 @@
 # SubBridgeAI 사용 설명서
 
-[처음으로](../README.md) · [English](en.md) · **v0.1.0-beta.6** · 2026-12-29
+[처음으로](../README.md) · [English](en.md) · **v0.1.0-beta.7** · 2026-12-29
 
 [다운로드](#다운로드) · [키 없이 시작](#키-없이-시작) · [API 키 등록](#api-키-등록) · [모델 선택](#모델-선택) · [번역 모드](#번역-모드) · [용어집](#용어집) · [검토와 저장](#검토와-저장) · [비용](#비용과-개인정보) · [FAQ](#자주-묻는-질문)
 
-이 설명서는 **현재 다운로드 가능한 beta.6**을 기준으로 합니다. [개발판의 Claude 설정과 Argon 이전](#개발판)은 맨 아래에 따로 설명합니다.
+**이제 Claude로도 번역할 수 있습니다.** [Claude 키 등록](#claude-키-등록) · [모델 15개 비교](#어떤-모델을-고를까요) · [단계별 조합](#단계별-조합) · [업데이트](#업데이트)
 
 ## 다운로드
 
@@ -12,21 +12,21 @@ SubBridgeAI는 Windows 10/11 x64에서 설치 없이 쓰는 [무료 자막 편�
 
 | 선택 | 받은 뒤 할 일 |
 | --- | --- |
-| [포터블 ZIP · 추천](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.6/SubBridgeAI-v0.1.0-beta.6-windows-x64.zip) | 마우스 오른쪽 버튼 → **모두 압축 풀기** → 폴더 안 EXE 실행. 한·영 설명서, 라이선스, 개인정보·보안·외부 구성요소 안내 포함 |
-| [EXE만 받기](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.6/SubBridgeAI-v0.1.0-beta.6-windows-x64.exe) | 원하는 폴더에 저장하고 파일 확인 후 더블클릭 |
-| [한·영 설명서만 받기](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.6/SubBridgeAI-v0.1.0-beta.6-user-guides-ko-en.zip) | ZIP을 풀고 `readme.txt` 또는 `readme_en.txt` 열기. 실행 파일은 미포함 |
+| [포터블 ZIP · 추천](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.7/SubBridgeAI-v0.1.0-beta.7-windows-x64.zip) | 마우스 오른쪽 버튼 → **모두 압축 풀기** → 폴더 안 EXE 실행. 한·영 설명서, 라이선스, 개인정보·보안·외부 구성요소 안내 포함 |
+| [EXE만 받기](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.7/SubBridgeAI-v0.1.0-beta.7-windows-x64.exe) | 원하는 폴더에 저장하고 파일 확인 후 더블클릭 |
+| [한·영 설명서만 받기](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.7/SubBridgeAI-v0.1.0-beta.7-user-guides-ko-en.zip) | ZIP을 풀고 `readme.txt` 또는 `readme_en.txt` 열기. 실행 파일은 미포함 |
 
-[릴리스 페이지](https://github.com/qwerzxc1090/SubBridgeAI/releases/tag/v0.1.0-beta.6)에서 직접 받을 때는 **Assets**를 펼치세요. `.sha256`은 대조용 텍스트이며, GitHub가 자동으로 붙이는 **Source code**에는 안내 자료만 들어 있습니다. **Code → Download ZIP**도 프로그램 다운로드용이 아닙니다.
+[릴리스 페이지](https://github.com/qwerzxc1090/SubBridgeAI/releases/tag/v0.1.0-beta.7)에서 직접 받을 때는 **Assets**를 펼치세요. `.sha256`은 대조용 텍스트이며, GitHub가 자동으로 붙이는 **Source code**에는 안내 자료만 들어 있습니다. **Code → Download ZIP**도 프로그램 다운로드용이 아닙니다.
 
 ### 파일 확인
 
-1. 받은 파일에 맞는 체크섬을 엽니다. [포터블 ZIP](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.6/SubBridgeAI-v0.1.0-beta.6-windows-x64.zip.sha256) · [EXE](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.6/SubBridgeAI-v0.1.0-beta.6-windows-x64.exe.sha256) · [설명서 ZIP](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.6/SubBridgeAI-v0.1.0-beta.6-user-guides-ko-en.zip.sha256)
+1. 받은 파일에 맞는 체크섬을 엽니다. [포터블 ZIP](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.7/SubBridgeAI-v0.1.0-beta.7-windows-x64.zip.sha256) · [EXE](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.7/SubBridgeAI-v0.1.0-beta.7-windows-x64.exe.sha256) · [설명서 ZIP](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.7/SubBridgeAI-v0.1.0-beta.7-user-guides-ko-en.zip.sha256)
 2. 다운로드 폴더에서 PowerShell을 열고 받은 파일에 맞는 명령 **한 줄만** 실행하세요. 파일명이 바뀌었다면 실제 이름을 넣습니다.
 
 ```powershell
-Get-FileHash ".\SubBridgeAI-v0.1.0-beta.6-windows-x64.zip" -Algorithm SHA256
-Get-FileHash ".\SubBridgeAI-v0.1.0-beta.6-windows-x64.exe" -Algorithm SHA256
-Get-FileHash ".\SubBridgeAI-v0.1.0-beta.6-user-guides-ko-en.zip" -Algorithm SHA256
+Get-FileHash ".\SubBridgeAI-v0.1.0-beta.7-windows-x64.zip" -Algorithm SHA256
+Get-FileHash ".\SubBridgeAI-v0.1.0-beta.7-windows-x64.exe" -Algorithm SHA256
+Get-FileHash ".\SubBridgeAI-v0.1.0-beta.7-user-guides-ko-en.zip" -Algorithm SHA256
 ```
 
 3. 결과의 **Hash**와 체크섬 파일 앞의 64자 전체를 비교합니다. 다르면 실행하지 말고 공식 페이지에서 다시 받으세요. ZIP은 압축을 풀기 전에 비교합니다.
@@ -71,6 +71,8 @@ Yes, please.
 
 ![공개판 메인 화면. 왼쪽은 타임코드, 가운데는 한국어 원문, 오른쪽은 러시아어 번역 예시입니다.](images/main.png)
 
+*화면의 자막은 예시이며 AI 응답은 모의 데이터입니다. 번역 결과와 처리 속도는 실제 API 성능을 나타내지 않습니다.*
+
 ## API 키 등록
 
 **AI 번역을 쓸 때만** 필요합니다. 처음에는 사용할 공급자 하나만 선택하세요. 키는 비밀번호처럼 관리하고 게시판·채팅·스크린샷에 넣지 마세요.
@@ -87,9 +89,24 @@ Yes, please.
 2. **Create new secret key**를 선택해 키를 만들고 생성 화면에서 복사합니다. 전체 비밀 키는 다시 볼 수 없습니다.
 3. 앱의 **F2 → 보안 → ChatGPT API 키**에 붙여넣습니다. 이 칸에는 OpenAI API 키를 입력합니다. [OpenAI 키 관리 안내](https://help.openai.com/en/articles/4936850-where-do-i-find-my-openai-api-key)
 
+### Claude 키 등록
+
+1. [Anthropic 콘솔](https://platform.claude.com/keys/api-keys)에 로그인합니다. **F2 → 보안 → Claude API 키 → 키 발급**에서도 열 수 있습니다.
+2. **Create key**를 누릅니다. 연결 방법을 물으면 **Somewhere else**를 고릅니다. 키 이름과 만료일을 정하고 **Linked account**에서 본인(you)을 선택하세요.
+3. **Scope**에서 사용할 워크스페이스 **한 곳**을 고릅니다. 이 앱은 조직 전체 범위 키를 지원하지 않습니다. 버튼이 비활성화되어 있으면 관리자에게 권한을 확인하세요. [키 발급 안내](https://platform.claude.com/docs/en/get-api-key)
+4. 전체 키는 처음 한 번만 보입니다. **Claude API 키** 칸에 붙여넣고 **키 유지**를 정한 뒤 **확인**을 누릅니다. 화면을 공유할 때는 **숨기기**를 사용하세요.
+5. [사용량](https://platform.claude.com/spending/api-usage)과 [결제·크레딧](https://platform.claude.com/spending/billing), [모델별 요금](https://platform.claude.com/docs/en/about-claude/pricing)을 확인하세요. API 이용에는 비용이 들 수 있습니다. 각 공급자에게 처음 보낼 때 전송 범위를 읽고 동의한 경우에만 계속하세요.
+
+<details>
+<summary>F2 보안 화면과 세 공급자 입력 칸 보기</summary>
+
+![F2 보안 탭에 비어 있는 세 API 키 입력 칸과 키 유지, 발급, 삭제 버튼이 있습니다.](images/dev-security.png)
+
+</details>
+
 ### 저장과 삭제
 
-**키 유지**에서 처음에는 **이번 실행 동안만**을 선택하고 **확인**을 누르세요. **1회 사용 후 삭제**는 한 작업의 여러 단계와 재시도를 마친 뒤 키를 지웁니다. **시간제한**은 번역 중 만료되면 작업이 끝날 때까지 삭제를 미룹니다. **이 PC에 암호화 저장**은 현재 Windows 계정에 저장합니다.
+세 공급자의 키를 따로 관리합니다. **키 유지**에서 처음에는 **이번 실행 동안만**을 선택하고 **확인**을 누르세요. **1회 사용 후 삭제**는 한 작업의 여러 단계와 재시도를 마친 뒤 키를 지웁니다. **시간제한**은 번역 중 만료되면 작업이 끝날 때까지 삭제를 미룹니다. **이 PC에 암호화 저장**은 Windows DPAPI로 암호화해 현재 계정에 저장합니다.
 
 삭제하려면 F2 → 보안에서 공급자별 또는 **모든 API 키 삭제**를 선택하고 설정 창에서 **확인**을 누르세요. 유출된 경우에는 공급자 페이지에서도 즉시 폐기하고 새 키로 바꾸세요.
 
@@ -99,14 +116,34 @@ Yes, please.
 2. **모델 노출 → 추천**에서 계정에 허용된 모델을 선택합니다. 처음에는 단계별 모델 지정을 끄고 한 모델로 시작하세요.
 3. 다른 모델은 **전체** 또는 **사용자 정의**에서 고릅니다. **F2 → 모델**에서도 목록을 편집할 수 있습니다.
 
-| 공급자 | 앱의 추천 목록 |
-| --- | --- |
-| Gemini | 4 Hydrogen(초기 선택), 4 Neon, 3.5 Flash-Lite |
-| OpenAI | GPT-6.2 Sol, GPT-6.1 Terra, GPT-6 Luna |
+### 어떤 모델을 고를까요?
 
-짧은 초벌 비교에는 Gemini 3.5 Flash-Lite 또는 GPT-6 Luna를 후보로 삼고, 결과와 비용을 보고 고르세요. 모델 목록은 앱에 등록된 이름이며 실제 이용 권한·요금은 공급자와 프로젝트에 따라 달라집니다.
+기본은 **Gemini 4 Hydrogen**입니다. 기존 사용자는 아래 Argon 변경을 제외하고 저장한 메인 모델을 유지합니다. **F2 → 모델**에서 추천 9개, 전체 15개 또는 사용자 정의를 선택하세요.
 
-**Gemini 4 Argon 이용자** · [Google 정책](https://aistudio.google.com/docs/models/gemini-4-argon)에 따라 2026-12-15부터 신규 프로젝트는 Argon을 호출할 수 없고, 기존 프로젝트의 요청은 [Carbon 요금](https://aistudio.google.com/docs/pricing#gemini-4-carbon)으로 연결됩니다. Carbon은 무료 등급이 없으며 추론 토큰도 과금됩니다. beta.6에선 Argon이 계속 표시되므로 **전체**에서 사용할 모델을 직접 고르세요. [지원 변경 안내](https://aistudio.google.com/docs/deprecations)
+| 공급자 | 추천 3개씩 | 전체에서 추가로 선택 |
+| --- | --- | --- |
+| Gemini | Gemini 4 Hydrogen, Gemini 4 Neon, Gemini 3.5 Flash-Lite | Gemini 4 Carbon, Gemini 3.8 Flash, Gemini 3.1 Pro Preview |
+| OpenAI | GPT-6.2 Sol, GPT-6.1 Terra, GPT-6 Luna | GPT-6.3 Astra, GPT-6.2 Astra, GPT-6 Sol |
+| Anthropic | Claude Sonnet 5.6, Claude Opus 5.6, Claude Haiku 5.5 | 없음 |
+
+- **Claude Sonnet 5.6** (`claude-sonnet-5-6`) · 일상 대화와 정확성 검수에 먼저 써 보세요.
+- **Claude Opus 5.6** (`claude-opus-5-6`) · 전문 용어나 말투를 세밀하게 감수할 때 적합합니다.
+- **Claude Haiku 5.5** (`claude-haiku-5-5`) · 초벌 번역이나 분량이 많은 작업에 권장합니다.
+
+앱은 세 Claude 모델의 추론 노력을 낮음(`low`)으로 설정합니다. 언어 옆 **?** 위에 마우스를 올려 도움말을 확인하세요. 실제 이용 가능 여부는 계정과 워크스페이스에 따라 다릅니다. [Anthropic 모델 목록](https://platform.claude.com/docs/en/models/overview)
+
+**Gemini 4 Argon을 쓰던 경우** · [Google의 정책](https://aistudio.google.com/docs/models/gemini-4-argon)에 따라 2026년 12월 15일부터 신규 프로젝트는 Argon을 호출할 수 없으며 기존 프로젝트의 요청은 Carbon으로 연결됩니다. [Carbon은 무료 등급이 없고 추론 토큰도 과금됩니다.](https://aistudio.google.com/docs/pricing#gemini-4-carbon) [지원 변경 안내](https://aistudio.google.com/docs/deprecations)
+
+beta.7은 메인·사용자 정의·단계별 모델에 남은 `gemini-4-argon`을 `gemini-4-carbon`으로 바꿉니다. 중복된 선택을 정리하고 해당 사용자에게 한 번 안내합니다. 과거 번역 이력과 통계는 그대로 둡니다. **번역 전에 각 단계의 실제 사용 모델과 요금을 확인하세요.**
+
+<details>
+<summary>Claude를 선택한 메인 화면과 F2 모델 목록 보기</summary>
+
+![Claude Sonnet 5.6이 선택된 메인 화면과 예시 자막](images/dev-main.png)
+
+![F2 모델 탭의 사용자 정의 목록. Gemini 6개, GPT 6개, Claude 3개](images/dev-models.png)
+
+</details>
 
 ## 번역 모드
 
@@ -116,13 +153,31 @@ Yes, please.
 | 정밀 번역 · 2단계 **기본** | 번역한 뒤 원문과 비교해 의미·누락·숫자·문법을 검수합니다. |
 | 최고 품질 · 3단계 | 검수한 뒤 말투·문장부호·자막 길이를 다듬습니다. |
 
-**F2 → 번역 단계**에서 단계별 AI 모델 직접 지정을 켤 수 있습니다. **메인 모델 사용**으로 둔 단계만 메인 모델 변경을 따릅니다. 공급자를 섞으면 각각의 키와 전송 동의가 필요합니다.
+기본 설정은 모든 단계에 메인 모델 하나를 사용합니다. **F2 → 번역 단계**에서 **단계별 AI 모델 직접 지정**을 켜면 단계마다 다르게 선택할 수 있습니다. **메인 모델 사용**으로 둔 단계는 메인 모델 변경을 따릅니다.
 
-![번역 단계 설정 예시. 1차와 3차는 메인 모델을 따르고 2차만 다른 모델을 사용합니다.](images/stages.png)
+![Claude 설정 예시. 1차는 메인 모델인 Sonnet 5.6, 2차는 Sonnet 5.6, 3차는 Opus 5.6을 사용합니다.](images/stages.png)
 
 - **구간 번역**은 모두 번역을 끄고 `1-3` 또는 `1,3,5`처럼 실제 자막 순번을 입력합니다. 한 번에 최대 50개입니다.
 - **모두 번역**은 시작 순번 하나를 넣으면 그 순번부터 끝까지 진행합니다. 시험한 구간을 다시 보내면 비용이 더 들 수 있습니다.
 - **프롬프트 미리보기**에서 용어와 지시를 살펴보고 **AI 번역** 또는 Ctrl+Enter를 누릅니다. 전송 안내를 읽고 동의할 경우 진행합니다. 작업 중단을 눌러도 이미 전송된 요청은 처리될 수 있습니다.
+
+### 단계별 조합
+
+**F2 → 번역 단계 → 최고 품질**을 선택하고 **단계별 AI 모델 직접 지정**을 켜면 아래 예시처럼 세 모델을 고를 수 있습니다. **실제 사용 모델** 열을 확인한 뒤 **확인**을 누르세요.
+
+| 예시 | 1차 번역 | 2차 정확성 검수 | 3차 자막 감수 |
+| --- | --- | --- | --- |
+| A · Claude만 | Claude Sonnet 5.6 | Claude Sonnet 5.6 | Claude Opus 5.6 |
+| B · GPT와 Claude | GPT-6.2 Sol | Claude Sonnet 5.6 | GPT-6.3 Astra |
+| C · Gemini와 Claude | Gemini 4 Hydrogen | Claude Sonnet 5.6 | Claude Opus 5.6 |
+
+![세 공급자 조합 예시. GPT-6.2 Sol 번역, Claude Sonnet 5.6 검수, Gemini 4 Hydrogen 감수](images/dev-mixed.png)
+
+- 위 화면처럼 세 공급자를 쓰면 세 곳의 키와 전송 동의가 필요합니다. 2단계 모드에서는 3차에만 지정한 공급자의 키가 필요 없습니다. **직접 지정**을 끄면 모든 단계가 다시 메인 모델을 따릅니다.
+- **프롬프트 미리보기**에서 단계별 모델과 용어를 확인하세요. 다른 공급자에게 앞뒤 자막, 이전 번역과 검수 결과가 전달될 수 있습니다. Opus 5.6은 보관 면제 자격을 갖춘 조직을 제외하고 30일 보관을 요구합니다. [보관 정책](https://platform.claude.com/docs/en/manage-claude/api-and-data-retention)
+- **미해결 용어집 오류 자동 재검수**는 마지막 활성 모델로 해당 자막만 최대 한 번 더 확인합니다. 처리 시간과 요금이 늘어날 수 있습니다.
+- 오류가 나면 다른 모델로 바꾸지 않습니다. 인증·결제 오류는 키와 잔액을 확인하세요. 속도 제한·과부하·시간 초과는 제한적으로 재시도합니다. 출력 한도로 잘린 응답은 적용하지 않으므로 범위를 줄이세요. [공식 오류 안내](https://platform.claude.com/docs/en/api/errors)
+- 후속 검수에 실패하면 직전 정상 결과가 남습니다. 자막을 우클릭하고 **단계별 번역 결과 보기**에서 문장을 비교한 뒤 **적용**으로 복원하세요.
 
 ## 용어집
 
@@ -146,22 +201,32 @@ Yes, please.
 3. 번역 칸을 더블클릭해 수정합니다. 모든 칸을 채운 뒤 **병합하기** 또는 Ctrl+S로 새 이름의 SRT를 저장하세요. 원본 순번과 타임코드에 현재 번역문이 들어갑니다. 단계별 이력은 SRT에 저장되지 않습니다.
 4. 다른 파일을 열기 전에 저장을 마치세요. 다음 원본을 열면 연결된 TXT가 맞는지 확인하세요.
 
+<details>
+<summary>단계별 결과와 복원 버튼 보기</summary>
+
+![예시 자막 하나의 Sonnet 번역과 검수, Opus 감수 결과를 비교하고 적용하는 화면](images/dev-compare.png)
+
+</details>
+
 ## 비용과 개인정보
 
 프로그램은 무료입니다. [ChatGPT 구독과 API 청구는 별도](https://help.openai.com/en/articles/9039756-managing-billing-for-chatgpt-and-the-api-platform)입니다. 모델과 입력·출력 분량, 추가 단계, 재검수 및 재시도에 따라 비용이 달라집니다. 단계 수가 곧 요청 횟수는 아닙니다.
 
 - **Gemini** · [사용량](https://aistudio.google.com/usage) · [결제](https://aistudio.google.com/billing) · [요금표](https://aistudio.google.com/docs/pricing) · [청구 안내](https://aistudio.google.com/docs/billing)
 - **OpenAI** · [사용량](https://platform.openai.com/usage) · [결제](https://platform.openai.com/settings/organization/billing/overview) · [요금표](https://developers.openai.com/api/docs/pricing) · [사용량 권한과 표시 지연](https://help.openai.com/en/articles/10478918-reviewing-api-usage-and-costs)
+- **Claude** · [사용량](https://platform.claude.com/spending/api-usage) · [결제·크레딧](https://platform.claude.com/spending/billing) · [요금표](https://platform.claude.com/docs/en/about-claude/pricing) · [보관 정책](https://platform.claude.com/docs/en/manage-claude/api-and-data-retention)
 
 올바른 조직·프로젝트와 기간을 선택하세요. 실제 비용은 공급자 화면에서 확인합니다. AI 번역에는 관련 용어와 지시문, 선택 범위 바깥 앞뒤 원문 각 최대 5개, 이전 번역과 검수 내용이 포함될 수 있습니다. 공급자가 다르면 앞 모델의 출력이 다음 공급자에게 전달될 수 있습니다. 전송 권한이 있는 자료만 사용하세요. [개인정보 안내](../PRIVACY.md)
 
 ## 업데이트
 
-자동 업데이트는 없습니다. 작업 저장 → 앱 종료 → [공식 릴리스](https://github.com/qwerzxc1090/SubBridgeAI/releases)에서 새 파일 받기 → [파일 확인](#파일-확인) → 새 폴더에서 실행 순서로 진행합니다. 같은 Windows 계정에서는 `%LOCALAPPDATA%\안김 소프트\SubBridgeAI`의 설정과 용어집이 유지됩니다. 포터블이지만 설정은 PC에 남습니다. [이전 버전 beta.5](https://github.com/qwerzxc1090/SubBridgeAI/releases/tag/v0.1.0-beta.5)로 돌아가기 전에는 용어집을 내보내고 호환성을 확인하세요.
+자동 업데이트는 없습니다. 작업 저장 → 앱 종료 → [공식 릴리스](https://github.com/qwerzxc1090/SubBridgeAI/releases)에서 새 파일 받기 → [파일 확인](#파일-확인) → 새 폴더에서 실행 순서로 진행합니다. 같은 Windows 계정에서는 `%LOCALAPPDATA%\안김 소프트\SubBridgeAI`의 설정과 용어집이 유지됩니다. 포터블이지만 설정은 PC에 남습니다. [이전 버전 v0.1.0-beta.6](https://github.com/qwerzxc1090/SubBridgeAI/releases/tag/v0.1.0-beta.6)로 돌아가기 전에는 용어집을 내보내고 호환성을 확인하세요.
 
 ## 자주 묻는 질문
 
-**Claude가 보이지 않아요.** 현재 다운로드는 Gemini와 GPT만 지원합니다. Claude는 [개발판](#개발판)에 추가되었으며 다음 공개 업데이트에 반영할 예정입니다.
+**Claude가 보이지 않아요.** 창 제목이 `0.1.0-beta.7`인지 확인하세요. beta.6 이하라면 [새 버전으로 업데이트](#업데이트)하세요. SRT를 열고 **모델 노출 → 전체**에서 Claude를 찾으세요. [F2 → 보안 → Claude API 키](#claude-키-등록)에 키를 등록하면 번역을 시작할 수 있습니다.
+
+**Claude만 쓸 때도 키가 3개 필요한가요?** Claude 키 하나면 됩니다. 메인 모델을 Claude로 고르고 단계별 직접 지정을 끄세요. 직접 지정이 켜져 있다면 활성 단계의 **실제 사용 모델**을 모두 확인하세요.
 
 **API 키가 없어도 되나요?** 네. [두 줄로 열기와 저장 연습](#키-없이-시작)을 해보세요. AI 번역은 사용하는 공급자의 키가 필요합니다.
 
@@ -183,77 +248,6 @@ Yes, please.
 
 ## 개발판
 
-**v0.1.0-beta.7-dev · 다음 공개 업데이트 예정**
-
-현재 다운로드하는 beta.6에는 Claude 입력 칸이나 Argon 자동 이전 기능이 없습니다. 아래 화면은 개발판에서 예시 자막과 모의 응답으로 촬영했습니다. 표시된 번역과 속도는 실제 API 성능을 나타내지 않습니다.
-
-### 어떤 모델을 고를까요?
-
-기본은 **Gemini 4 Hydrogen**입니다. 기존 사용자는 저장한 메인 모델을 유지합니다. **F2 → 모델**에서 추천 9개, 전체 15개 또는 사용자 정의를 선택하세요.
-
-| 공급자 | 추천 3개씩 | 전체에서 추가로 선택 |
-| --- | --- | --- |
-| Gemini | Gemini 4 Hydrogen, Gemini 4 Neon, Gemini 3.5 Flash-Lite | Gemini 4 Carbon, Gemini 3.8 Flash, Gemini 3.1 Pro Preview |
-| OpenAI | GPT-6.2 Sol, GPT-6.1 Terra, GPT-6 Luna | GPT-6.3 Astra, GPT-6.2 Astra, GPT-6 Sol |
-| Anthropic | Claude Sonnet 5.6, Claude Opus 5.6, Claude Haiku 5.5 | 없음 |
-
-- **Claude Sonnet 5.6** (`claude-sonnet-5-6`) · 일상 대화와 정확성 검수에 먼저 써 보세요.
-- **Claude Opus 5.6** (`claude-opus-5-6`) · 전문 용어나 말투를 세밀하게 감수할 때 적합합니다.
-- **Claude Haiku 5.5** (`claude-haiku-5-5`) · 초벌 번역이나 분량이 많은 작업에 권장합니다.
-
-앱은 세 Claude 모델의 추론 노력을 낮음(`low`)으로 설정합니다. 언어 옆 **?** 위에 마우스를 올려 도움말을 확인하세요. 실제 이용 가능 여부는 계정과 워크스페이스에 따라 다릅니다. [Anthropic 모델 목록](https://platform.claude.com/docs/en/models/overview)
-
-**Argon을 쓰던 경우** · 메인 모델, 사용자 정의 목록과 1~3차 선택에 남은 `gemini-4-argon`을 `gemini-4-carbon`으로 바꿉니다. 이미 있는 Carbon은 중복 추가하지 않습니다. 해당 사용자에게 한 번 안내하며 이전 번역 이력과 통계의 이름은 유지합니다. [Carbon은 무료 등급이 없으며 추론 토큰도 과금됩니다.](https://aistudio.google.com/docs/pricing#gemini-4-carbon) 번역 전에 모든 단계의 모델을 확인하세요.
-
-<details>
-<summary>개발판 메인 화면과 F2 모델 목록 보기</summary>
-
-![Claude Sonnet 5.6이 선택된 메인 화면과 예시 자막](images/dev-main.png)
-
-![F2 모델 탭의 사용자 정의 목록. Gemini 6개, GPT 6개, Claude 3개](images/dev-models.png)
-
-</details>
-
-### Claude 키 등록
-
-1. [Anthropic 콘솔](https://platform.claude.com/keys/api-keys)에 로그인합니다. **F2 → 보안 → Claude API 키 → 키 발급**에서도 열 수 있습니다.
-2. **Create key**를 누릅니다. 연결 방법을 물으면 **Somewhere else**를 고릅니다. 키 이름과 만료일을 정하고 **Linked account**에서 본인(you)을 선택하세요.
-3. **Scope**에서 사용할 워크스페이스 **한 곳**을 고릅니다. 이 앱은 조직 전체 범위 키를 지원하지 않습니다. 버튼이 비활성화되어 있으면 관리자에게 권한을 확인하세요. [키 발급 안내](https://platform.claude.com/docs/en/get-api-key)
-4. 전체 키는 처음 한 번만 보입니다. **Claude API 키** 칸에 붙여넣고 **키 유지**를 정한 뒤 **확인**을 누릅니다. 화면을 공유할 때는 **숨기기**를 사용하세요.
-5. [사용량](https://platform.claude.com/spending/api-usage)과 [결제·크레딧](https://platform.claude.com/spending/billing), [모델별 요금](https://platform.claude.com/docs/en/about-claude/pricing)을 확인하세요. API 이용에는 비용이 들 수 있습니다. 각 공급자에게 처음 보낼 때 전송 범위를 읽고 동의한 경우에만 계속하세요.
-
-세 키는 따로 관리합니다. **1회 사용 후 삭제**는 검수와 재시도까지 한 작업으로 봅니다. **이번 실행 동안만** 또는 **시간제한**도 선택할 수 있습니다. 작업 중 만료된 키는 작업을 마칠 때 지웁니다. **이 PC에 암호화 저장**을 선택한 키만 Windows DPAPI로 저장합니다. 공급자별 또는 전체 삭제 후 확인을 누르세요. 유출됐다면 콘솔에서도 폐기하세요.
-
-<details>
-<summary>F2 보안 화면과 세 공급자 입력 칸 보기</summary>
-
-![개발판 보안 탭에 비어 있는 세 API 키 입력 칸과 키 유지, 발급, 삭제 버튼이 있습니다.](images/dev-security.png)
-
-</details>
-
-### 단계별 조합
-
-처음에는 메인 모델 하나로 시작하세요. **F2 → 번역 단계 → 최고 품질**을 선택하고 **단계별 AI 모델 직접 지정**을 켜면 아래 예시처럼 세 모델을 고를 수 있습니다. **실제 사용 모델** 열을 확인한 뒤 **확인**을 누르세요.
-
-| 예시 | 1차 번역 | 2차 정확성 검수 | 3차 자막 감수 |
-| --- | --- | --- | --- |
-| A · Claude만 | Claude Sonnet 5.6 | Claude Sonnet 5.6 | Claude Opus 5.6 |
-| B · GPT와 Claude | GPT-6.2 Sol | Claude Sonnet 5.6 | GPT-6.3 Astra |
-| C · Gemini와 Claude | Gemini 4 Hydrogen | Claude Sonnet 5.6 | Claude Opus 5.6 |
-
-![세 공급자 조합 예시. GPT-6.2 Sol 번역, Claude Sonnet 5.6 검수, Gemini 4 Hydrogen 감수](images/dev-mixed.png)
-
-- 위 화면처럼 세 공급자를 쓰면 키도 세 개가 필요합니다. 2단계 모드에서는 3차에만 지정한 공급자의 키가 필요 없습니다. **직접 지정**을 끄면 모든 단계가 다시 메인 모델을 따릅니다.
-- **프롬프트 미리보기**에서 단계별 모델과 용어를 확인하세요. 다른 공급자에게 앞뒤 자막, 이전 번역과 검수 결과가 전달될 수 있습니다. Opus 5.6은 보관 면제 자격을 갖춘 조직을 제외하고 30일 보관을 요구합니다. [보관 정책](https://platform.claude.com/docs/en/manage-claude/api-and-data-retention)
-- **미해결 용어집 오류 자동 재검수**는 마지막 활성 모델로 해당 자막만 최대 한 번 더 확인합니다. 처리 시간과 요금이 늘어날 수 있습니다.
-- 오류가 나면 다른 모델로 바꾸지 않습니다. 인증·결제 오류는 키와 잔액을 확인하세요. 속도 제한·과부하·시간 초과는 제한적으로 재시도합니다. 출력 한도로 잘린 응답은 적용하지 않으므로 범위를 줄이세요. [공식 오류 안내](https://platform.claude.com/docs/en/api/errors)
-- 후속 검수에 실패하면 직전 정상 결과가 남습니다. 자막을 우클릭하고 **단계별 번역 결과 보기**에서 문장을 비교한 뒤 **적용**으로 복원하세요.
-
-<details>
-<summary>단계별 결과와 복원 버튼 보기</summary>
-
-![예시 자막 하나의 Sonnet 번역과 검수, Opus 감수 결과를 비교하고 적용하는 화면](images/dev-compare.png)
-
-</details>
+이전에 개발판으로 안내한 Claude 지원과 Argon 설정 이전은 [v0.1.0-beta.7](https://github.com/qwerzxc1090/SubBridgeAI/releases/tag/v0.1.0-beta.7)에 포함됐습니다. [키 등록](#claude-키-등록) · [모델 조합](#단계별-조합)
 
 [현재 공개판 다운로드](#다운로드) · [키 없이 저장 연습](#키-없이-시작) · [FAQ](#자주-묻는-질문)
