@@ -1,6 +1,14 @@
 SubBridgeAI User Guide — English
-Public beta v0.1.0-beta.5 | 2026-10-27 | 안김 소프트 (Angim Soft)
+Public beta v0.1.0-beta.6 | 2026-12-29 | 안김 소프트 (Angim Soft)
 한국어: readme.txt
+
+New in beta.6
+- Choose one to three translation stages. Two stages are enabled by default.
+- The app now matches glossary entries per subtitle and checks the output.
+  Optional glossary review in F2 uses the final model for up to one extra pass
+  on subtitles with unresolved Standard or Strict terms. It is off by default.
+- If a later pass breaks a previously correct Strict term, the earlier text is kept.
+- Extra passes can increase processing time and API costs.
 
 1. About SubBridgeAI
 
@@ -58,15 +66,19 @@ revoke the key in the provider console and issue a replacement.
 
 1) Click [파일 열기] (Open file) to load the original SRT.
    The table shows index/timecode, original text, and translated text.
-2) Select [AI 모델] (AI model) and the target translation language.
+2) Select [AI 모델] (AI model), the target language and a translation mode.
+   [빠른 번역] translates once. [정밀 번역], the default, adds an accuracy review.
+   [최고 품질] adds a third pass for spoken style and subtitle length.
+   More stages can increase processing time and API usage.
 3) Select the subtitles to translate:
    - Range: turn off [모두 번역] (Translate all) and enter a range such as 1-10
      or a list such as 1,3,5. Up to 50 subtitles can be selected in this mode.
    - All/remaining: turn on [모두 번역] and enter a starting subtitle number.
      The app processes that subtitle through the end of the file.
 4) Click [AI 번역] (AI translation) or press Ctrl+Enter.
-   The request batch size is 10–100 subtitles; the default is 30. Context is sent
-   together, and results are applied only when subtitle IDs and counts match.
+   The app completes all stages for each batch before moving on. The default
+   batch size is 30. Input limits and selection gaps can produce smaller batches.
+   Only results with matching subtitle IDs are applied.
 5) Read the results. Double-click a translation cell to make corrections.
 6) Click [병합하기] (Merge) or press Ctrl+S to save a new SRT.
    To keep edits made in the table, complete the merge/save operation.
@@ -88,8 +100,9 @@ correct the file so the counts match before merging.
 
 6. Models, languages, and glossary
 
-Gemini: Gemini 4 Argon, Gemini 3.1 Pro Preview, Gemini 3.7 Flash
-GPT: GPT-6.1 Sol, GPT-6 Sol, GPT-6 Luna, GPT-5.6 Sol, GPT-5.6 Terra, GPT-5.6 Luna
+Gemini: Gemini 4 Hydrogen, Gemini 4 Neon, Gemini 4 Carbon, Gemini 4 Argon,
+Gemini 3.8 Flash, Gemini 3.5 Flash-Lite, Gemini 3.1 Pro Preview
+GPT: GPT-6.2 Sol, GPT-6.3 Astra, GPT-6.2 Astra, GPT-6.1 Terra, GPT-6 Sol, GPT-6 Luna
 
 A listed model may still be unavailable because of account, region, billing, or
 provider policy. Up to 10 target languages are shown for the selected model;
@@ -97,8 +110,8 @@ Korean, Russian, and English are always included. The extraction language code
 controls the TXT filename. The AI target language controls the translation.
 
 Use [모델 노출] (Model visibility) below the model list to select Recommended
-(default), All, or Custom. Recommended shows three models per provider: all three
-registered Gemini models, and GPT 6.1 Sol, 6 Sol, and 6 Luna. All shows every model
+(default), All, or Custom. Recommended shows Gemini 4 Hydrogen, 4 Neon, and 3.5 Flash-Lite,
+plus GPT 6.2 Sol, 6.1 Terra, and 6 Luna. All shows every model
 registered in the app. In Custom mode, click [모델 선택…] (Select models), choose
 at least one model, and apply. The mode and custom list are saved for the next launch.
 If the selected model becomes hidden, the first visible model from the same provider
@@ -111,16 +124,45 @@ levels and their uses. The current applied level is described only in the ? help
 the model selection list does not show reasoning information.
 Reasoning levels cannot be changed in the app.
 
-Press F3 to open the glossary. Enter one source-term:target-term pair per line.
-The glossary is sent as a translation instruction; verify its use in the result.
-Click [프롬프트 미리보기] (Prompt preview) to inspect the translation instructions.
+Translation stages and models
+By default, every stage follows the main model. Open [상세 설정] (Details) or
+F2 > [번역 단계] (Stages) and enable [단계별 AI 모델 직접 지정] to choose models
+by stage. Changing the main model affects only linked stages. If the visibility
+list hides the main model, confirm the replacement before sending data.
+Each active provider requires a key and transfer consent. A single-use key
+covers the entire job, including reviews and retries.
+
+Glossary
+Press F3, select a language and template, enter the source and target terms,
+and click [추가/수정] (Add or edit).
+- [참고] allows alternatives that fit the context.
+- [표준], the default, allows grammatical changes. Forms such as Анны for Анна
+  are flagged for review when the app cannot confirm the inflection.
+- [엄격] requires exact spelling, including case and spaces, as in Xdiz.
+
+Click a cell in [적용 강도] once and choose a level for that term only.
+[기본값 사용] follows the template default. For example, 기본값(표준) means
+the term currently inherits Standard. Changing the default affects only
+inherited terms. Hover over a level to see its description.
+To change several terms, select them with Ctrl or Shift and use [개별 강도]
+below the list or the right-click menu. Save with [확인] or Ctrl+S.
+[취소] discards changes. You can import older nine-column CSV files.
+The eleven-column export includes both template and individual levels.
+
+[프롬프트 미리보기] shows matched terms and instructions for each stage.
+Optional glossary review uses the last active model for up to one extra
+pass on subtitles with unresolved terms. Additional API charges may apply.
 
 7. Review and editing
 
 - Double-click a translation cell: apply with Enter or by clicking elsewhere;
   cancel the edit with Esc.
 - Ctrl+F: search original and translated text. Use Find or Enter for the next hit.
-- F4 or [검토 필요 찾기] (Find review items): move through warning items.
+- F4 moves through glossary, length, missing text and failed stage warnings.
+- Right-click a row and choose [단계별 번역 결과 보기] to compare stages and
+  check outstanding issues. Click [적용] to restore a result. Ctrl+Z undoes
+  the change and Ctrl+Y reapplies it. History lasts for the current file
+  session. The exported SRT contains only the applied text.
 - The default length warning applies when an individual displayed translation
   line exceeds 45 characters. In the review settings, enable/disable this warning
   and choose a threshold from 10 to 200 characters.
@@ -158,10 +200,12 @@ EXE to another PC does not transfer settings or keys. To remove local data,
 close the app and delete this user-data folder. Back up settings or glossary
 data you want to keep to a safe location under your control first.
 
-Starting AI translation sends selected subtitles, instructions, target language,
-glossary, and context to Google or OpenAI. Use only content you are authorized
-to transmit. The app does not automatically send feedback or usage telemetry to
-the developer. See the included PRIVACY.md and the provider's policies for details.
+Each active provider (Google or OpenAI) receives subtitles, instructions,
+target language and relevant terms. Context may include up to five subtitles
+on each side outside your selection, earlier translations, output from another
+model and review findings. Use only content you are authorized to transmit.
+The app does not automatically send feedback or usage telemetry to the developer.
+See the included PRIVACY.md and the provider's policies for details.
 
 10. Manual updates
 

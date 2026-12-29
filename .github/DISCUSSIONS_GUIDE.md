@@ -26,7 +26,7 @@ SubBridgeAI 공개 베타를 사용해 주셔서 감사합니다. 사용 후기,
 
 ## 다운로드와 설명서
 
-- [공개 베타 다운로드](https://github.com/qwerzxc1090/SubBridgeAI/releases/tag/v0.1.0-beta.5)
+- [공개 베타 다운로드](https://github.com/qwerzxc1090/SubBridgeAI/releases/tag/v0.1.0-beta.6)
 - [한국어·영어 사용자 설명서](https://github.com/qwerzxc1090/SubBridgeAI#readme)
 
 현재 공개 베타는 코드 서명이 없습니다. 공식 다운로드 출처와 SHA-256을 확인하세요. AI 번역에는 사용자 본인의 API 키가 필요하며 API 사용료는 별도입니다.
