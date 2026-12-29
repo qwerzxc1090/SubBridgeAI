@@ -1,20 +1,26 @@
 # SubBridgeAI · AI 자막 번역과 검수
 
-[English guide](guide/en.md) · Windows 10/11 x64 · 설치 없이 실행 · [v0.1.0-beta.7](https://github.com/qwerzxc1090/SubBridgeAI/releases/tag/v0.1.0-beta.7)
+**AI subtitle translator & SRT editor for Windows**　[English README](README.en.md) · [English guide](guide/en.md) · [한국어 설명서](guide/ko.md)
 
-SRT 파일을 열고 **Gemini·GPT·Claude**로 번역하세요. 용어집에 등록한 이름이 다르게 번역된 줄을 찾아 원문과 비교하고, 원래 타임코드에 맞춰 새 SRT로 저장할 수 있습니다.
+[v0.1.0-beta.8](https://github.com/qwerzxc1090/SubBridgeAI/releases/tag/v0.1.0-beta.8) · Windows 10/11 x64 · 설치 없이 실행 · 무료 프로그램 / Portable freeware
 
-> **AI 번역에는 본인 API 키가 필요하며 별도 비용이 발생할 수 있습니다.**
+**Gemini·GPT·Claude**로 SRT를 번역하고 용어집과 다른 이름이나 빠진 문장을 찾아 원문과 비교하세요. 검토한 번역은 원래 타임코드로 저장할 수 있습니다.
+
+Translate, review and refine subtitles in up to three stages. Check names against your glossary, compare drafts and save the original timing.
+
+> **AI 번역·검수에는 본인 API 키가 필요하며 별도 비용이 발생할 수 있습니다.**
 >
-> 프로그램은 무료입니다. 자막 편집·추출·병합은 키 없이 사용할 수 있습니다. [API 키 등록](guide/ko.md#api-키-등록) · [비용과 전송 범위](guide/ko.md#비용과-개인정보)
+> **AI translation and review require your own API key and may incur additional charges.**
 >
-> **AI translation requires your own API key and may incur additional charges.** Editing and merging are free.
+> 기존 자막 편집·추출·병합은 키 없이 무료입니다. [Work offline](guide/en.md#work-offline) · [비용과 전송 범위](guide/ko.md#비용과-개인정보)
 
-[![포터블 ZIP 다운로드 · 설명서 포함 / Download portable ZIP](guide/images/download-zip.svg)](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.7/SubBridgeAI-v0.1.0-beta.7-windows-x64.zip) [![실행 파일만 다운로드 / Download EXE only](guide/images/download-exe.svg)](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.7/SubBridgeAI-v0.1.0-beta.7-windows-x64.exe)
+[![한국어 포터블 ZIP 다운로드](guide/images/get-ko.svg)](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.8/SubBridgeAI-v0.1.0-beta.8-windows-x64.zip) [![Download English portable ZIP](guide/images/get-en.svg)](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.8/SubBridgeAI-v0.1.0-beta.8-windows-x64-en.zip)
 
-처음이라면 [**포터블 ZIP**](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.7/SubBridgeAI-v0.1.0-beta.7-windows-x64.zip)을 받으세요. 파일을 확인하고 **모두 압축 풀기**를 선택한 뒤 폴더 안의 EXE를 실행합니다. [EXE 한 파일](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.7/SubBridgeAI-v0.1.0-beta.7-windows-x64.exe)로도 실행할 수 있습니다. 별도 설치나 Python, GitHub 로그인이 필요 없습니다.
+[한국어 EXE만 받기](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.8/SubBridgeAI-v0.1.0-beta.8-windows-x64.exe) · [English EXE only](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.8/SubBridgeAI-v0.1.0-beta.8-windows-x64-en.exe) · [파일 확인](guide/ko.md#파일-확인) · [Verify files](guide/en.md#verify-your-file) · [이전 버전 / Releases](https://github.com/qwerzxc1090/SubBridgeAI/releases)
 
-미서명 베타입니다. [파일 확인과 Windows 경고 안내](guide/ko.md#파일-확인) · [이전 버전](https://github.com/qwerzxc1090/SubBridgeAI/releases) · [업데이트 내역](CHANGELOG.md)
+**처음이라면** 원하는 메뉴 언어의 ZIP 하나를 받아 **모두 압축 풀기** 후 EXE를 실행하세요. 미서명 공개 베타입니다. 앱 오른쪽 위의 **English** 링크나 [F2 → 언어 / Language](guide/ko.md#메뉴-언어)에서 언제든 언어를 바꿀 수 있습니다.
+
+**First time?** Choose one ZIP, verify the file, select **Extract All** and run the EXE. This unsigned beta needs no installer, Python or GitHub account. [Switch the interface](guide/en.md#interface-language) without changing the subtitle language.
 
 [사용 설명서](guide/ko.md)　[FAQ](guide/ko.md#자주-묻는-질문)　[질문하기](https://github.com/qwerzxc1090/SubBridgeAI/discussions/new?category=%EC%A7%88%EB%AC%B8-%EB%8B%B5%EB%B3%80)　[오류 신고](https://github.com/qwerzxc1090/SubBridgeAI/issues/new?template=bug_report.yml)　[기능 제안](https://github.com/qwerzxc1090/SubBridgeAI/discussions/new?category=%EA%B0%9C%EC%84%A0-%EC%9A%94%EC%B2%AD)
 
@@ -65,7 +71,7 @@ SRT 파일을 열고 **Gemini·GPT·Claude**로 번역하세요. 용어집에 �
 
 ## 한국어 사용 설명서
 
-[첫 실행부터 저장까지](guide/ko.md) · [한·영 설명서 ZIP](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.7/SubBridgeAI-v0.1.0-beta.7-user-guides-ko-en.zip) · [설정과 단축키](readme.txt) · [수동 업데이트](guide/ko.md#업데이트)
+[첫 실행부터 저장까지](guide/ko.md) · [한·영 설명서 ZIP](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.8/SubBridgeAI-v0.1.0-beta.8-user-guides-ko-en.zip) · [설정과 단축키](readme.txt) · [수동 업데이트](guide/ko.md#업데이트)
 
 [게시판 이용 안내](https://github.com/qwerzxc1090/SubBridgeAI/discussions/1) · [질문 검색](https://github.com/qwerzxc1090/SubBridgeAI/discussions/categories/%EC%A7%88%EB%AC%B8-%EB%8B%B5%EB%B3%80) · [사용 팁](https://github.com/qwerzxc1090/SubBridgeAI/discussions/categories/general) · [후기 작성](https://github.com/qwerzxc1090/SubBridgeAI/discussions/new?category=%EC%82%AC%EC%9A%A9%EC%9E%90-%ED%9B%84%EA%B8%B0) · [비공개 보안 신고](https://github.com/qwerzxc1090/SubBridgeAI/security/advisories/new)
 
@@ -73,15 +79,9 @@ SRT 파일을 열고 **Gemini·GPT·Claude**로 번역하세요. 용어집에 �
 
 ## English user guide
 
-[Download ZIP](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.7/SubBridgeAI-v0.1.0-beta.7-windows-x64.zip) · [EXE only](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.7/SubBridgeAI-v0.1.0-beta.7-windows-x64.exe) · [Start here](guide/en.md) · [FAQ](guide/en.md#faq) · [Ask a question](https://github.com/qwerzxc1090/SubBridgeAI/discussions/new?category=%EC%A7%88%EB%AC%B8-%EB%8B%B5%EB%B3%80) · [Report a bug](https://github.com/qwerzxc1090/SubBridgeAI/issues/new?template=bug_report.yml) · [Suggest a feature](https://github.com/qwerzxc1090/SubBridgeAI/discussions/new?category=%EA%B0%9C%EC%84%A0-%EC%9A%94%EC%B2%AD)
+[**English downloads & quick start**](README.en.md) · [API keys](guide/en.md#api-keys) · [Compare models](guide/en.md#choosing-a-model) · [FAQ](guide/en.md#faq) · [Version history](CHANGELOG.md)
 
-SubBridgeAI is a portable **AI subtitle translator and SRT editor for Windows**. Translate with Gemini, GPT or Claude, check names against your glossary, and press **F4** to jump to flagged lines. Compare the Korean original and English translation in the [example screenshot](guide/images/dev-main.png). It shows fictional dialogue between two BTS fans and simulated translations.
-
-The interface is in Korean. [Follow the English walkthrough](guide/en.md) for button labels. **AI translation and review require your own API key and may incur additional charges.** You can edit and merge existing subtitles for free without a key.
-
-**New in beta.7** · [Set up Claude](guide/en.md#set-up-a-claude-key) and choose Sonnet 5.6, Opus 5.6 or Haiku 5.5. [Combine Gemini, GPT and Claude](guide/en.md#combine-models-across-stages) across up to three stages. The last model can [recheck glossary terms](guide/en.md#glossary). Each provider needs its own key and may receive earlier translations.
-
-Saved Argon selections move to [paid-only Carbon](https://aistudio.google.com/docs/pricing#gemini-4-carbon). Review model choices and costs before sending any text. [Practice offline](guide/en.md#work-offline) · [Verify your download](guide/en.md#verify-your-file) · [Release notes](https://github.com/qwerzxc1090/SubBridgeAI/releases/tag/v0.1.0-beta.7) · [Share feedback](https://github.com/qwerzxc1090/SubBridgeAI/discussions/new?category=%EC%82%AC%EC%9A%A9%EC%9E%90-%ED%9B%84%EA%B8%B0)
+See the [English app screenshot](guide/images/en/dev-main.png) or [compare one cue across three stages](guide/images/en/dev-compare.png). Press **F4** to move to the next flagged cue.
 
 ---
 

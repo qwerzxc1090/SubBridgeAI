@@ -4,13 +4,23 @@
 
 | 버전 / Version | 주요 변경 / Highlights |
 | --- | --- |
-| **[v0.1.0-beta.7](https://github.com/qwerzxc1090/SubBridgeAI/releases/tag/v0.1.0-beta.7)** · 2026-12-29 | Claude 모델 3개, 단계별 교차 검수, Argon 설정 이전 / Three Claude models, mixed-provider review and Argon migration |
+| **[v0.1.0-beta.8](https://github.com/qwerzxc1090/SubBridgeAI/releases/tag/v0.1.0-beta.8)** · 2026-12-29 | 한국어·영어 UI 전환, 영어 기본 EXE와 ZIP, 배율별 레이아웃 / English UI, separate English downloads and adaptive layouts |
+| [v0.1.0-beta.7](https://github.com/qwerzxc1090/SubBridgeAI/releases/tag/v0.1.0-beta.7) · 2026-12-29 | Claude 모델 3개, 단계별 교차 검수, Argon 설정 이전 / Three Claude models, mixed-provider review and Argon migration |
 | [v0.1.0-beta.6](https://github.com/qwerzxc1090/SubBridgeAI/releases/tag/v0.1.0-beta.6) · 2026-12-29 | 1~3단계 번역, 자막별 용어 확인·추가 검수, 결과 비교와 복원 / Up to three stages, selective glossary review and result comparison |
 | [v0.1.0-beta.5](https://github.com/qwerzxc1090/SubBridgeAI/releases/tag/v0.1.0-beta.5) · 2026-10-27 | 모델 노출 설정, 추천·사용자 정의 목록, 한·영 설명서 / Model visibility, recommended and custom lists, bilingual manuals |
 
-세 공개 버전은 모두 미서명 Windows x64 베타입니다. beta.1~4는 과거 개발 기록입니다. [지원 모델 확인](guide/ko.md#모델-선택)
+네 공개 버전은 모두 미서명 Windows x64 베타입니다. beta.1~4는 과거 개발 기록입니다. [지원 모델 확인](guide/ko.md#모델-선택)
 
-All three downloads are unsigned Windows x64 betas. Entries for beta.1–4 describe earlier development. [Check current models](guide/en.md#models).
+All four releases are unsigned Windows x64 betas. Entries for beta.1–4 describe earlier development. [Check current models](guide/en.md#models).
+
+## [0.1.0-beta.8] - 2026-12-29
+
+[한국어 ZIP](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.8/SubBridgeAI-v0.1.0-beta.8-windows-x64.zip) · [한국어 EXE](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.8/SubBridgeAI-v0.1.0-beta.8-windows-x64.exe) · [English ZIP](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.8/SubBridgeAI-v0.1.0-beta.8-windows-x64-en.zip) · [English EXE](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.8/SubBridgeAI-v0.1.0-beta.8-windows-x64-en.exe) · [Release notes](https://github.com/qwerzxc1090/SubBridgeAI/releases/tag/v0.1.0-beta.8)
+
+- [언어 설정](guide/ko.md#메뉴-언어)에서 한국어, 영어, Windows 표시 언어에 맞추기를 선택할 수 있습니다. 확인하면 자막과 번역 대상 언어를 유지한 채 화면이 바뀝니다.
+- 글자 폭과 화면 배율에 따라 메뉴와 강도 목록의 너비를 조절합니다. 창이 좁으면 도구 모음이 여러 줄로 나뉩니다.
+- [Switch the interface](guide/en.md#interface-language) without losing edits. The English edition starts in English. Each edition remembers its language, while the glossary and other settings are shared.
+- Menus and glossary controls adapt to text width and display scaling. Translation and glossary rules are unchanged.
 
 ## [0.1.0-beta.7] - 2026-12-29
 

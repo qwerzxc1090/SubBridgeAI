@@ -2,15 +2,15 @@
 
 최종 수정일: 2026-12-29
 
-**English summary** · Opening, editing and merging files do not require AI. AI features send selected content, instructions, glossary terms, up to five surrounding subtitles on each side and earlier results to the provider chosen for each stage. Another provider may receive those results. Use only authorized material and review provider terms and charges. Settings and logs remain on your PC. Only the encrypted key option persists keys between sessions. [Costs and privacy](https://github.com/qwerzxc1090/SubBridgeAI/blob/main/guide/en.md#costs-and-privacy) · [Private reports](https://github.com/qwerzxc1090/SubBridgeAI/security/advisories/new)
+**English summary** · Opening, editing and merging files do not require AI. AI features send selected content, instructions, glossary terms, up to five surrounding subtitles on each side and earlier results to the provider chosen for each stage. Another provider may receive those results. Use only authorized material and review provider terms and charges. The English and Korean editions store their interface languages separately. They share your other settings and glossary under the same Windows account. Settings and logs remain on your PC. Only the encrypted key option persists keys between sessions. [Costs and privacy](https://github.com/qwerzxc1090/SubBridgeAI/blob/main/guide/en.md#costs-and-privacy) · [Private reports](https://github.com/qwerzxc1090/SubBridgeAI/security/advisories/new)
 
 프로그램/공급자: SubBridgeAI / 안김 소프트
 
 ## 적용 버전 / Versions
 
-**v0.1.0-beta.7** · Google Gemini, OpenAI GPT, Anthropic Claude를 지원합니다. 단계별 모델을 다르게 지정하면 앞선 번역이 다른 공급자에게 전달될 수 있습니다. [키 설정](https://github.com/qwerzxc1090/SubBridgeAI/blob/main/guide/ko.md#claude-키-등록) · [단계별 전송](https://github.com/qwerzxc1090/SubBridgeAI/blob/main/guide/ko.md#단계별-조합)
+**v0.1.0-beta.8** · Google Gemini, OpenAI GPT, Anthropic Claude를 지원합니다. 단계별 모델을 다르게 지정하면 앞선 번역이 다른 공급자에게 전달될 수 있습니다. [키 설정](https://github.com/qwerzxc1090/SubBridgeAI/blob/main/guide/ko.md#claude-키-등록) · [단계별 전송](https://github.com/qwerzxc1090/SubBridgeAI/blob/main/guide/ko.md#단계별-조합)
 
-**v0.1.0-beta.7** supports Gemini, GPT and Claude. Each active provider may receive earlier translations. [Key setup](https://github.com/qwerzxc1090/SubBridgeAI/blob/main/guide/en.md#set-up-a-claude-key) · [Combining models](https://github.com/qwerzxc1090/SubBridgeAI/blob/main/guide/en.md#combine-models-across-stages)
+**v0.1.0-beta.8** supports Gemini, GPT and Claude. Each active provider may receive earlier translations. [Key setup](https://github.com/qwerzxc1090/SubBridgeAI/blob/main/guide/en.md#set-up-a-claude-key) · [Combining models](https://github.com/qwerzxc1090/SubBridgeAI/blob/main/guide/en.md#combine-models-across-stages)
 
 ## 처리 개요
 
@@ -37,7 +37,7 @@ Gemini API의 무상 서비스는 입력과 출력이 제품 개선에 사용되
 
 Claude Sonnet 5.6, Claude Opus 5.6, Claude Haiku 5.5는 Anthropic의 API 보관 정책을 따릅니다. 특히 Opus 5.6은 보관 면제 자격이 있는 조직을 제외하고 30일 보관이 필요합니다. 앱에서 API 키를 지워도 공급자가 이미 받은 자료가 삭제되거나 키가 폐기되지는 않습니다.
 
-**Claude API** · Use a [single-workspace API key](https://platform.claude.com/keys/api-keys) under **F2 → 보안 → Claude API 키**. The app requests consent before first use. The next stage can receive output from a different provider. Opus 5.6 requires 30-day retention unless your organization qualifies for zero data retention. Removing a key locally does not revoke it or delete prior transfers.
+**Claude API** · Use a [single-workspace API key](https://platform.claude.com/keys/api-keys) under **F2 → Security → Claude API key**. The app requests consent before first use. The next stage can receive output from a different provider. Opus 5.6 requires 30-day retention unless your organization qualifies for zero data retention. Removing a key locally does not revoke it or delete prior transfers.
 
 공급자별 공식 정책을 확인하세요.
 
@@ -48,11 +48,11 @@ Claude Sonnet 5.6, Claude Opus 5.6, Claude Haiku 5.5는 Anthropic의 API 보관 
 
 ## 로컬 데이터와 삭제
 
-프로그램은 설정, 용어집, 화면 배치 및 작업 로그를 로컬에 저장할 수 있습니다. 프로그램의 보안 설정에서 공급자별 키 또는 모든 키를 삭제할 수 있습니다. 전체 로컬 데이터는 프로그램 종료 후 위 Local AppData 폴더를 사용자가 직접 삭제하여 제거할 수 있습니다.
+프로그램은 설정, 용어집, 화면 배치 및 작업 로그를 로컬에 저장할 수 있습니다. 한국어판과 영어판은 메뉴 언어를 따로 기억하며 같은 Windows 계정에서 나머지 설정과 용어집을 공유합니다. 프로그램의 보안 설정에서 공급자별 키 또는 모든 키를 삭제할 수 있습니다. 전체 로컬 데이터는 프로그램 종료 후 위 Local AppData 폴더를 사용자가 직접 삭제하여 제거할 수 있습니다.
 
 ## 비용과 번역 결과
 
-사용한 공급자 계정에서 API 요금과 할당량을 확인하세요. Claude를 사용한다면 [Anthropic 사용량](https://platform.claude.com/spending/api-usage)과 [요금표](https://platform.claude.com/docs/en/about-claude/pricing)도 확인하세요. [Google 정책](https://aistudio.google.com/docs/models/gemini-4-argon)에 따라 신규 프로젝트는 Gemini 4 Argon을 호출할 수 없고 기존 요청은 [유료 Carbon](https://aistudio.google.com/docs/pricing#gemini-4-carbon)으로 연결됩니다. beta.7은 저장된 Argon 선택을 Carbon으로 바꿉니다. AI 번역은 부정확할 수 있으므로 게시·배포·업무 사용 전에 반드시 검수하세요.
+사용한 공급자 계정에서 API 요금과 할당량을 확인하세요. Claude를 사용한다면 [Anthropic 사용량](https://platform.claude.com/spending/api-usage)과 [요금표](https://platform.claude.com/docs/en/about-claude/pricing)도 확인하세요. [Google 정책](https://aistudio.google.com/docs/models/gemini-4-argon)에 따라 신규 프로젝트는 Gemini 4 Argon을 호출할 수 없고 기존 요청은 [유료 Carbon](https://aistudio.google.com/docs/pricing#gemini-4-carbon)으로 연결됩니다. beta.7부터 저장된 Argon 선택을 Carbon으로 바꿉니다. AI 번역은 부정확할 수 있으므로 게시·배포·업무 사용 전에 반드시 검수하세요.
 
 ## 문의
 

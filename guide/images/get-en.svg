@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="232" height="64" viewBox="0 0 232 64" role="img" aria-label="English ZIP">
+  <title>English ZIP</title>
+  <rect x="1" y="1" width="230" height="62" rx="10" fill="#16599A" stroke="#3473B4"/>
+  <g fill="none" stroke="white" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M29 19v17m-7-7 7 7 7-7m-18 9v4a2 2 0 0 0 2 2h18a2 2 0 0 0 2-2v-4"/>
+  </g>
+  <g fill="#fff" font-family="Segoe UI,Malgun Gothic,Apple SD Gothic Neo,sans-serif">
+    <text x="54" y="28" font-size="17" font-weight="700">English ZIP</text>
+    <text x="54" y="47" font-size="12.5">Windows x64  ·  38.7 MB</text>
+  </g>
+</svg>

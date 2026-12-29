@@ -1,6 +1,6 @@
 ## SubBridgeAI 처음 사용하기 · Start here
 
-**[Windows 다운로드와 빠른 시작](https://github.com/qwerzxc1090/SubBridgeAI#readme)** · [한국어 설명서](https://github.com/qwerzxc1090/SubBridgeAI/blob/main/guide/ko.md) · [English guide](https://github.com/qwerzxc1090/SubBridgeAI/blob/main/guide/en.md) · [업데이트 소식 / Releases](https://github.com/qwerzxc1090/SubBridgeAI/releases)
+**[Windows 다운로드와 빠른 시작](https://github.com/qwerzxc1090/SubBridgeAI#readme)** · [한국어 설명서](https://github.com/qwerzxc1090/SubBridgeAI/blob/main/guide/ko.md) · [English downloads & quick start](https://github.com/qwerzxc1090/SubBridgeAI/blob/main/README.en.md) · [English guide](https://github.com/qwerzxc1090/SubBridgeAI/blob/main/guide/en.md) · [업데이트 소식 / Releases](https://github.com/qwerzxc1090/SubBridgeAI/releases)
 
 읽기와 다운로드에는 로그인이 필요 없습니다. 글을 쓰려면 GitHub에 로그인하세요. 한국어와 영어 모두 환영합니다.
 
@@ -8,13 +8,15 @@
 
 ### 자주 묻는 질문
 
-**Claude는 어디서 쓰나요?** [v0.1.0-beta.7 다운로드](https://github.com/qwerzxc1090/SubBridgeAI/releases/tag/v0.1.0-beta.7) 후 SRT를 열고 **AI 모델**에서 Claude Sonnet 5.6, Opus 5.6, Haiku 5.5를 선택하세요. 보이지 않으면 창 제목의 버전과 **모델 노출 → 전체**를 확인하세요. [Claude 키 등록](https://github.com/qwerzxc1090/SubBridgeAI/blob/main/guide/ko.md#claude-키-등록)
+**메뉴 언어는 어떻게 바꾸나요?** [F2 → 언어 / Language](https://github.com/qwerzxc1090/SubBridgeAI/blob/main/guide/ko.md#메뉴-언어)에서 한국어·English·Windows 언어 사용 중 하나를 고르고 확인을 누르세요. 번역 대상 언어는 AI 모델 옆에서 고릅니다.
+
+**Claude는 어디서 쓰나요?** [v0.1.0-beta.8 다운로드](https://github.com/qwerzxc1090/SubBridgeAI/releases/tag/v0.1.0-beta.8) 후 SRT를 열고 **AI 모델**에서 Claude Sonnet 5.6, Opus 5.6, Haiku 5.5를 선택하세요. 보이지 않으면 창 제목의 버전과 **모델 노출 → 전체**를 확인하세요. [Claude 키 등록](https://github.com/qwerzxc1090/SubBridgeAI/blob/main/guide/ko.md#claude-키-등록)
 
 **키가 세 개 다 필요한가요?** [키 없이 두 줄로 저장 연습](https://github.com/qwerzxc1090/SubBridgeAI/blob/main/guide/ko.md#키-없이-시작)도 가능합니다. AI 번역에는 활성 단계에서 쓸 공급자별로 본인 API 키가 필요하며 별도 비용이 발생할 수 있습니다. Claude만 쓴다면 [워크스페이스 한 곳의 키](https://platform.claude.com/keys/api-keys)를 **F2 → 보안 → Claude API 키**에 등록하세요. [단계별 모델 직접 지정](https://github.com/qwerzxc1090/SubBridgeAI/blob/main/guide/ko.md#단계별-조합)을 켜면 Gemini·GPT·Claude를 조합할 수 있습니다.
 
 **용어집은 언제 다시 검사하나요?** [F2 → 번역 단계](https://github.com/qwerzxc1090/SubBridgeAI/blob/main/guide/ko.md#용어집)에서 자동 재검수를 켜면 미해결 표준·엄격 용어가 있는 자막만 마지막 활성 모델로 최대 한 번 더 검수합니다. 추가 비용이 들 수 있습니다.
 
-**Argon은 어떻게 바뀌나요?** [Google 안내](https://aistudio.google.com/docs/models/gemini-4-argon)에 따라 신규 프로젝트는 Argon을 호출할 수 없고 기존 요청은 [유료 전용 Carbon](https://aistudio.google.com/docs/pricing#gemini-4-carbon)으로 연결됩니다. beta.7은 저장된 Argon 선택을 자동 이전합니다. 번역 전에 모델과 요금을 확인하세요.
+**Argon은 어떻게 바뀌나요?** [Google 안내](https://aistudio.google.com/docs/models/gemini-4-argon)에 따라 신규 프로젝트는 Argon을 호출할 수 없고 기존 요청은 [유료 전용 Carbon](https://aistudio.google.com/docs/pricing#gemini-4-carbon)으로 연결됩니다. beta.7부터 저장된 Argon 선택을 자동 이전합니다. 번역 전에 모델과 요금을 확인하세요.
 
 ### 어디에 쓰면 되나요?
 
@@ -34,13 +36,15 @@
 
 ### English
 
-**Where is Claude?** [Download v0.1.0-beta.7](https://github.com/qwerzxc1090/SubBridgeAI/releases/tag/v0.1.0-beta.7), open an SRT and select Sonnet 5.6, Opus 5.6 or Haiku 5.5. If missing, check your version and select **모델 노출 → 전체** (All). [Set up Claude](https://github.com/qwerzxc1090/SubBridgeAI/blob/main/guide/en.md#set-up-a-claude-key).
+**Need the English interface?** [Download the English edition](https://github.com/qwerzxc1090/SubBridgeAI/blob/main/README.en.md) or select English in **F2 → Language**. Click **OK** to apply. [See the controls](https://github.com/qwerzxc1090/SubBridgeAI/blob/main/guide/en.md#interface-language).
 
-**Do I need three keys?** [Try two subtitles offline](https://github.com/qwerzxc1090/SubBridgeAI/blob/main/guide/en.md#work-offline) without a key. AI translation requires your own API key for each active provider and may incur additional charges. For Claude alone, add a [single-workspace key](https://platform.claude.com/keys/api-keys) in **F2 → 보안 → Claude API 키**. [Per-stage selection](https://github.com/qwerzxc1090/SubBridgeAI/blob/main/guide/en.md#combine-models-across-stages) lets you combine Gemini, GPT and Claude.
+**Where is Claude?** [Download v0.1.0-beta.8](https://github.com/qwerzxc1090/SubBridgeAI/releases/tag/v0.1.0-beta.8), open an SRT and select Sonnet 5.6, Opus 5.6 or Haiku 5.5. If missing, check your version and select **Show → All**. [Set up Claude](https://github.com/qwerzxc1090/SubBridgeAI/blob/main/guide/en.md#set-up-a-claude-key).
+
+**Do I need three keys?** [Try two subtitles offline](https://github.com/qwerzxc1090/SubBridgeAI/blob/main/guide/en.md#work-offline) without a key. AI translation requires your own API key for each active provider and may incur additional charges. For Claude alone, add a [single-workspace key](https://platform.claude.com/keys/api-keys) in **F2 → Security → Claude API key**. [Per-stage selection](https://github.com/qwerzxc1090/SubBridgeAI/blob/main/guide/en.md#combine-models-across-stages) lets you combine Gemini, GPT and Claude.
 
 **When are terms rechecked?** Enable [glossary review](https://github.com/qwerzxc1090/SubBridgeAI/blob/main/guide/en.md#glossary) to have the final model recheck affected cues with unresolved standard or strict terms at most once. Additional charges may apply.
 
-**What about Argon?** [Google](https://aistudio.google.com/docs/models/gemini-4-argon) blocks new projects from using Argon and routes existing requests to [paid-only Carbon](https://aistudio.google.com/docs/pricing#gemini-4-carbon). Beta.7 migrates saved selections. Check models and costs before translating.
+**What about Argon?** [Google](https://aistudio.google.com/docs/models/gemini-4-argon) blocks new projects from using Argon and routes existing requests to [paid-only Carbon](https://aistudio.google.com/docs/pricing#gemini-4-carbon). Since beta.7 the app migrates saved selections. Check models and costs before translating.
 
 [FAQ](https://github.com/qwerzxc1090/SubBridgeAI/blob/main/guide/en.md#faq) · [Search discussions](https://github.com/qwerzxc1090/SubBridgeAI/discussions) · [Ask a question](https://github.com/qwerzxc1090/SubBridgeAI/discussions/new?category=%EC%A7%88%EB%AC%B8-%EB%8B%B5%EB%B3%80) · [Request a feature](https://github.com/qwerzxc1090/SubBridgeAI/discussions/new?category=%EA%B0%9C%EC%84%A0-%EC%9A%94%EC%B2%AD) · [Share feedback](https://github.com/qwerzxc1090/SubBridgeAI/discussions/new?category=%EC%82%AC%EC%9A%A9%EC%9E%90-%ED%9B%84%EA%B8%B0) · [Share a tip in General](https://github.com/qwerzxc1090/SubBridgeAI/discussions/new?category=general)
 

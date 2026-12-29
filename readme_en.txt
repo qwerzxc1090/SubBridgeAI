@@ -1,14 +1,30 @@
 SubBridgeAI User Guide — English
-Public beta v0.1.0-beta.7 | 2026-12-29 | 안김 소프트 (Angim Soft)
+Public beta v0.1.0-beta.8 | 2026-12-29 | 안김 소프트 (Angim Soft)
 한국어: readme.txt
 Illustrated guide and FAQ  https://github.com/qwerzxc1090/SubBridgeAI/blob/main/guide/en.md
 
 AI translation requires your own API key and may incur additional charges.
 Editing and merging existing subtitles are free and require no key.
 
-New in beta.7
+New in beta.8
+- Choose a download ending in -en.zip or -en.exe to start in English.
+  The other edition starts in Korean. Both have the same features.
+- Click the language link at the top right or press F2 and open Language.
+  Select English, Korean or Use Windows language and click OK.
+  In Korean, click English at the top right, select English, then click 확인.
+  The change applies immediately. Cancel keeps your previous setting.
+- The Windows option uses Korean for a Korean display language and English
+  otherwise. Restart after changing the Windows display language.
+- Each edition remembers its own interface language. Other preferences,
+  stored keys and glossaries are shared under the same Windows account.
+  Close one edition before opening the other.
+- The target next to AI model determines the translation language.
+  Changing the interface leaves subtitles and the actual AI prompt intact.
+  Previously recorded logs and legacy CSV headers keep their original text.
+
+AI translation and models
 - Claude Sonnet 5.6, Claude Opus 5.6 and Claude Haiku 5.5 are available.
-  Open [F2 → 보안] to add your Claude key. See section 3 for setup and
+  Open [F2 → Security] to add your Claude key. See section 3 for setup and
   section 6 for model combinations.
 - The main model handles all stages by default. You can choose Gemini, GPT
   and Claude by stage. Each active provider requires a key and consent.
@@ -18,7 +34,7 @@ New in beta.7
 
 Translation and review
 - Choose one to three translation stages. Two stages are enabled by default.
-- The app now matches glossary entries per subtitle and checks the output.
+- The app matches glossary entries per subtitle and checks the output.
   Optional glossary review in F2 uses the final model for up to one extra pass
   on subtitles with unresolved Standard or Strict terms. It is off by default.
 - If a later pass breaks a previously correct Strict term, the earlier text is kept.
@@ -31,7 +47,7 @@ translations, then saving a new SRT with the original timecodes. You can transla
 inside the app with your own Gemini, OpenAI or Claude API key. Opening, editing,
 extracting, and merging SRT/TXT files can also be used without AI.
 
-The interface is currently in Korean. Korean button names are included below.
+Click ? in the app to open the guide in your selected interface language.
 
 Practice without an API key
 The example is an original, fictional conversation between two fans on their way to a BTS concert. It contains no interview excerpts or lyrics.
@@ -50,7 +66,7 @@ Save these two lines as sample.txt in UTF-8.
 Is this your first BTS concert?
 Yes. I started packing last night.
 
-Open sample.srt with [파일 열기] and sample.txt with [번역 TXT 열기]. Check both rows,
+Open sample.srt with [Open file] and sample.txt with [Open translated TXT]. Check both rows,
 then press Ctrl+S and save as sample-en.srt. Expect the original times and two English lines.
 
 2. Download and launch the public beta
@@ -70,31 +86,30 @@ Official downloads: https://github.com/qwerzxc1090/SubBridgeAI/releases
 
 - This public beta is not code signed. Windows may show an unknown publisher or
   SmartScreen warning. Verify the official download source and SHA-256 checksum.
-  A checksum verifies file equality; it does not authenticate the publisher.
+  A checksum verifies file equality. It does not authenticate the publisher.
   Do not disable security software or run files of unknown origin.
 
 3. First launch and API keys
 
 Read the terms shown by the app. To use AI translation, press F2 or click
-[설정] (Settings), then enter a key for your chosen provider on the [보안]
-(Security) tab. Read the external API transmission notice before translating.
+[Settings], then enter a key for your chosen provider on the [Security] tab. Read the external API transmission notice before translating.
 
 The distribution does not include a shared developer API key. Your provider
 account controls key issuance, charges, quotas, and model access.
-Use [Gemini API 키] for Gemini and [ChatGPT API 키] for OpenAI.
+Use [Gemini API key] for Gemini and [ChatGPT API key] for OpenAI.
 Create keys at https://aistudio.google.com/api-keys or https://platform.openai.com/api-keys
 Check usage at https://aistudio.google.com/usage or https://platform.openai.com/usage
 ChatGPT subscriptions and API usage are billed separately.
 
 Claude key setup
-1) Open [F2 → 보안 → Claude API 키 → 키 발급] and sign in to Anthropic.
+1) Open [F2 → Security → Claude API key → Get key] and sign in to Anthropic.
    https://platform.claude.com/keys/api-keys
 2) Choose Create key and, if asked, Somewhere else. Set a name and expiration.
    Select yourself (you) under Linked account and one workspace under Scope.
    Organization-wide keys are not supported by the app.
 3) Copy the key when shown. The full key is shown only once. Paste it into
-   [Claude API 키], select retention and press [확인] (OK). Use [표시] (Show)
-   and [숨기기] (Hide) in private. Review the notice before the first transfer
+   [Claude API key], select retention and press [OK]. Use [Show]
+   and [Hide] in private. Review the notice before the first transfer
    to each provider. Do not put keys in posts, subtitles, logs or screenshots.
 4) Check costs, API credits and access for your workspace.
    Key guide   https://platform.claude.com/docs/en/get-api-key
@@ -112,12 +127,12 @@ translations and statistics retain their original model names.
    https://aistudio.google.com/docs/pricing#gemini-4-carbon
 
 Choose a key retention mode:
-- [1회 사용 후 삭제] (Remove after one use): removed from memory when the
+- [Clear after one use]: removed from memory when the
   translation job ends.
-- [이번 실행 동안만] (This session only): retained while the app is running.
-- [시간제한] (Time limit): removed after the selected period. Expiration is
+- [This session only]: retained while the app is running.
+- [Time limit]: removed after the selected period. Expiration is
   deferred until a running translation completes, fails, or stops.
-- [이 PC에 암호화 저장] (Save encrypted on this PC): saved with Windows DPAPI
+- [Encrypt on this PC]: saved with Windows DPAPI
   for reuse by the same Windows user. This is not a key transfer mechanism.
 
 Keys can be removed per provider or all at once on the Security tab. Removing a
@@ -126,23 +141,23 @@ revoke the key in the provider console and issue a replacement.
 
 4. Create a translated SRT with AI
 
-1) Click [파일 열기] (Open file) to load the original SRT.
+1) Click [Open file] to load the original SRT.
    The table shows index/timecode, original text, and translated text.
-2) Select [AI 모델] (AI model), the target language and a translation mode.
-   [빠른 번역] translates once. [정밀 번역], the default, adds an accuracy review.
-   [최고 품질] adds a third pass for spoken style and subtitle length.
+2) Select [AI model], the target language and a translation mode.
+   [Fast] translates once. [Precise], the default, adds an accuracy review.
+   [Best quality] adds a third pass for spoken style and subtitle length.
    More stages can increase processing time and API usage.
 3) Select the subtitles to translate:
-   - Range: turn off [모두 번역] (Translate all) and enter a range such as 1-10
+   - Range: turn off [Translate all] and enter a range such as 1-10
      or a list such as 1,3,5. Up to 50 subtitles can be selected in this mode.
-   - All/remaining: turn on [모두 번역] and enter a starting subtitle number.
+   - All/remaining: turn on [Translate all] and enter a starting subtitle number.
      The app processes that subtitle through the end of the file.
-4) Click [AI 번역] (AI translation) or press Ctrl+Enter.
+4) Click [Translate] or press Ctrl+Enter.
    The app completes all stages for each batch before moving on. The default
    batch size is 30. Input limits and selection gaps can produce smaller batches.
    Only results with matching subtitle IDs are applied.
 5) Read the results. Double-click a translation cell to make corrections.
-6) Click [병합하기] (Merge) or press Ctrl+S to save a new SRT.
+6) Click [Merge] or press Ctrl+S to save a new SRT.
    To keep edits made in the table, complete the merge/save operation.
 
 A stop request in the progress window may not immediately end an API request
@@ -152,9 +167,9 @@ range. Translating completed subtitles again may incur additional API charges.
 5. Use a translation prepared in another tool
 
 1) Open the original SRT.
-2) Use [추출하기] (Extract) to save the source text as TXT and translate it.
-3) Click [번역 TXT 열기] (Open translation TXT) to load the translated text.
-4) Check alignment against the original subtitles, then use [병합하기] to save.
+2) Use [Extract TXT] to save the source text as TXT and translate it.
+3) Click [Open translated TXT] to load the translated text.
+4) Check alignment against the original subtitles, then use [Merge] to save.
 
 Keep one TXT line per original subtitle, in the same order. Combining or splitting
 lines can misalign later subtitles. If the app warns about a count mismatch,
@@ -172,7 +187,7 @@ provider policy. Up to 10 target languages are shown for the selected model;
 Korean, Russian, and English are always included. The extraction language code
 controls the TXT filename. The AI target language controls the translation.
 
-Use [모델 노출] (Model visibility) below the model list to select Recommended
+Use the [Show] filter to select Recommended
 (default), All, or Custom. Recommended shows Gemini 4 Hydrogen, 4 Neon, and 3.5 Flash-Lite,
 GPT-6.2 Sol, GPT-6.1 Terra and GPT-6 Luna, plus all three Claude models.
 Recommended shows nine models. All shows 15.
@@ -180,21 +195,21 @@ Recommended shows nine models. All shows 15.
 - Claude Opus 5.6 (claude-opus-5-6) for specialist review and precision
 - Claude Haiku 5.5 (claude-haiku-5-5) for quick drafts and bulk work
 The app sets Claude effort to low. Thinking counts toward the output limit.
-In Custom mode, click [모델 선택…] (Select models), choose
+In Custom mode, click [Pick models…], choose
 at least one model, and apply. The mode and custom list are saved for the next launch.
 If the selected model becomes hidden, the first visible model from the same provider
 is selected, or the first model in the list if that provider has no visible models.
-You can also edit the visibility mode and custom list in F2 Settings > [모델] (Models).
-Click [확인] (OK) or press Ctrl+S to save and update the main list; Cancel discards edits.
+You can also edit the visibility mode and custom list in F2 Settings > [Models].
+Click [OK] or press Ctrl+S to save and update the main list. Cancel discards edits.
 
 Hover over ? to the right of the translation language selector to see the selected model's supported reasoning
-levels and their uses. The current applied level is described only in the ? help;
-the model selection list does not show reasoning information.
+levels and their uses. The current applied level is described only in the ? help.
+The model selection list does not show reasoning information.
 Reasoning levels cannot be changed in the app.
 
 Translation stages and models
-By default, every stage follows the main model. Open [상세 설정] (Details) or
-F2 > [번역 단계] (Stages) and enable [단계별 AI 모델 직접 지정] to choose models
+By default, every stage follows the main model. Open [Stage settings] or
+F2 > [Stages] and enable [Choose a different model for each stage] to choose models
 by stage. Changing the main model affects only linked stages. If the visibility
 list hides the main model, confirm the replacement before sending data.
 Each active provider requires a key and transfer consent. A single-use key
@@ -202,53 +217,54 @@ covers the entire job, including reviews and retries. Only active stages
 need keys. The app checks all of them before sending a request. A failure
 never switches to another provider or model.
 
-Examples for [최고 품질] (translation → accuracy review → subtitle editing)
+Examples for [Best quality] (translation → accuracy review → subtitle editing)
 A   Claude Sonnet 5.6  → Claude Sonnet 5.6 → Claude Opus 5.6
 B   GPT-6.2 Sol        → Claude Sonnet 5.6 → GPT-6.3 Astra
 C   Gemini 4 Hydrogen  → Claude Sonnet 5.6 → Claude Opus 5.6
 Turn off per-stage selection to return to the main model. Check each stage
-in [프롬프트 미리보기]. A failed review leaves the previous valid result intact.
+in [Preview prompt]. A failed review leaves the previous valid result intact.
 
 Glossary
 Press F3, select a language and template, enter the source and target terms,
-and click [추가/수정] (Add or edit).
-- [참고] allows alternatives that fit the context.
-- [표준], the default, allows grammatical changes. Forms such as Анны for Анна
+and click [Add / Update].
+- [Flexible] allows alternatives that fit the context.
+- [Standard], the default, allows grammatical changes. Forms such as Анны for Анна
   are flagged for review when the app cannot confirm the inflection.
-- [엄격] requires exact spelling, including case and spaces, as in BTS.
+- [Strict] requires exact spelling, including case and spaces, as in BTS.
 
-Click a cell in [적용 강도] once and choose a level for that term only.
-[기본값 사용] follows the template default. For example, 기본값(표준) means
+Click a cell in [Strength] once and choose a level for that term only.
+[Use default] follows the template default. For example, Default (Standard) means
 the term currently inherits Standard. Changing the default affects only
 inherited terms. Hover over a level to see its description.
-To change several terms, select them with Ctrl or Shift and use [개별 강도]
-below the list or the right-click menu. Save with [확인] or Ctrl+S.
-[취소] discards changes. You can import older nine-column CSV files.
+To change several terms, select them with Ctrl or Shift and use [Strength]
+below the list or the right-click menu. Save with [OK] or Ctrl+S.
+[Cancel] discards changes. You can import older nine-column CSV files.
 The eleven-column export includes both template and individual levels.
 
-[프롬프트 미리보기] shows matched terms and instructions for each stage.
+[Preview prompt] shows matched terms and instructions for each stage.
 Optional glossary review uses the last active model for up to one extra
 pass on subtitles with unresolved terms. Additional API charges may apply.
 
 7. Review and editing
 
-- Double-click a translation cell: apply with Enter or by clicking elsewhere;
+- Double-click a translation cell: apply with Enter or by clicking elsewhere.
   cancel the edit with Esc.
 - Ctrl+F: search original and translated text. Use Find or Enter for the next hit.
 - F4 moves through glossary, length, missing text and failed stage warnings.
-- Right-click a row and choose [단계별 번역 결과 보기] to compare stages and
-  check outstanding issues. Click [적용] to restore a result. Ctrl+Z undoes
+- Right-click a row and choose [Compare translation stages] to compare stages and
+  check outstanding issues. Click [Apply] to restore a result. Ctrl+Z undoes
   the change and Ctrl+Y reapplies it. History lasts for the current file
   session. The exported SRT contains only the applied text.
 - The default length warning applies when an individual displayed translation
   line exceeds 45 characters. In the review settings, enable/disable this warning
   and choose a threshold from 10 to 200 characters.
-- Review <빈줄> (empty line), replacement characters, and length warnings against
+- Review <Empty>, replacement characters, and length warnings against
   the source text and correct them as needed.
 - Original subtitle text over 200 characters is skipped by AI translation and
-  marked [200자 초과 번역 불가] (Cannot translate: over 200 characters).
-  Review it and enter the translation manually.
-- Enable [작업 내용] (Activity log) to view progress and errors in the log window.
+  marked [Over 200 characters].
+  Replace these markers manually before merging. The stored markers use
+  the original Korean form for compatibility.
+- Enable [Activity log] to view progress and errors in the log window.
 - AI output can be incorrect or incomplete. Review it before publication.
 
 8. Keyboard shortcuts
@@ -312,7 +328,7 @@ current settings and check compatibility with that version.
 - Incorrect AI output: edit the translation cell and merge/save again.
 
 Questions, ideas, feedback and tips  https://github.com/qwerzxc1090/SubBridgeAI/discussions/1
-For reproducible bugs, click [베타 피드백] (Beta feedback) or visit the following page.
+For reproducible bugs, click [Beta feedback] (Beta feedback) or visit the following page.
 https://github.com/qwerzxc1090/SubBridgeAI/issues/new/choose
 
 Include steps to reproduce and the symptoms. Add app and Windows versions if known. Do not attach API keys, settings.json, private subtitles,

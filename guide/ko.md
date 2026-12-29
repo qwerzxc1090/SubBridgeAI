@@ -1,34 +1,46 @@
 # SubBridgeAI 사용 설명서
 
-[처음으로](../README.md) · [English](en.md) · **v0.1.0-beta.7** · 2026-12-29
+[처음으로](../README.md) · [English](en.md) · **v0.1.0-beta.8** · 2026-12-29
 
 [다운로드](#다운로드) · [키 없이 시작](#키-없이-시작) · [API 키 등록](#api-키-등록) · [모델 선택](#모델-선택) · [번역 모드](#번역-모드) · [용어집](#용어집) · [검토와 저장](#검토와-저장) · [비용](#비용과-개인정보) · [FAQ](#자주-묻는-질문)
 
-**이제 Claude로도 번역할 수 있습니다.** [Claude 키 등록](#claude-키-등록) · [모델 15개 비교](#어떤-모델을-고를까요) · [단계별 조합](#단계별-조합) · [업데이트](#업데이트)
+[메뉴 언어 변경](#메뉴-언어) · [Claude 키 등록](#claude-키-등록) · [모델 15개 비교](#어떤-모델을-고를까요) · [단계별 조합](#단계별-조합) · [업데이트](#업데이트)
 
 ## 다운로드
 
 **AI 번역에는 본인 API 키가 필요하며 별도 비용이 발생할 수 있습니다.** 기존 자막의 편집·추출·병합에는 키가 필요 없습니다.
 
-SubBridgeAI는 Windows 10/11 x64에서 설치 없이 쓰는 [무료 자막 편집기](../LICENSE)입니다. 화면은 한국어로 제공되며 GitHub 계정과 Python은 필요 없습니다. **아래 파일 중 하나만 선택하세요.**
+SubBridgeAI는 Windows 10/11 x64에서 설치 없이 쓰는 [무료 자막 편집기](../LICENSE)입니다. 한국어와 영어를 지원하며 GitHub 계정과 Python은 필요 없습니다. **아래 파일 중 하나만 선택하세요.**
 
 | 선택 | 받은 뒤 할 일 |
 | --- | --- |
-| [포터블 ZIP · 추천](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.7/SubBridgeAI-v0.1.0-beta.7-windows-x64.zip) | 마우스 오른쪽 버튼 → **모두 압축 풀기** → 폴더 안 EXE 실행. 한·영 설명서, 라이선스, 개인정보·보안·외부 구성요소 안내 포함 |
-| [EXE만 받기](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.7/SubBridgeAI-v0.1.0-beta.7-windows-x64.exe) | 원하는 폴더에 저장하고 파일 확인 후 더블클릭 |
-| [한·영 설명서만 받기](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.7/SubBridgeAI-v0.1.0-beta.7-user-guides-ko-en.zip) | ZIP을 풀고 `readme.txt` 또는 `readme_en.txt` 열기. 실행 파일은 미포함 |
+| [포터블 ZIP · 추천](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.8/SubBridgeAI-v0.1.0-beta.8-windows-x64.zip) | 마우스 오른쪽 버튼 → **모두 압축 풀기** → 폴더 안 EXE 실행. 한·영 설명서, 라이선스, 개인정보·보안·외부 구성요소 안내 포함 |
+| [EXE만 받기](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.8/SubBridgeAI-v0.1.0-beta.8-windows-x64.exe) | 원하는 폴더에 저장하고 파일 확인 후 더블클릭 |
+| [한·영 설명서만 받기](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.8/SubBridgeAI-v0.1.0-beta.8-user-guides-ko-en.zip) | ZIP을 풀고 `readme.txt` 또는 `readme_en.txt` 열기. 실행 파일은 미포함 |
 
-[릴리스 페이지](https://github.com/qwerzxc1090/SubBridgeAI/releases/tag/v0.1.0-beta.7)에서 직접 받을 때는 **Assets**를 펼치세요. `.sha256`은 대조용 텍스트이며, GitHub가 자동으로 붙이는 **Source code**에는 안내 자료만 들어 있습니다. **Code → Download ZIP**도 프로그램 다운로드용이 아닙니다.
+[릴리스 페이지](https://github.com/qwerzxc1090/SubBridgeAI/releases/tag/v0.1.0-beta.8)에서 직접 받을 때는 **Assets**를 펼치세요. `.sha256`은 대조용 텍스트이며, GitHub가 자동으로 붙이는 **Source code**에는 안내 자료만 들어 있습니다. **Code → Download ZIP**도 프로그램 다운로드용이 아닙니다.
+
+### 메뉴 언어
+
+위의 ZIP과 EXE는 한국어로 시작합니다. 영어로 시작하려면 [English ZIP](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.8/SubBridgeAI-v0.1.0-beta.8-windows-x64-en.zip) 또는 [English EXE](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.8/SubBridgeAI-v0.1.0-beta.8-windows-x64-en.exe)를 받으세요. 두 배포본은 기능이 같습니다.
+
+1. 오른쪽 위 **English** 또는 **한국어**를 누릅니다. **F2 → 언어 / Language**에서도 열 수 있습니다.
+2. **한국어**, **English**, **Windows 언어 사용** 중 하나를 고릅니다. **Windows 언어 사용**을 선택하면 Windows 표시 언어가 한국어일 때 한국어로, 그 외에는 영어로 시작합니다.
+3. **확인**을 누르면 편집 중인 자막과 검색어를 유지한 채 메뉴가 바뀝니다. **취소**하면 기존 언어가 유지됩니다.
+
+**번역 대상**은 AI 모델 옆에서 별도로 선택합니다. 배포본별로 메뉴 언어를 기억하며 같은 Windows 사용자의 모델, 용어집과 키 보관 설정은 공유합니다. 두 배포본을 동시에 실행하지 마세요. Windows가 표시하는 예·아니요 버튼과 파일 대화상자는 시스템 언어를 따를 수 있습니다. 프롬프트 미리보기에는 실제로 전송할 지시문이 표시되므로 영어판에서도 한국어가 보일 수 있습니다.
+
+![언어 설정에서 한국어·영어·Windows 언어 선택](images/language.png)
 
 ### 파일 확인
 
-1. 받은 파일에 맞는 체크섬을 엽니다. [포터블 ZIP](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.7/SubBridgeAI-v0.1.0-beta.7-windows-x64.zip.sha256) · [EXE](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.7/SubBridgeAI-v0.1.0-beta.7-windows-x64.exe.sha256) · [설명서 ZIP](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.7/SubBridgeAI-v0.1.0-beta.7-user-guides-ko-en.zip.sha256)
+1. 받은 파일에 맞는 체크섬을 엽니다. [포터블 ZIP](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.8/SubBridgeAI-v0.1.0-beta.8-windows-x64.zip.sha256) · [EXE](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.8/SubBridgeAI-v0.1.0-beta.8-windows-x64.exe.sha256) · [설명서 ZIP](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.8/SubBridgeAI-v0.1.0-beta.8-user-guides-ko-en.zip.sha256)
 2. 다운로드 폴더에서 PowerShell을 열고 받은 파일에 맞는 명령 **한 줄만** 실행하세요. 파일명이 바뀌었다면 실제 이름을 넣습니다.
 
 ```powershell
-Get-FileHash ".\SubBridgeAI-v0.1.0-beta.7-windows-x64.zip" -Algorithm SHA256
-Get-FileHash ".\SubBridgeAI-v0.1.0-beta.7-windows-x64.exe" -Algorithm SHA256
-Get-FileHash ".\SubBridgeAI-v0.1.0-beta.7-user-guides-ko-en.zip" -Algorithm SHA256
+Get-FileHash ".\SubBridgeAI-v0.1.0-beta.8-windows-x64.zip" -Algorithm SHA256
+Get-FileHash ".\SubBridgeAI-v0.1.0-beta.8-windows-x64.exe" -Algorithm SHA256
+Get-FileHash ".\SubBridgeAI-v0.1.0-beta.8-user-guides-ko-en.zip" -Algorithm SHA256
 ```
 
 3. 결과의 **Hash**와 체크섬 파일 앞의 64자 전체를 비교합니다. 다르면 실행하지 말고 공식 페이지에서 다시 받으세요. ZIP은 압축을 풀기 전에 비교합니다.
@@ -138,14 +150,14 @@ Yes. I started packing last night.
 
 **Gemini 4 Argon을 쓰던 경우** · [Google의 정책](https://aistudio.google.com/docs/models/gemini-4-argon)에 따라 2026년 12월 15일부터 신규 프로젝트는 Argon을 호출할 수 없으며 기존 프로젝트의 요청은 Carbon으로 연결됩니다. [Carbon은 무료 등급이 없고 추론 토큰도 과금됩니다.](https://aistudio.google.com/docs/pricing#gemini-4-carbon) [지원 변경 안내](https://aistudio.google.com/docs/deprecations)
 
-beta.7은 메인·사용자 정의·단계별 모델에 남은 `gemini-4-argon`을 `gemini-4-carbon`으로 바꿉니다. 중복된 선택을 정리하고 해당 사용자에게 한 번 안내합니다. 과거 번역 이력과 통계는 그대로 둡니다. **번역 전에 각 단계의 실제 사용 모델과 요금을 확인하세요.**
+beta.7부터 메인·사용자 정의·단계별 모델에 남은 `gemini-4-argon`을 `gemini-4-carbon`으로 바꿉니다. 중복된 선택을 정리하고 해당 사용자에게 한 번 안내합니다. 과거 번역 이력과 통계는 그대로 둡니다. **번역 전에 각 단계의 실제 사용 모델과 요금을 확인하세요.**
 
 <details>
 <summary>Claude를 선택한 메인 화면과 F2 모델 목록 보기</summary>
 
 ![Claude Sonnet 5.6이 선택된 메인 화면과 예시 자막](images/dev-main.png)
 
-![F2 모델 탭의 사용자 정의 목록. Gemini 6개, GPT 6개, Claude 3개](images/dev-models.png)
+![F2 모델 탭에서 추천 목록을 선택한 화면. 공급자별로 모델 3개씩 선택되어 있습니다.](images/dev-models.png)
 
 </details>
 
@@ -159,7 +171,7 @@ beta.7은 메인·사용자 정의·단계별 모델에 남은 `gemini-4-argon`�
 
 기본 설정은 모든 단계에 메인 모델 하나를 사용합니다. **F2 → 번역 단계**에서 **단계별 AI 모델 직접 지정**을 켜면 단계마다 다르게 선택할 수 있습니다. **메인 모델 사용**으로 둔 단계는 메인 모델 변경을 따릅니다.
 
-![Claude 설정 예시. 1차는 메인 모델인 Sonnet 5.6, 2차는 Sonnet 5.6, 3차는 Opus 5.6을 사용합니다.](images/stages.png)
+![Claude 설정 예시. 1차는 Sonnet 5.6, 2차는 Sonnet 5.6, 3차는 Opus 5.6을 사용합니다.](images/stages.png)
 
 - **구간 번역**은 모두 번역을 끄고 `1-3` 또는 `1,3,5`처럼 실제 자막 순번을 입력합니다. 한 번에 최대 50개입니다.
 - **모두 번역**은 시작 순번 하나를 넣으면 그 순번부터 끝까지 진행합니다. 시험한 구간을 다시 보내면 비용이 더 들 수 있습니다.
@@ -224,11 +236,11 @@ beta.7은 메인·사용자 정의·단계별 모델에 남은 `gemini-4-argon`�
 
 ## 업데이트
 
-자동 업데이트는 없습니다. 작업 저장 → 앱 종료 → [공식 릴리스](https://github.com/qwerzxc1090/SubBridgeAI/releases)에서 새 파일 받기 → [파일 확인](#파일-확인) → 새 폴더에서 실행 순서로 진행합니다. 같은 Windows 계정에서는 `%LOCALAPPDATA%\안김 소프트\SubBridgeAI`의 설정과 용어집이 유지됩니다. 포터블이지만 설정은 PC에 남습니다. [이전 버전 v0.1.0-beta.6](https://github.com/qwerzxc1090/SubBridgeAI/releases/tag/v0.1.0-beta.6)로 돌아가기 전에는 용어집을 내보내고 호환성을 확인하세요.
+자동 업데이트는 없습니다. 작업 저장 → 앱 종료 → [공식 릴리스](https://github.com/qwerzxc1090/SubBridgeAI/releases)에서 새 파일 받기 → [파일 확인](#파일-확인) → 새 폴더에서 실행 순서로 진행합니다. 같은 Windows 계정에서는 `%LOCALAPPDATA%\안김 소프트\SubBridgeAI`의 설정과 용어집이 유지됩니다. 포터블이지만 설정은 PC에 남습니다. [이전 버전 v0.1.0-beta.7](https://github.com/qwerzxc1090/SubBridgeAI/releases/tag/v0.1.0-beta.7)로 돌아가기 전에는 용어집을 내보내고 호환성을 확인하세요.
 
 ## 자주 묻는 질문
 
-**Claude가 보이지 않아요.** 창 제목이 `0.1.0-beta.7`인지 확인하세요. beta.6 이하라면 [새 버전으로 업데이트](#업데이트)하세요. SRT를 열고 **모델 노출 → 전체**에서 Claude를 찾으세요. [F2 → 보안 → Claude API 키](#claude-키-등록)에 키를 등록하면 번역을 시작할 수 있습니다.
+**Claude가 보이지 않아요.** 창 제목의 버전을 확인하세요. Claude는 beta.7부터 지원합니다. beta.6 이하라면 [새 버전으로 업데이트](#업데이트)하세요. SRT를 열고 **모델 노출 → 전체**에서 Claude를 찾으세요. [F2 → 보안 → Claude API 키](#claude-키-등록)에 키를 등록하면 번역을 시작할 수 있습니다.
 
 **Claude만 쓸 때도 키가 3개 필요한가요?** Claude 키 하나면 됩니다. 메인 모델을 Claude로 고르고 단계별 직접 지정을 끄세요. 직접 지정이 켜져 있다면 활성 단계의 **실제 사용 모델**을 모두 확인하세요.
 
@@ -252,6 +264,4 @@ beta.7은 메인·사용자 정의·단계별 모델에 남은 `gemini-4-argon`�
 
 ## 개발판
 
-이전에 개발판으로 안내한 Claude 지원과 Argon 설정 이전은 [v0.1.0-beta.7](https://github.com/qwerzxc1090/SubBridgeAI/releases/tag/v0.1.0-beta.7)에 포함됐습니다. [키 등록](#claude-키-등록) · [모델 조합](#단계별-조합)
-
-[현재 공개판 다운로드](#다운로드) · [키 없이 저장 연습](#키-없이-시작) · [FAQ](#자주-묻는-질문)
+[영어 UI와 언어 전환](https://github.com/qwerzxc1090/SubBridgeAI/releases/tag/v0.1.0-beta.8)은 공개 베타에 포함되었습니다. [이전 버전](../CHANGELOG.md) · [현재 공개판 다운로드](#다운로드) · [키 없이 저장 연습](#키-없이-시작) · [FAQ](#자주-묻는-질문)
