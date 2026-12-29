@@ -2,6 +2,8 @@
 
 SubBridgeAI 자체 코드는 [Freeware License](LICENSE)를 따릅니다. 아래 제3자 구성요소는 각 프로젝트의 별도 라이선스를 따르며, 이 문서는 해당 권리를 제한하지 않습니다.
 
+## 공개판 v0.1.0-beta.6 / Current download
+
 | 구성요소 | 용도 | 라이선스/공식 정보 |
 |---|---|---|
 | Python 3.12.16 | 애플리케이션 런타임 | [PSF License](https://docs.python.org/3/license.html) |
@@ -61,3 +63,20 @@ The inventory includes build tools and dependencies present in the Windows build
 | websockets | 16.1.1 | BSD-3-Clause |
 
 </details>
+
+## 개발판 v0.1.0-beta.7-dev / Unreleased development version
+
+개발판은 Claude Sonnet 5.6, Opus 5.6, Haiku 5.5 연결에 [Anthropic 공식 Python SDK](https://pypi.org/project/anthropic/2.25.0/)를 사용합니다. 아래는 개발 환경에 추가된 패키지와 설치본의 라이선스 정보입니다. 배포 전 실제 포함 파일과 고지문을 다시 확인합니다.
+
+The development version adds the official Anthropic Python SDK for Claude. These additions describe the development environment. The v0.1.0-beta.6 download has no Claude support.
+
+| Package | Version | License metadata |
+| --- | --- | --- |
+| anthropic | 2.25.0 | Apache-2.0 |
+| docstring_parser | 0.18.0 | MIT |
+| httpx2 | 2.18.4 | BSD-3-Clause AND MIT |
+| httpcore2 | 2.18.4 | BSD-3-Clause |
+| opentelemetry-api | 1.46.2 | Apache-2.0 |
+| truststore | 0.10.5 | MIT |
+
+[개발판 설정과 모델 안내](https://github.com/qwerzxc1090/SubBridgeAI/blob/main/guide/ko.md#개발판) · [Development guide](https://github.com/qwerzxc1090/SubBridgeAI/blob/main/guide/en.md#development) · [개인정보와 전송 안내 / Privacy](PRIVACY.md)

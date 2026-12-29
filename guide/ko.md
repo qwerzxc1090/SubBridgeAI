@@ -4,6 +4,8 @@
 
 [다운로드](#다운로드) · [키 없이 시작](#키-없이-시작) · [API 키 등록](#api-키-등록) · [모델 선택](#모델-선택) · [번역 모드](#번역-모드) · [용어집](#용어집) · [검토와 저장](#검토와-저장) · [비용](#비용과-개인정보) · [FAQ](#자주-묻는-질문)
 
+이 설명서는 **현재 다운로드 가능한 beta.6**을 기준으로 합니다. [개발판의 Claude 설정과 Argon 이전](#개발판)은 맨 아래에 따로 설명합니다.
+
 ## 다운로드
 
 Windows 10/11 x64에서 설치 없이 실행합니다. GitHub 계정과 Python은 필요 없습니다. **아래 파일 중 하나만 선택하세요.**
@@ -102,7 +104,7 @@ Yes, please.
 
 짧은 초벌 비교에는 Gemini 3.5 Flash-Lite 또는 GPT-6 Luna를 후보로 삼고, 결과와 비용을 보고 고르세요. 모델 목록은 앱에 등록된 이름이며 실제 이용 권한·요금은 공급자와 프로젝트에 따라 달라집니다.
 
-**Gemini 4 Argon 이용자** · [Google 변경 안내](https://aistudio.google.com/docs/deprecations)에 따르면 2026-12-15부터 새 프로젝트는 Argon을 호출할 수 없고 기존 프로젝트의 요청은 Carbon으로 연결됩니다. beta.6 목록에 Argon이 보이더라도 사용할 모델과 요금을 다시 확인하세요. Carbon 또는 Neon은 **전체**에서 선택할 수 있습니다.
+**Gemini 4 Argon 이용자** · [Google 정책](https://aistudio.google.com/docs/models/gemini-4-argon)에 따라 2026-12-15부터 신규 프로젝트는 Argon을 호출할 수 없고, 기존 프로젝트의 요청은 [Carbon 요금](https://aistudio.google.com/docs/pricing#gemini-4-carbon)으로 연결됩니다. Carbon은 무료 등급이 없으며 추론 토큰도 과금됩니다. beta.6에선 Argon이 계속 표시되므로 **전체**에서 사용할 모델을 직접 고르세요. [지원 변경 안내](https://aistudio.google.com/docs/deprecations)
 
 ## 번역 모드
 
@@ -122,7 +124,7 @@ Yes, please.
 
 ## 용어집
 
-**F3**을 누르고 대상 언어와 템플릿을 선택합니다. 원본 단어와 번역 단어를 넣고 **추가/수정**을 누릅니다. 목록에서 **적용 강도 ▼**를 한 번 클릭해 해당 단어의 강도를 고르세요.
+**F3**을 누르고 대상 언어와 템플릿을 선택합니다. 원본 단어와 번역 단어를 넣고 **추가/수정**을 누릅니다. 목록의 **적용 강도 ▼** 칸을 한 번 클릭해 해당 단어의 강도를 고르세요.
 
 - **참고**는 문맥에 따라 다른 표현을 허용합니다.
 - **표준**은 문법적 변형을 허용합니다. `Анна → Анны`처럼 바뀌면 직접 확인할 후보로 표시될 수 있습니다.
@@ -157,6 +159,10 @@ Yes, please.
 
 ## 자주 묻는 질문
 
+**Claude가 보이지 않아요.** 현재 다운로드는 Gemini와 GPT만 지원합니다. Claude는 [개발판](#개발판)에 추가되었으며 다음 공개 업데이트에 반영할 예정입니다.
+
+**API 키가 없어도 되나요?** 네. [두 줄로 열기와 저장 연습](#키-없이-시작)을 해보세요. AI 번역은 사용하는 공급자의 키가 필요합니다.
+
 **AI 모델 선택이 회색이에요.** 원문이 있는 SRT를 먼저 여세요. 모델이 안 보이면 모델 노출을 전체로 바꾸세요.
 
 **401·403 또는 모델을 찾을 수 없다고 나와요.** 선택한 모델과 키의 공급자, 키 만료, 프로젝트 권한, 지역, 결제와 모델 지원 상태를 확인하세요. F2에서 검수 단계에 다른 공급자를 지정했는지도 확인하세요.
@@ -172,3 +178,80 @@ Yes, please.
 [질문 검색](https://github.com/qwerzxc1090/SubBridgeAI/discussions/categories/%EC%A7%88%EB%AC%B8-%EB%8B%B5%EB%B3%80) · [질문하기](https://github.com/qwerzxc1090/SubBridgeAI/discussions/new?category=%EC%A7%88%EB%AC%B8-%EB%8B%B5%EB%B3%80) · [오류 신고](https://github.com/qwerzxc1090/SubBridgeAI/issues/new?template=bug_report.yml) · [기능 제안](https://github.com/qwerzxc1090/SubBridgeAI/discussions/new?category=%EA%B0%9C%EC%84%A0-%EC%9A%94%EC%B2%AD) · [비공개 보안 신고](https://github.com/qwerzxc1090/SubBridgeAI/security/advisories/new)
 
 글을 쓸 때는 API 키·로그·설정·개인 자막 대신 직접 만든 짧은 예시를 사용하세요.
+
+## 개발판
+
+**v0.1.0-beta.7-dev · 다음 공개 업데이트 예정**
+
+현재 다운로드하는 beta.6에는 Claude 입력 칸이나 Argon 자동 이전 기능이 없습니다. 아래 화면은 개발판에서 예시 자막과 모의 응답으로 촬영했습니다. 표시된 번역과 속도는 실제 API 성능을 나타내지 않습니다.
+
+### 어떤 모델을 고를까요?
+
+기본은 **Gemini 4 Hydrogen**입니다. 기존 사용자는 저장한 메인 모델을 유지합니다. **F2 → 모델**에서 추천 9개, 전체 15개 또는 사용자 정의를 선택하세요.
+
+| 공급자 | 추천 3개씩 | 전체에서 추가로 선택 |
+| --- | --- | --- |
+| Gemini | Gemini 4 Hydrogen, Gemini 4 Neon, Gemini 3.5 Flash-Lite | Gemini 4 Carbon, Gemini 3.8 Flash, Gemini 3.1 Pro Preview |
+| OpenAI | GPT-6.2 Sol, GPT-6.1 Terra, GPT-6 Luna | GPT-6.3 Astra, GPT-6.2 Astra, GPT-6 Sol |
+| Anthropic | Claude Sonnet 5.6, Claude Opus 5.6, Claude Haiku 5.5 | 없음 |
+
+- **Claude Sonnet 5.6** (`claude-sonnet-5-6`) · 일상 대화와 정확성 검수에 먼저 써 보세요.
+- **Claude Opus 5.6** (`claude-opus-5-6`) · 전문 용어나 말투를 세밀하게 감수할 때 적합합니다.
+- **Claude Haiku 5.5** (`claude-haiku-5-5`) · 초벌 번역이나 분량이 많은 작업에 권장합니다.
+
+앱은 세 Claude 모델의 추론 노력을 낮음(`low`)으로 설정합니다. 언어 옆 **?** 위에 마우스를 올려 도움말을 확인하세요. 실제 이용 가능 여부는 계정과 워크스페이스에 따라 다릅니다. [Anthropic 모델 목록](https://platform.claude.com/docs/en/models/overview)
+
+**Argon을 쓰던 경우** · 메인 모델, 사용자 정의 목록과 1~3차 선택에 남은 `gemini-4-argon`을 `gemini-4-carbon`으로 바꿉니다. 이미 있는 Carbon은 중복 추가하지 않습니다. 해당 사용자에게 한 번 안내하며 이전 번역 이력과 통계의 이름은 유지합니다. [Carbon은 무료 등급이 없으며 추론 토큰도 과금됩니다.](https://aistudio.google.com/docs/pricing#gemini-4-carbon) 번역 전에 모든 단계의 모델을 확인하세요.
+
+<details>
+<summary>개발판 메인 화면과 F2 모델 목록 보기</summary>
+
+![Claude Sonnet 5.6이 선택된 메인 화면과 예시 자막](images/dev-main.png)
+
+![F2 모델 탭의 사용자 정의 목록. Gemini 6개, GPT 6개, Claude 3개](images/dev-models.png)
+
+</details>
+
+### Claude 키 등록
+
+1. [Anthropic 콘솔](https://platform.claude.com/keys/api-keys)에 로그인합니다. **F2 → 보안 → Claude API 키 → 키 발급**에서도 열 수 있습니다.
+2. **Create key**를 누릅니다. 연결 방법을 물으면 **Somewhere else**를 고릅니다. 키 이름과 만료일을 정하고 **Linked account**에서 본인(you)을 선택하세요.
+3. **Scope**에서 사용할 워크스페이스 **한 곳**을 고릅니다. 이 앱은 조직 전체 범위 키를 지원하지 않습니다. 버튼이 비활성화되어 있으면 관리자에게 권한을 확인하세요. [키 발급 안내](https://platform.claude.com/docs/en/get-api-key)
+4. 전체 키는 처음 한 번만 보입니다. **Claude API 키** 칸에 붙여넣고 **키 유지**를 정한 뒤 **확인**을 누릅니다. 화면을 공유할 때는 **숨기기**를 사용하세요.
+5. [사용량](https://platform.claude.com/spending/api-usage)과 [결제·크레딧](https://platform.claude.com/spending/billing), [모델별 요금](https://platform.claude.com/docs/en/about-claude/pricing)을 확인하세요. API 이용에는 비용이 들 수 있습니다. 각 공급자에게 처음 보낼 때 전송 범위를 읽고 동의한 경우에만 계속하세요.
+
+세 키는 따로 관리합니다. **1회 사용 후 삭제**는 검수와 재시도까지 한 작업으로 봅니다. **이번 실행 동안만** 또는 **시간제한**도 선택할 수 있습니다. 작업 중 만료된 키는 작업을 마칠 때 지웁니다. **이 PC에 암호화 저장**을 선택한 키만 Windows DPAPI로 저장합니다. 공급자별 또는 전체 삭제 후 확인을 누르세요. 유출됐다면 콘솔에서도 폐기하세요.
+
+<details>
+<summary>F2 보안 화면과 세 공급자 입력 칸 보기</summary>
+
+![개발판 보안 탭에 비어 있는 세 API 키 입력 칸과 키 유지, 발급, 삭제 버튼이 있습니다.](images/dev-security.png)
+
+</details>
+
+### 단계별 조합
+
+처음에는 메인 모델 하나로 시작하세요. **F2 → 번역 단계 → 최고 품질**을 선택하고 **단계별 AI 모델 직접 지정**을 켜면 아래 예시처럼 세 모델을 고를 수 있습니다. **실제 사용 모델** 열을 확인한 뒤 **확인**을 누르세요.
+
+| 예시 | 1차 번역 | 2차 정확성 검수 | 3차 자막 감수 |
+| --- | --- | --- | --- |
+| A · Claude만 | Claude Sonnet 5.6 | Claude Sonnet 5.6 | Claude Opus 5.6 |
+| B · GPT와 Claude | GPT-6.2 Sol | Claude Sonnet 5.6 | GPT-6.3 Astra |
+| C · Gemini와 Claude | Gemini 4 Hydrogen | Claude Sonnet 5.6 | Claude Opus 5.6 |
+
+![세 공급자 조합 예시. GPT-6.2 Sol 번역, Claude Sonnet 5.6 검수, Gemini 4 Hydrogen 감수](images/dev-mixed.png)
+
+- 위 화면처럼 세 공급자를 쓰면 키도 세 개가 필요합니다. 2단계 모드에서는 3차에만 지정한 공급자의 키가 필요 없습니다. **직접 지정**을 끄면 모든 단계가 다시 메인 모델을 따릅니다.
+- **프롬프트 미리보기**에서 단계별 모델과 용어를 확인하세요. 다른 공급자에게 앞뒤 자막, 이전 번역과 검수 결과가 전달될 수 있습니다. Opus 5.6은 보관 면제 자격을 갖춘 조직을 제외하고 30일 보관을 요구합니다. [보관 정책](https://platform.claude.com/docs/en/manage-claude/api-and-data-retention)
+- **미해결 용어집 오류 자동 재검수**는 마지막 활성 모델로 해당 자막만 최대 한 번 더 확인합니다. 처리 시간과 요금이 늘어날 수 있습니다.
+- 오류가 나면 다른 모델로 바꾸지 않습니다. 인증·결제 오류는 키와 잔액을 확인하세요. 속도 제한·과부하·시간 초과는 제한적으로 재시도합니다. 출력 한도로 잘린 응답은 적용하지 않으므로 범위를 줄이세요. [공식 오류 안내](https://platform.claude.com/docs/en/api/errors)
+- 후속 검수에 실패하면 직전 정상 결과가 남습니다. 자막을 우클릭하고 **단계별 번역 결과 보기**에서 문장을 비교한 뒤 **적용**으로 복원하세요.
+
+<details>
+<summary>단계별 결과와 복원 버튼 보기</summary>
+
+![예시 자막 하나의 Sonnet 번역과 검수, Opus 감수 결과를 비교하고 적용하는 화면](images/dev-compare.png)
+
+</details>
+
+[현재 공개판 다운로드](#다운로드) · [키 없이 저장 연습](#키-없이-시작) · [FAQ](#자주-묻는-질문)

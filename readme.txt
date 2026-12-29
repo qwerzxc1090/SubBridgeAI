@@ -3,6 +3,22 @@ SubBridgeAI 사용자 설명서 — 한국어
 English: readme_en.txt
 그림과 FAQ가 있는 웹 설명서  https://github.com/qwerzxc1090/SubBridgeAI/blob/main/guide/ko.md
 
+다음 공개 업데이트에 포함할 개발 기능 (v0.1.0-beta.7-dev)
+- 현재 다운로드는 v0.1.0-beta.6입니다. 공개 EXE는 Gemini와 GPT를 지원합니다.
+- 개발판에서 Claude Sonnet 5.6, Claude Opus 5.6, Claude Haiku 5.5를 추가했습니다.
+  세 공급자의 모델을 단계마다 직접 고를 수 있습니다. 자세한 방법은 아래 개발판 안내를 참고하세요.
+- 개발판에서는 Argon을 목록에서 빼고 기존 선택을 유료 Gemini 4 Carbon으로 이전합니다.
+  공개 EXE에는 Claude 메뉴와 자동 이전이 없습니다.
+https://github.com/qwerzxc1090/SubBridgeAI/blob/main/guide/ko.md#개발판
+
+개발판에서만 가능한 설정
+[Anthropic 콘솔] https://platform.claude.com/keys/api-keys 에서 사용할 워크스페이스 한 곳의 키를
+발급받고 [F2 → 보안 → Claude API 키]에 입력합니다. AI 번역에는 별도 비용이 들 수 있습니다.
+메인 모델 하나로 시작하고, 조합하려면 [F2 → 번역 단계 → 단계별 AI 모델 직접 지정]을
+켜세요. 예를 들어 GPT-6.2 Sol → Claude Sonnet 5.6 → Gemini 4 Hydrogen을 선택합니다.
+활성 단계에서 사용하는 공급자의 키와 전송 동의만 필요합니다. 다음 공급자는 앞 단계의
+번역도 받습니다. 아래 1~12절은 현재 공개판 v0.1.0-beta.6 사용법입니다.
+
 이번 버전의 주요 변경 사항
 - 1~3단계 번역을 선택합니다. 기본값은 2단계 정밀 번역입니다.
 - 이전에는 용어집 전체를 번역 지시에 넣었습니다. 이제 자막별로 용어를 찾고
@@ -17,6 +33,25 @@ SubBridgeAI는 SRT 자막의 원문과 번역문을 비교·편집하고, 원본
 번역문을 결합해 새 SRT를 만드는 Windows 프로그램입니다. Gemini 또는
 OpenAI의 API 키를 직접 입력하면 앱 안에서 AI 번역을 사용할 수 있습니다.
 AI 없이 SRT/TXT 열기, 편집, 추출, 병합 기능도 사용할 수 있습니다.
+
+키 없이 저장 연습
+아래 두 자막을 UTF-8로 sample.srt에 저장하세요.
+
+1
+00:00:01,000 --> 00:00:03,000
+창문을 열까요?
+
+2
+00:00:04,000 --> 00:00:06,000
+네, 좋아요.
+
+다음 두 줄은 UTF-8로 sample.txt에 저장하세요.
+
+Shall I open the window?
+Yes, please.
+
+[파일 열기]에서 sample.srt를 연 뒤 [번역 TXT 열기]에서 sample.txt를 엽니다.
+두 줄을 확인하고 Ctrl+S로 sample-en.srt를 저장합니다. 원래 시간과 영어 두 줄이 남습니다.
 
 2. 다운로드와 실행
 
@@ -53,7 +88,8 @@ ChatGPT 구독과 OpenAI API 청구는 별개입니다.
 
 앱에 남아 있는 Gemini 4 Argon은 2026-12-15부터 새 프로젝트에서 호출할 수
 없으며 기존 프로젝트 요청은 Carbon으로 연결됩니다. 요금과 모델을 확인하세요.
-https://aistudio.google.com/docs/deprecations
+https://aistudio.google.com/docs/models/gemini-4-argon
+Carbon은 유료 전용이며 추론 토큰도 과금됩니다.  https://aistudio.google.com/docs/pricing#gemini-4-carbon
 
 키 유지 방식은 다음 중 선택할 수 있습니다.
 - 1회 사용 후 삭제: 한 번의 번역 작업이 끝나면 메모리에서 제거합니다.

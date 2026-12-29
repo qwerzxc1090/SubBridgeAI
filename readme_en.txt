@@ -3,6 +3,23 @@ Public beta v0.1.0-beta.6 | 2026-12-29 | 안김 소프트 (Angim Soft)
 한국어: readme.txt
 Illustrated guide and FAQ  https://github.com/qwerzxc1090/SubBridgeAI/blob/main/guide/en.md
 
+Planned for the next public update (v0.1.0-beta.7-dev)
+- The current v0.1.0-beta.6 download supports Gemini and GPT.
+- The development version adds Claude Sonnet 5.6, Claude Opus 5.6 and
+  Claude Haiku 5.5. You can mix all three providers across stages.
+  See the development guide below for setup and examples.
+- Development replaces Argon with paid-only Gemini 4 Carbon. The public
+  EXE does not include Claude or automatic migration.
+https://github.com/qwerzxc1090/SubBridgeAI/blob/main/guide/en.md#development
+
+Development-only setup
+Create a single-workspace key at https://platform.claude.com/keys/api-keys
+and enter it in [F2 → 보안 → Claude API 키]. API usage may incur charges.
+Start with one main model. Enable [F2 → 번역 단계 → 단계별 AI 모델 직접 지정]
+to combine models such as GPT-6.2 Sol → Claude Sonnet 5.6 → Gemini 4 Hydrogen.
+Only active providers need keys and consent. A later provider may receive
+earlier translations. Sections 1–12 below cover the current v0.1.0-beta.6 download.
+
 New in beta.6
 - Choose one to three translation stages. Two stages are enabled by default.
 - The app now matches glossary entries per subtitle and checks the output.
@@ -19,6 +36,25 @@ inside the app with your own Gemini or OpenAI API key. Opening, editing,
 extracting, and merging SRT/TXT files can also be used without AI.
 
 The interface is currently in Korean. Korean button names are included below.
+
+Practice without an API key
+Save these two cues as sample.srt in UTF-8.
+
+1
+00:00:01,000 --> 00:00:03,000
+창문을 열까요?
+
+2
+00:00:04,000 --> 00:00:06,000
+네, 좋아요.
+
+Save these two lines as sample.txt in UTF-8.
+
+Shall I open the window?
+Yes, please.
+
+Open sample.srt with [파일 열기] and sample.txt with [번역 TXT 열기]. Check both rows,
+then press Ctrl+S and save as sample-en.srt. Expect the original times and two English lines.
 
 2. Download and launch
 
@@ -55,7 +91,8 @@ ChatGPT subscriptions and API usage are billed separately.
 
 Gemini 4 Argon still appears in the app. Since December 15, 2026, new projects
 cannot call Argon and requests from existing projects route to Carbon.
-Check pricing and availability at https://aistudio.google.com/docs/deprecations
+Check pricing and availability at https://aistudio.google.com/docs/models/gemini-4-argon
+Carbon is paid only. Thinking tokens are billed too.  https://aistudio.google.com/docs/pricing#gemini-4-carbon
 
 Choose a key retention mode:
 - [1회 사용 후 삭제] (Remove after one use): removed from memory when the

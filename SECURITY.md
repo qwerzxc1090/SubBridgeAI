@@ -14,8 +14,8 @@ Only the newest public release receives security updates. Never post keys, heade
 
 비공개 신고에도 비밀 값은 필요하지 않습니다. 공개 글과 댓글, 화면 캡처, 첨부 자료에서 다음 정보를 제거하세요.
 
-- Gemini/OpenAI/GitHub API 키 또는 토큰
-- Authorization 헤더 및 키가 포함된 URL
+- Gemini·OpenAI·Anthropic(Claude) API 키와 GitHub 토큰
+- Authorization, x-api-key 헤더 및 키가 포함된 URL
 - 개인 자막, 기밀 번역문, 로컬 사용자명과 전체 경로
 - 암호화된 키가 들어 있는 `settings.json`
 

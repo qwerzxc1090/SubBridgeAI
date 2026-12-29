@@ -12,6 +12,8 @@
 
 [사용 설명서](guide/ko.md)　[FAQ](guide/ko.md#자주-묻는-질문)　[질문하기](https://github.com/qwerzxc1090/SubBridgeAI/discussions/new?category=%EC%A7%88%EB%AC%B8-%EB%8B%B5%EB%B3%80)　[오류 신고](https://github.com/qwerzxc1090/SubBridgeAI/issues/new?template=bug_report.yml)　[기능 제안](https://github.com/qwerzxc1090/SubBridgeAI/discussions/new?category=%EA%B0%9C%EC%84%A0-%EC%9A%94%EC%B2%AD)
 
+**현재 공개 EXE는 Gemini와 GPT를 지원합니다.** Claude 설정이 보이지 않는 것은 정상입니다. [다음 업데이트 미리보기](guide/ko.md#개발판)에서 Claude 모델 3개와 Gemini 4 Argon 설정의 유료 Carbon 이전을 확인하세요.
+
 ## 빠른 시작
 
 1. **파일 열기**로 원본 SRT를 엽니다.
@@ -25,11 +27,22 @@
 
 *예시용 자막과 모의 응답으로 촬영한 화면입니다. 이미지를 누르면 크게 볼 수 있습니다.*
 
-## 이번 버전에서 달라진 점
+## v0.1.0-beta.6에서 달라진 점
 
 - **[1~3단계 번역](guide/ko.md#번역-모드)** · 번역만 하거나, 정확성 검수와 자막 감수까지 진행할 수 있습니다. 기본은 **정밀 번역 2단계**입니다.
 - **[용어집 추가 검수](guide/ko.md#용어집)** · 자막별로 용어를 찾고 번역 결과를 검사합니다. 선택하면 미해결 표준·엄격 용어가 있는 자막만 최대 한 번 더 검수합니다.
 - **[결과 비교와 복원](guide/ko.md#검토와-저장)** · 자막을 우클릭하면 각 단계의 결과를 비교하고 원하는 문장으로 되돌릴 수 있습니다.
+
+<details>
+<summary>다음 공개 업데이트 예정 · v0.1.0-beta.7-dev 개발판</summary>
+
+- **Claude Sonnet 5.6**으로 일반 번역, **Claude Opus 5.6**으로 전문 감수, **Claude Haiku 5.5**로 빠른 초벌 작업을 할 수 있습니다.
+- [Claude 키 발급](https://platform.claude.com/keys/api-keys) 후 개발판의 **F2 → 보안 → Claude API 키**에 등록합니다. [단계별 모델 직접 지정](guide/ko.md#개발판)을 켜면 Gemini·GPT·Claude를 함께 쓸 수 있습니다.
+- Google의 [Argon 정책](https://aistudio.google.com/docs/models/gemini-4-argon)에 따라 새 프로젝트는 Argon을 호출할 수 없고 기존 요청은 [유료 Carbon](https://aistudio.google.com/docs/pricing#gemini-4-carbon)으로 연결됩니다. 개발판은 저장된 Argon 선택을 자동으로 바꿉니다.
+
+이 기능들은 아직 다운로드할 수 없습니다. [키 없이 자막 두 줄로 연습](guide/ko.md#키-없이-시작)은 현재 공개판에서도 가능합니다.
+
+</details>
 
 ## 한국어 사용 설명서
 
@@ -44,6 +57,8 @@
 [Download ZIP](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.6/SubBridgeAI-v0.1.0-beta.6-windows-x64.zip) · [EXE only](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.6/SubBridgeAI-v0.1.0-beta.6-windows-x64.exe) · [Start here](guide/en.md) · [FAQ](guide/en.md#faq) · [Ask a question](https://github.com/qwerzxc1090/SubBridgeAI/discussions/new?category=%EC%A7%88%EB%AC%B8-%EB%8B%B5%EB%B3%80) · [Report a bug](https://github.com/qwerzxc1090/SubBridgeAI/issues/new?template=bug_report.yml) · [Suggest a feature](https://github.com/qwerzxc1090/SubBridgeAI/discussions/new?category=%EA%B0%9C%EC%84%A0-%EC%9A%94%EC%B2%AD)
 
 Free portable SRT editor for Windows 10/11 x64. The interface is in Korean. See the [English walkthrough](guide/en.md) for button labels, file verification and updates. AI translation requires your own API key and may incur charges.
+
+**The beta.6 download supports Gemini and GPT.** See the [unreleased development guide](guide/en.md#development) for Claude Sonnet 5.6, Opus 5.6 and Haiku 5.5, key setup, mixed stages and migration from Argon to paid-only Carbon. [Practice without a key](guide/en.md#work-offline).
 
 ---
 
