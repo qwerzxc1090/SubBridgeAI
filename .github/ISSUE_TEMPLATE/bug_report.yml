@@ -1,39 +1,38 @@
-name: 버그 신고
-description: 공개 베타의 재현 가능한 오류를 알려 주세요.
-title: "[버그] "
+name: 오류 신고 / Bug report
+description: 반복해서 발생하는 오류를 알려 주세요. / Report a reproducible problem.
+title: '[오류 / Bug] '
+labels:
+- bug
 body:
-  - type: markdown
-    attributes:
-      value: |
-        API 키, 자막 원문, settings.json, 개인 경로가 포함된 로그는 올리지 마세요.
-        보안 취약점은 공개 Issue 대신 Private Vulnerability Reporting을 이용해 주세요.
-  - type: input
-    id: version
-    attributes:
-      label: 앱 버전
-      placeholder: 0.1.0-beta.6
-    validations:
-      required: true
-  - type: dropdown
-    id: windows
-    attributes:
-      label: Windows 버전
-      options:
-        - Windows 11 x64
-        - Windows 10 x64
-        - 기타
-    validations:
-      required: true
-  - type: textarea
-    id: steps
-    attributes:
-      label: 재현 방법
-      description: 민감정보를 제거한 예시로 적어 주세요.
-    validations:
-      required: true
-  - type: textarea
-    id: expected
-    attributes:
-      label: 기대한 결과와 실제 결과
-    validations:
-      required: true
+- type: markdown
+  attributes:
+    value: |-
+      [기존 오류 검색 / Search bugs](https://github.com/qwerzxc1090/SubBridgeAI/issues) · [질문 / Ask](https://github.com/qwerzxc1090/SubBridgeAI/discussions/new?category=%EC%A7%88%EB%AC%B8-%EB%8B%B5%EB%B3%80) · [개선 제안 / Suggest](https://github.com/qwerzxc1090/SubBridgeAI/discussions/new?category=%EA%B0%9C%EC%84%A0-%EC%9A%94%EC%B2%AD)
+
+      **공개 글입니다.** API 키·개인정보·설정·로그·실제 자막과 번역문을 올리지 마세요. 직접 만든 예시만 사용하세요.
+      **Public post.** Keep keys, personal data, settings, logs, subtitles and translations private. Use invented examples.
+      [비공개 보안 신고 / Private security report](https://github.com/qwerzxc1090/SubBridgeAI/security/advisories/new)
+- type: textarea
+  id: steps
+  attributes:
+    label: 재현 순서 / Steps
+    description: 오류 직전 무엇을 하셨나요? / What did you do?
+    placeholder: 원본 SRT 열기 → F3 → 취소 / Open SRT → F3 → Cancel
+  validations:
+    required: true
+- type: textarea
+  id: result
+  attributes:
+    label: 증상 / What happened?
+    description: 예상과 달랐던 점을 적어 주세요. / What did you expect instead?
+    placeholder: 창이 닫히지 않고 멈춰요. / The window freezes instead of closing.
+  validations:
+    required: true
+- type: input
+  id: environment
+  attributes:
+    label: 실행 환경 / Environment
+    description: 앱 버전과 Windows 버전, 관련 모델을 아는 만큼만 적어 주세요. / Add any known versions or model.
+    placeholder: v0.1.0-beta.6 · Windows 11 · AI 미사용 / no AI
+  validations:
+    required: false

@@ -1,6 +1,7 @@
 SubBridgeAI User Guide — English
 Public beta v0.1.0-beta.6 | 2026-12-29 | 안김 소프트 (Angim Soft)
 한국어: readme.txt
+Illustrated guide and FAQ  https://github.com/qwerzxc1090/SubBridgeAI/blob/main/guide/en.md
 
 New in beta.6
 - Choose one to three translation stages. Two stages are enabled by default.
@@ -46,8 +47,15 @@ Read the terms shown by the app. To use AI translation, press F2 or click
 (Security) tab. Read the external API transmission notice before translating.
 
 The distribution does not include a shared developer API key. Your provider
-account controls key issuance, charges, quotas, and model access. Gemini 4 Argon
-requires the paid tier of the Gemini API.
+account controls key issuance, charges, quotas, and model access.
+Use [Gemini API 키] for Gemini and [ChatGPT API 키] for OpenAI.
+Create keys at https://aistudio.google.com/api-keys or https://platform.openai.com/api-keys
+Check usage at https://aistudio.google.com/usage or https://platform.openai.com/usage
+ChatGPT subscriptions and API usage are billed separately.
+
+Gemini 4 Argon still appears in the app. Since December 15, 2026, new projects
+cannot call Argon and requests from existing projects route to Carbon.
+Check pricing and availability at https://aistudio.google.com/docs/deprecations
 
 Choose a key retention mode:
 - [1회 사용 후 삭제] (Remove after one use): removed from memory when the
@@ -223,15 +231,15 @@ current settings and check compatibility with that version.
 - Model unavailable/403: check the correct provider key, model access, and billing.
 - 429/quota exceeded: check rate limits, usage, and balance in the provider console.
 - Network error: check connectivity and resume after the completed range.
-- Merge blocked: check empty translations and SRT/TXT count mismatches.
+- Merge blocked: fill all translation cells. A TXT count mismatch triggers a warning.
 - Misaligned TXT: restore the original subtitle count and line order.
 - Incorrect AI output: edit the translation cell and merge/save again.
 
-Click [베타 피드백] (Beta feedback) or visit:
+Questions, ideas, feedback and tips  https://github.com/qwerzxc1090/SubBridgeAI/discussions/1
+For reproducible bugs, click [베타 피드백] (Beta feedback) or visit the following page.
 https://github.com/qwerzxc1090/SubBridgeAI/issues/new/choose
 
-Include the app version, Windows version, steps to reproduce, and expected versus
-actual results. Do not attach API keys, settings.json, private subtitles,
+Include steps to reproduce and the symptoms. Add app and Windows versions if known. Do not attach API keys, settings.json, private subtitles,
 translations, or logs containing personal paths. Report security issues privately:
 https://github.com/qwerzxc1090/SubBridgeAI/security/advisories/new
 

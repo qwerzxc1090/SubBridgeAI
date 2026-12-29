@@ -1,0 +1,20 @@
+title: '[공지 / Notice] '
+body:
+- type: markdown
+  attributes:
+    value: |-
+      [FAQ](https://github.com/qwerzxc1090/SubBridgeAI/blob/main/guide/ko.md#자주-묻는-질문) · [English FAQ](https://github.com/qwerzxc1090/SubBridgeAI/blob/main/guide/en.md#faq) · [기존 글 검색 / Search first](https://github.com/qwerzxc1090/SubBridgeAI/discussions)
+
+      **공개 글입니다.** API 키·개인정보·설정·로그·실제 자막과 번역문을 올리지 마세요. 직접 만든 예시만 사용하세요.
+      **Public post.** Keep keys, personal data, settings, logs, subtitles and translations private. Use invented examples.
+      [비공개 보안 신고 / Private security report](https://github.com/qwerzxc1090/SubBridgeAI/security/advisories/new)
+
+      새 버전은 [릴리스](https://github.com/qwerzxc1090/SubBridgeAI/releases)에 게시합니다. / Publish version updates in Releases.
+- type: textarea
+  id: notice
+  attributes:
+    label: 무엇을 알려 드리나요? / Notice
+    description: 대상, 변경 사항과 필요한 조치를 적어 주세요. / Who is affected and what should they do?
+    placeholder: 문의 경로 안내 / How to get support
+  validations:
+    required: true

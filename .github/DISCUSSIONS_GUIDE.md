@@ -1,53 +1,35 @@
-# 처음 오신 분께 / Start here
+## SubBridgeAI 처음 사용하기 · Start here
 
-SubBridgeAI 공개 베타를 사용해 주셔서 감사합니다. 사용 후기, 질문, 개선 아이디어를 이 게시판에 남겨 주세요.
+**[Windows 다운로드와 빠른 시작](https://github.com/qwerzxc1090/SubBridgeAI#readme)** · [한국어 설명서](https://github.com/qwerzxc1090/SubBridgeAI/blob/main/guide/ko.md) · [English guide](https://github.com/qwerzxc1090/SubBridgeAI/blob/main/guide/en.md) · [업데이트 소식 / Releases](https://github.com/qwerzxc1090/SubBridgeAI/releases)
 
-[후기 작성 / Share feedback][discussion-feedback] · [질문하기 / Ask a question][discussion-question] · [개선 제안 / Suggest an idea][discussion-idea]
+읽기와 다운로드에는 로그인이 필요 없습니다. 글을 쓰려면 GitHub에 로그인하세요. 한국어와 영어 모두 환영합니다.
 
-위 링크를 누르면 제목과 작성 항목이 미리 채워집니다. 필요한 내용을 적은 뒤 Start discussion을 눌러 등록하세요. / These links prefill the title and writing prompts; complete them and submit.
+**공개 글과 댓글에는 API 키, 이메일·실명, 설정 파일, 로그, 개인 경로, 실제 자막과 번역문을 넣지 마세요.** 화면을 올릴 때도 민감한 부분을 가려 주세요. 보안 문제는 [비공개 신고](https://github.com/qwerzxc1090/SubBridgeAI/security/advisories/new)로 보내세요.
 
-## 어디에 글을 쓰면 되나요?
+### 어디에 쓰면 되나요?
 
-- **사용자 후기**: 어떤 작업에 사용했는지, 좋았던 점과 불편한 점을 알려 주세요.
-- **질문·답변**: 설치·실행·모델 선택·번역·병합 등 사용 방법을 질문하세요. 해결에 도움이 된 댓글은 답변으로 채택할 수 있습니다.
-- **개선 요청**: 해결하려는 불편과 원하는 동작을 적어 주세요. 제안한 기능의 반영 여부와 일정은 검토 후 결정합니다.
-- **공지·이용 안내**: 새 버전과 이용 안내를 확인하세요. 새 공지는 제작자가 작성하며 사용자는 댓글로 참여할 수 있습니다.
+먼저 [FAQ](https://github.com/qwerzxc1090/SubBridgeAI/blob/main/guide/ko.md#자주-묻는-질문)와 [게시판](https://github.com/qwerzxc1090/SubBridgeAI/discussions)에서 같은 증상이나 단축키를 검색해 보세요. 검색창의 `is:open`을 지우면 닫힌 글도 찾을 수 있습니다.
 
-실행 오류나 재현 가능한 버그는 [Issues](https://github.com/qwerzxc1090/SubBridgeAI/issues/new/choose)에 남기면 수정 작업을 추적하기 쉽습니다. 보안 문제는 [비공개 신고](https://github.com/qwerzxc1090/SubBridgeAI/security/advisories/new)를 이용해 주세요.
+| 목적 | 글 작성 | 제목 예시 |
+| --- | --- | --- |
+| [질문·답변](https://github.com/qwerzxc1090/SubBridgeAI/discussions/categories/%EC%A7%88%EB%AC%B8-%EB%8B%B5%EB%B3%80) | [질문하기](https://github.com/qwerzxc1090/SubBridgeAI/discussions/new?category=%EC%A7%88%EB%AC%B8-%EB%8B%B5%EB%B3%80) | 10번부터 마지막 자막까지 번역하려면? |
+| [개선 요청](https://github.com/qwerzxc1090/SubBridgeAI/discussions/categories/%EA%B0%9C%EC%84%A0-%EC%9A%94%EC%B2%AD) | [기능 제안](https://github.com/qwerzxc1090/SubBridgeAI/discussions/new?category=%EA%B0%9C%EC%84%A0-%EC%9A%94%EC%B2%AD) | 자주 쓰는 용어를 위에 고정하고 싶어요 |
+| [사용자 후기](https://github.com/qwerzxc1090/SubBridgeAI/discussions/categories/%EC%82%AC%EC%9A%A9%EC%9E%90-%ED%9B%84%EA%B8%B0) | [후기 작성](https://github.com/qwerzxc1090/SubBridgeAI/discussions/new?category=%EC%82%AC%EC%9A%A9%EC%9E%90-%ED%9B%84%EA%B8%B0) | 2단계 검수로 숫자를 비교해 봤어요 |
+| [사용 팁 · General](https://github.com/qwerzxc1090/SubBridgeAI/discussions/categories/general) | [팁 공유](https://github.com/qwerzxc1090/SubBridgeAI/discussions/new?category=general) | TXT 한 줄 안에 자막 줄바꿈 넣기 |
+| [오류 신고 · Issues](https://github.com/qwerzxc1090/SubBridgeAI/issues) | [오류 신고](https://github.com/qwerzxc1090/SubBridgeAI/issues/new?template=bug_report.yml) | 특정 순서로 파일을 열면 창이 닫혀요 |
 
-## 글을 작성할 때
+- **사용법을 모르겠다면** 질문·답변을 이용하세요. 해결되면 도움이 된 답변 아래 **Mark as answer**를 눌러 주세요.
+- **같은 오류가 있다면** 새 신고 대신 기존 이슈에 재현 조건을 덧붙여 주세요. 오류는 Issues에, 새 기능 제안은 개선 요청에 한 번만 남기면 됩니다.
+- [공지·이용 안내](https://github.com/qwerzxc1090/SubBridgeAI/discussions/categories/%EA%B3%B5%EC%A7%80-%EC%9D%B4%EC%9A%A9-%EC%95%88%EB%82%B4)에는 운영 안내를, [릴리스](https://github.com/qwerzxc1090/SubBridgeAI/releases)에는 새 버전과 다운로드를 모읍니다. 프로그램은 미서명 무료 베타이며 AI 번역에는 본인의 API 키와 별도 요금이 필요할 수 있습니다.
 
-1. 비슷한 글이 있는지 검색한 뒤 알맞은 분류에서 **New discussion**을 누르세요. 글과 댓글 작성에는 GitHub 로그인이 필요합니다.
-2. 질문에는 앱 버전, Windows 버전, 선택한 모델, 시도한 순서, 기대한 결과와 실제 결과를 적어 주세요.
-3. 후기는 짧아도 좋습니다. 실행에 성공했는지, 어디에서 막혔는지, 가장 필요한 개선 한 가지만 남겨도 도움이 됩니다.
-4. API 키·인증 코드·settings.json·개인 자막·번역문·개인 경로가 포함된 로그는 공개하지 마세요. 화면이나 예시는 민감한 부분을 지우고 직접 만든 짧은 자료를 사용하세요.
+### English
 
-이곳은 공개 게시판입니다. 프로그램이 사용 기록이나 글을 자동 전송하지는 않습니다. 제보에 답변하는 시간과 기능 반영 일정은 보장하지 않습니다.
+[FAQ](https://github.com/qwerzxc1090/SubBridgeAI/blob/main/guide/en.md#faq) · [Search discussions](https://github.com/qwerzxc1090/SubBridgeAI/discussions) · [Ask a question](https://github.com/qwerzxc1090/SubBridgeAI/discussions/new?category=%EC%A7%88%EB%AC%B8-%EB%8B%B5%EB%B3%80) · [Request a feature](https://github.com/qwerzxc1090/SubBridgeAI/discussions/new?category=%EA%B0%9C%EC%84%A0-%EC%9A%94%EC%B2%AD) · [Share feedback](https://github.com/qwerzxc1090/SubBridgeAI/discussions/new?category=%EC%82%AC%EC%9A%A9%EC%9E%90-%ED%9B%84%EA%B8%B0) · [Share a tip in General](https://github.com/qwerzxc1090/SubBridgeAI/discussions/new?category=general)
 
-## 다운로드와 설명서
+No sign-in is needed to read or download. Sign in to post in English or Korean. Search first. If a reply solves your question, choose **Mark as answer**. For example, ask “How can I translate from subtitle 10 to the end?”
 
-- [공개 베타 다운로드](https://github.com/qwerzxc1090/SubBridgeAI/releases/tag/v0.1.0-beta.6)
-- [한국어·영어 사용자 설명서](https://github.com/qwerzxc1090/SubBridgeAI#readme)
+Use [Issues](https://github.com/qwerzxc1090/SubBridgeAI/issues) for reproducible bugs only. Add details to an existing report or [file a new bug](https://github.com/qwerzxc1090/SubBridgeAI/issues/new?template=bug_report.yml). For example, “Opening two files in this order closes the window.” Please post each request once.
 
-현재 공개 베타는 코드 서명이 없습니다. 공식 다운로드 출처와 SHA-256을 확인하세요. AI 번역에는 사용자 본인의 API 키가 필요하며 API 사용료는 별도입니다.
+**Never publish keys, personal details, settings, logs, private paths, subtitles or translations.** Use invented examples. [Report security problems privately](https://github.com/qwerzxc1090/SubBridgeAI/security/advisories/new).
 
----
-
-## English
-
-Welcome to the SubBridgeAI public beta community. Reading is public; posting and commenting require a GitHub account.
-
-- **사용자 후기 (User feedback)**: Share your workflow, what worked well, and what was difficult.
-- **질문·답변 (Questions and answers)**: Ask how to use the app. Helpful replies can be marked as the answer.
-- **개선 요청 (Feature requests)**: Describe the problem and the behavior you would like. Requests are reviewed; implementation and timing are not guaranteed.
-- **공지·이용 안내 (Announcements)**: Read updates and community guidance from the maintainer.
-
-Search for similar posts first. For questions, include the app version, Windows version, selected model, steps, and expected versus actual results. Short feedback is welcome.
-
-Use [Issues](https://github.com/qwerzxc1090/SubBridgeAI/issues/new/choose) for reproducible bugs and [private reporting](https://github.com/qwerzxc1090/SubBridgeAI/security/advisories/new) for security problems. Never post API keys, authentication codes, settings.json, private subtitles/translations, or logs with personal paths. Use a short example you own and redact screenshots.
-
-The app does not automatically submit telemetry or feedback. The beta is unsigned; verify the official download and SHA-256. AI translation requires your own API key and may incur separate provider charges.
-
-[discussion-feedback]: https://github.com/qwerzxc1090/SubBridgeAI/discussions/new?category=%EC%82%AC%EC%9A%A9%EC%9E%90-%ED%9B%84%EA%B8%B0&title=%5B%ED%9B%84%EA%B8%B0+%2F+Feedback%5D+&body=%23%23%23+%EC%95%B1+%EB%B2%84%EC%A0%84+%2F+App+version%0A%0A%23%23%23+%EC%82%AC%EC%9A%A9+%EA%B2%BD%ED%97%98+%2F+Your+experience%0A%EC%96%B4%EB%96%A4+%EC%9E%91%EC%97%85%EC%97%90+%EC%82%AC%EC%9A%A9%ED%96%88%EA%B3%A0%2C+%EB%AC%B4%EC%97%87%EC%9D%B4+%EC%A2%8B%EC%95%98%EA%B1%B0%EB%82%98+%EB%B6%88%ED%8E%B8%ED%96%88%EB%82%98%EC%9A%94%3F+%2F+What+worked+well+or+was+difficult%3F%0A%0A%23%23%23+%EA%B0%9C%EC%84%A0%EB%90%98%EC%97%88%EC%9C%BC%EB%A9%B4+%ED%95%98%EB%8A%94+%EC%A0%90+%2F+Suggestions%0A%0AAPI+%ED%82%A4%C2%B7%EA%B0%9C%EC%9D%B8+%EC%9E%90%EB%A7%89%C2%B7%EC%84%A4%EC%A0%95+%ED%8C%8C%EC%9D%BC%EC%9D%80+%EA%B3%B5%EA%B0%9C%ED%95%98%EC%A7%80+%EB%A7%88%EC%84%B8%EC%9A%94.+%2F+Do+not+share+secrets+or+private+files.%0A
-[discussion-question]: https://github.com/qwerzxc1090/SubBridgeAI/discussions/new?category=%EC%A7%88%EB%AC%B8-%EB%8B%B5%EB%B3%80&title=%5B%EC%A7%88%EB%AC%B8+%2F+Question%5D+&body=%23%23%23+%EC%95%B1+%EB%B2%84%EC%A0%84+%2F+App+version%0A%0A%23%23%23+Windows+%EB%B2%84%EC%A0%84+%2F+Windows+version%0A%0A%23%23%23+%EC%84%A0%ED%83%9D%ED%95%9C+%EB%AA%A8%EB%8D%B8+%2F+Selected+model%0A%0A%23%23%23+%EC%A7%88%EB%AC%B8%EA%B3%BC+%EC%8B%9C%EB%8F%84%ED%95%9C+%EB%B0%A9%EB%B2%95+%2F+Question+and+steps+tried%0A%EA%B8%B0%EB%8C%80%ED%95%9C+%EA%B2%B0%EA%B3%BC%EC%99%80+%EC%8B%A4%EC%A0%9C+%EA%B2%B0%EA%B3%BC%EB%A5%BC+%EC%95%8C%EB%A0%A4+%EC%A3%BC%EC%84%B8%EC%9A%94.+%2F+Include+expected+and+actual+results.%0A%0AAPI+%ED%82%A4%C2%B7%EA%B0%9C%EC%9D%B8+%EC%9E%90%EB%A7%89%C2%B7%EC%84%A4%EC%A0%95+%ED%8C%8C%EC%9D%BC%EC%9D%80+%EA%B3%B5%EA%B0%9C%ED%95%98%EC%A7%80+%EB%A7%88%EC%84%B8%EC%9A%94.+%2F+Do+not+share+secrets+or+private+files.%0A
-[discussion-idea]: https://github.com/qwerzxc1090/SubBridgeAI/discussions/new?category=%EA%B0%9C%EC%84%A0-%EC%9A%94%EC%B2%AD&title=%5B%EC%A0%9C%EC%95%88+%2F+Idea%5D+&body=%23%23%23+%ED%95%B4%EA%B2%B0%ED%95%98%EA%B3%A0+%EC%8B%B6%EC%9D%80+%EB%B6%88%ED%8E%B8+%2F+Problem+to+solve%0A%0A%23%23%23+%EC%9B%90%ED%95%98%EB%8A%94+%EB%8F%99%EC%9E%91+%2F+Proposed+behavior%0A%0A%23%23%23+%EC%82%AC%EC%9A%A9+%EC%A4%91%EC%9D%B8+%EC%95%B1+%EB%B2%84%EC%A0%84+%2F+Current+app+version%0A%0AAPI+%ED%82%A4%C2%B7%EA%B0%9C%EC%9D%B8+%EC%9E%90%EB%A7%89%C2%B7%EC%84%A4%EC%A0%95+%ED%8C%8C%EC%9D%BC%EC%9D%80+%EA%B3%B5%EA%B0%9C%ED%95%98%EC%A7%80+%EB%A7%88%EC%84%B8%EC%9A%94.+%2F+Do+not+share+secrets+or+private+files.%0A
+[Announcements](https://github.com/qwerzxc1090/SubBridgeAI/discussions/categories/%EA%B3%B5%EC%A7%80-%EC%9D%B4%EC%9A%A9-%EC%95%88%EB%82%B4) cover community notices. [Releases](https://github.com/qwerzxc1090/SubBridgeAI/releases) contain downloads and updates. This unsigned beta is free. AI translation requires your own key and may incur API charges.

@@ -1,6 +1,7 @@
 SubBridgeAI 사용자 설명서 — 한국어
 공개 베타 v0.1.0-beta.6 | 2026-12-29 | 안김 소프트
 English: readme_en.txt
+그림과 FAQ가 있는 웹 설명서  https://github.com/qwerzxc1090/SubBridgeAI/blob/main/guide/ko.md
 
 이번 버전의 주요 변경 사항
 - 1~3단계 번역을 선택합니다. 기본값은 2단계 정밀 번역입니다.
@@ -45,7 +46,14 @@ AI 없이 SRT/TXT 열기, 편집, 추출, 병합 기능도 사용할 수 있습�
 
 배포본에는 제작자의 공용 API 키가 들어 있지 않습니다. API 키 발급, 사용료,
 할당량과 모델 접근 권한은 사용자의 공급자 계정에서 관리합니다.
-Gemini 4 Argon은 Gemini API 유료 등급이 필요합니다.
+Gemini 키는 [Gemini API 키]에, OpenAI 키는 [ChatGPT API 키]에 입력합니다.
+발급 페이지  https://aistudio.google.com/api-keys 또는 https://platform.openai.com/api-keys
+사용량 확인  https://aistudio.google.com/usage 또는 https://platform.openai.com/usage
+ChatGPT 구독과 OpenAI API 청구는 별개입니다.
+
+앱에 남아 있는 Gemini 4 Argon은 2026-12-15부터 새 프로젝트에서 호출할 수
+없으며 기존 프로젝트 요청은 Carbon으로 연결됩니다. 요금과 모델을 확인하세요.
+https://aistudio.google.com/docs/deprecations
 
 키 유지 방식은 다음 중 선택할 수 있습니다.
 - 1회 사용 후 삭제: 한 번의 번역 작업이 끝나면 메모리에서 제거합니다.
@@ -206,14 +214,15 @@ AI 번역 시 단계에 지정한 Google 또는 OpenAI에 자막과 지시문, �
 - 모델 사용 불가/403: 해당 공급자의 키, 모델 접근 권한과 결제 설정을 확인.
 - 429/할당량 초과: 공급자 콘솔에서 속도 제한, 사용량과 잔액을 확인.
 - 네트워크 오류: 연결 상태를 확인하고 이미 완료된 범위 이후부터 재시도.
-- 병합 불가: 빈 번역과 원문/TXT 줄 수 차이를 확인.
+- 병합 불가: 모든 번역 칸을 채웁니다. TXT 줄 수가 다르면 별도 경고가 나옵니다.
 - TXT가 어긋남: 원본 자막 수와 TXT 줄 수·순서를 다시 맞춤.
 - AI 결과 오류: 번역 셀에서 수정하고 다시 병합 저장.
 
-베타 피드백 버튼 또는 다음 주소에서 버그·개선 의견을 남길 수 있습니다.
+질문·기능 제안·후기·팁  https://github.com/qwerzxc1090/SubBridgeAI/discussions/1
+재현 가능한 오류는 베타 피드백 버튼 또는 다음 주소에서 신고해 주세요.
 https://github.com/qwerzxc1090/SubBridgeAI/issues/new/choose
 
-앱 버전, Windows 버전, 재현 순서, 기대한 결과와 실제 결과를 적어 주세요.
+재현 순서와 증상을 적고, 아는 경우 앱과 Windows 버전을 덧붙여 주세요.
 API 키, settings.json, 개인 자막, 번역문, 개인 경로가 담긴 로그는 올리지 마세요.
 보안 취약점은 다음 비공개 신고 경로를 사용하세요.
 https://github.com/qwerzxc1090/SubBridgeAI/security/advisories/new

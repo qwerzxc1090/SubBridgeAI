@@ -1,4 +1,8 @@
-# 보안 정책
+# 보안 정책 / Security
+
+[비공개 신고 / Report privately](https://github.com/qwerzxc1090/SubBridgeAI/security/advisories/new) · [파일 확인](guide/ko.md#파일-확인) · [Verify downloads](guide/en.md#verify-your-file)
+
+Only the newest public release receives security updates. Never post keys, headers, account information, settings, logs or private subtitles. Include the affected version, steps and impact in a private report. Remove all secrets from the evidence.
 
 ## 지원 버전
 
@@ -8,7 +12,7 @@
 
 [GitHub Private Vulnerability Reporting](https://github.com/qwerzxc1090/SubBridgeAI/security/advisories/new)을 이용해 비공개로 신고해 주세요.
 
-공개 Issue, 자막 예제, 화면 캡처 또는 로그에 다음 정보를 넣지 마세요.
+비공개 신고에도 비밀 값은 필요하지 않습니다. 공개 글과 댓글, 화면 캡처, 첨부 자료에서 다음 정보를 제거하세요.
 
 - Gemini/OpenAI/GitHub API 키 또는 토큰
 - Authorization 헤더 및 키가 포함된 URL
@@ -24,4 +28,4 @@
 - 소스 및 최종 EXE 비밀정보 검사를 통과해야 합니다.
 - 릴리스 이력 검사에서는 소유자가 폐기를 확인한 정확한 과거 blob만 예외로 처리합니다. 현재 파일·EXE·ZIP 및 미확인 이력의 키에는 이 예외가 적용되지 않습니다.
 - SHA-256 체크섬을 함께 게시하고, 코드 서명 도입 후 서명도 검증합니다.
-- 릴리스는 모든 자산을 초안에서 검증한 뒤 게시하고 가능하면 Immutable Releases를 활성화합니다.
+- 게시 전에 릴리스 초안의 배포 파일을 검증합니다. 현재 공개 베타는 미서명이며 체크섬은 게시자 신원을 인증하지 않습니다.

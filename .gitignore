@@ -1,9 +1,28 @@
-*.exe
-*.zip
-*.py
-.env*
-settings.json
-glossary.json
-src/
-tools/
-tests/
+# Only approved public documentation, support forms and reviewed example images.
+# Keep binaries, credentials, scripts, backups, logs and user files out of Git.
+*
+!/.gitignore
+!/README.md
+!/readme.txt
+!/readme_en.txt
+!/CHANGELOG.md
+!/LICENSE
+!/EULA.md
+!/PRIVACY.md
+!/SECURITY.md
+!/THIRD_PARTY_NOTICES.md
+!/VERSION
+!/.github/
+!/.github/DISCUSSIONS_GUIDE.md
+!/.github/DISCUSSION_TEMPLATE/
+!/.github/DISCUSSION_TEMPLATE/*.yml
+!/.github/ISSUE_TEMPLATE/
+!/.github/ISSUE_TEMPLATE/*.yml
+!/guide/
+!/guide/*.md
+!/guide/images/
+!/guide/images/main.png
+!/guide/images/stages.png
+!/guide/images/glossary.png
+!/guide/images/download-zip.svg
+!/guide/images/download-exe.svg

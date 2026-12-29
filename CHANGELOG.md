@@ -1,4 +1,16 @@
-# 변경 내역
+# 변경 내역 / Release history
+
+[다운로드 안내](README.md) · [모든 공개 릴리스 / All releases](https://github.com/qwerzxc1090/SubBridgeAI/releases)
+
+| 버전 / Version | 주요 변경 / Highlights |
+| --- | --- |
+| **[v0.1.0-beta.6](https://github.com/qwerzxc1090/SubBridgeAI/releases/tag/v0.1.0-beta.6)** · 2026-12-29 | 1~3단계 번역, 자막별 용어 확인·추가 검수, 결과 비교와 복원 / Up to three stages, selective glossary review and result comparison |
+| [v0.1.0-beta.5](https://github.com/qwerzxc1090/SubBridgeAI/releases/tag/v0.1.0-beta.5) · 2026-10-27 | 모델 노출 설정, 추천·사용자 정의 목록, 한·영 설명서 / Model visibility, recommended and custom lists, bilingual manuals |
+
+두 버전 모두 미서명 Windows x64 베타입니다. 아래 beta.1~4 항목은 이전 개발 기록이며 현재 공개 다운로드 대상은 위 두 버전입니다.
+
+Both downloads are unsigned Windows x64 betas. Earlier entries document development history. For current model availability see the [English guide](guide/en.md#models).
+
 
 ## [0.1.0-beta.6] - 2026-12-29
 

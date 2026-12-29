@@ -1,0 +1,174 @@
+# SubBridgeAI 사용 설명서
+
+[처음으로](../README.md) · [English](en.md) · **v0.1.0-beta.6** · 2026-12-29
+
+[다운로드](#다운로드) · [키 없이 시작](#키-없이-시작) · [API 키 등록](#api-키-등록) · [모델 선택](#모델-선택) · [번역 모드](#번역-모드) · [용어집](#용어집) · [검토와 저장](#검토와-저장) · [비용](#비용과-개인정보) · [FAQ](#자주-묻는-질문)
+
+## 다운로드
+
+Windows 10/11 x64에서 설치 없이 실행합니다. GitHub 계정과 Python은 필요 없습니다. **아래 파일 중 하나만 선택하세요.**
+
+| 선택 | 받은 뒤 할 일 |
+| --- | --- |
+| [포터블 ZIP · 추천](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.6/SubBridgeAI-v0.1.0-beta.6-windows-x64.zip) | 마우스 오른쪽 버튼 → **모두 압축 풀기** → 폴더 안 EXE 실행. 한·영 설명서, 라이선스, 개인정보·보안·외부 구성요소 안내 포함 |
+| [EXE만 받기](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.6/SubBridgeAI-v0.1.0-beta.6-windows-x64.exe) | 원하는 폴더에 저장하고 파일 확인 후 더블클릭 |
+| [한·영 설명서만 받기](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.6/SubBridgeAI-v0.1.0-beta.6-user-guides-ko-en.zip) | ZIP을 풀고 `readme.txt` 또는 `readme_en.txt` 열기. 실행 파일은 미포함 |
+
+[릴리스 페이지](https://github.com/qwerzxc1090/SubBridgeAI/releases/tag/v0.1.0-beta.6)에서 직접 받을 때는 **Assets**를 펼치세요. `.sha256`은 대조용 텍스트이며, GitHub가 자동으로 붙이는 **Source code**에는 안내 자료만 들어 있습니다. **Code → Download ZIP**도 프로그램 다운로드용이 아닙니다.
+
+### 파일 확인
+
+1. 받은 파일에 맞는 체크섬을 엽니다. [포터블 ZIP](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.6/SubBridgeAI-v0.1.0-beta.6-windows-x64.zip.sha256) · [EXE](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.6/SubBridgeAI-v0.1.0-beta.6-windows-x64.exe.sha256) · [설명서 ZIP](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.6/SubBridgeAI-v0.1.0-beta.6-user-guides-ko-en.zip.sha256)
+2. 다운로드 폴더에서 PowerShell을 열고 받은 파일에 맞는 명령 **한 줄만** 실행하세요. 파일명이 바뀌었다면 실제 이름을 넣습니다.
+
+```powershell
+Get-FileHash ".\SubBridgeAI-v0.1.0-beta.6-windows-x64.zip" -Algorithm SHA256
+Get-FileHash ".\SubBridgeAI-v0.1.0-beta.6-windows-x64.exe" -Algorithm SHA256
+Get-FileHash ".\SubBridgeAI-v0.1.0-beta.6-user-guides-ko-en.zip" -Algorithm SHA256
+```
+
+3. 결과의 **Hash**와 체크섬 파일 앞의 64자 전체를 비교합니다. 다르면 실행하지 말고 공식 페이지에서 다시 받으세요. ZIP은 압축을 풀기 전에 비교합니다.
+
+이 베타에는 코드 서명이 없습니다. Windows에서 게시자를 알 수 없거나 앱의 평판 정보가 부족하다는 경고가 나올 수 있습니다. 일치하는 해시는 배포 파일과 같은지 확인하는 데 쓰이며, 게시자 신원이나 안전성을 보증하지 않습니다. 보안 기능을 끄지 마세요. 출처가 불확실하거나 악성 코드가 탐지되면 실행을 중지하고 [비공개로 알려 주세요](https://github.com/qwerzxc1090/SubBridgeAI/security/advisories/new).
+
+[Microsoft SmartScreen 안내](https://support.microsoft.com/en-us/windows/security/windows-security/app-browser-control-in-the-windows-security-app) · [Get-FileHash 설명](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/get-filehash)
+
+## 키 없이 시작
+
+처음 실행하면 이용약관을 읽고 동의할 경우 진행합니다. SRT는 시작·종료 시간이 있는 자막 파일입니다. **파일 열기**로 원본 `.srt`를 선택하세요. 원본이 TXT이면 타임코드가 없습니다.
+
+- **직접 번역**하려면 오른쪽 번역 칸을 더블클릭하고 입력한 뒤 Enter를 누릅니다. Esc로 입력을 취소합니다.
+- **외부 번역**을 쓰려면 **추출하기**로 원문을 TXT로 저장합니다. 번역한 TXT를 **번역 TXT 열기**로 불러옵니다. 원본 자막 하나당 TXT 한 줄을 유지하세요. 자막 안에서 줄을 바꾸려면 같은 줄에 `<br/>`를 넣으세요.
+- [검토와 저장](#검토와-저장)으로 이동합니다. AI 번역 버튼을 누를 필요가 없습니다.
+
+<details>
+<summary>연습용 자막 두 개로 병합해 보기</summary>
+
+메모장에 아래 내용을 넣고 UTF-8로 `sample.srt`를 저장하세요. 파일 형식은 **모든 파일**로 지정합니다.
+
+```text
+1
+00:00:01,000 --> 00:00:03,000
+창문을 열까요?
+
+2
+00:00:04,000 --> 00:00:06,000
+네, 좋아요.
+```
+
+아래 두 줄은 UTF-8로 `sample.txt`에 저장합니다.
+
+```text
+Shall I open the window?
+Yes, please.
+```
+
+**파일 열기**에서 SRT, **번역 TXT 열기**에서 TXT를 선택합니다. 두 행이 맞으면 Ctrl+S로 `sample-en.srt`를 저장하세요. 원래 시간에 영어 두 문장이 들어갑니다.
+
+</details>
+
+## API 키 등록
+
+**AI 번역을 쓸 때만** 필요합니다. 처음에는 사용할 공급자 하나만 선택하세요. 키는 비밀번호처럼 관리하고 게시판·채팅·스크린샷에 넣지 마세요.
+
+### Google Gemini
+
+1. [Google AI Studio 키 관리](https://aistudio.google.com/api-keys)에 로그인합니다. 안내에 따라 약관과 사용 가능 지역을 확인합니다.
+2. **Create API key**를 누르고 사용할 프로젝트를 선택하거나 새로 만듭니다. 기존 프로젝트가 보이지 않으면 **Projects**에서 가져오기와 권한을 확인합니다.
+3. 발급한 키를 복사하고 앱의 **F2 → 보안 → Gemini API 키**에 붙여넣습니다. [Google 키 발급 안내](https://aistudio.google.com/docs/api-key)
+
+### OpenAI
+
+1. [OpenAI Platform 키 관리](https://platform.openai.com/api-keys)에 로그인하고 사용할 조직과 프로젝트를 확인합니다.
+2. **Create new secret key**를 선택해 키를 만들고 생성 화면에서 복사합니다. 전체 비밀 키는 다시 볼 수 없습니다.
+3. 앱의 **F2 → 보안 → ChatGPT API 키**에 붙여넣습니다. 이 칸에는 OpenAI API 키를 입력합니다. [OpenAI 키 관리 안내](https://help.openai.com/en/articles/4936850-where-do-i-find-my-openai-api-key)
+
+### 저장과 삭제
+
+**키 유지**에서 처음에는 **이번 실행 동안만**을 선택하고 **확인**을 누르세요. **1회 사용 후 삭제**는 한 작업의 여러 단계와 재시도를 마친 뒤 키를 지웁니다. **시간제한**은 번역 중 만료되면 작업이 끝날 때까지 삭제를 미룹니다. **이 PC에 암호화 저장**은 현재 Windows 계정에 저장합니다.
+
+삭제하려면 F2 → 보안에서 공급자별 또는 **모든 API 키 삭제**를 선택하고 설정 창에서 **확인**을 누르세요. 유출된 경우에는 공급자 페이지에서도 즉시 폐기하고 새 키로 바꾸세요.
+
+## 모델 선택
+
+1. **파일 열기**로 원본 SRT를 먼저 불러옵니다. **AI 모델**과 오른쪽 대상 언어를 선택합니다. **추출하기** 옆 언어는 TXT 파일명에 쓰입니다.
+2. **모델 노출 → 추천**에서 계정에 허용된 모델을 선택합니다. 처음에는 단계별 모델 지정을 끄고 한 모델로 시작하세요.
+3. 다른 모델은 **전체** 또는 **사용자 정의**에서 고릅니다. **F2 → 모델**에서도 목록을 편집할 수 있습니다.
+
+| 공급자 | 앱의 추천 목록 |
+| --- | --- |
+| Gemini | 4 Hydrogen(초기 선택), 4 Neon, 3.5 Flash-Lite |
+| OpenAI | GPT-6.2 Sol, GPT-6.1 Terra, GPT-6 Luna |
+
+짧은 초벌 비교에는 Gemini 3.5 Flash-Lite 또는 GPT-6 Luna를 후보로 삼고, 결과와 비용을 보고 고르세요. 모델 목록은 앱에 등록된 이름이며 실제 이용 권한·요금은 공급자와 프로젝트에 따라 달라집니다.
+
+**Gemini 4 Argon 이용자** · [Google 변경 안내](https://aistudio.google.com/docs/deprecations)에 따르면 2026-12-15부터 새 프로젝트는 Argon을 호출할 수 없고 기존 프로젝트의 요청은 Carbon으로 연결됩니다. beta.6 목록에 Argon이 보이더라도 사용할 모델과 요금을 다시 확인하세요. Carbon 또는 Neon은 **전체**에서 선택할 수 있습니다.
+
+## 번역 모드
+
+| 선택 | 작업 내용 |
+| --- | --- |
+| 빠른 번역 · 1단계 | 원문과 앞뒤 문맥으로 번역합니다. |
+| 정밀 번역 · 2단계 **기본** | 번역한 뒤 원문과 비교해 의미·누락·숫자·문법을 검수합니다. |
+| 최고 품질 · 3단계 | 검수한 뒤 말투·문장부호·자막 길이를 다듬습니다. |
+
+**F2 → 번역 단계**에서 단계별 AI 모델 직접 지정을 켤 수 있습니다. **메인 모델 사용**으로 둔 단계만 메인 모델 변경을 따릅니다. 공급자를 섞으면 각각의 키와 전송 동의가 필요합니다.
+
+![번역 단계 설정 예시. 1차와 3차는 메인 모델을 따르고 2차만 다른 모델을 사용합니다.](images/stages.png)
+
+- **구간 번역**은 모두 번역을 끄고 `1-3` 또는 `1,3,5`처럼 실제 자막 순번을 입력합니다. 한 번에 최대 50개입니다.
+- **모두 번역**은 시작 순번 하나를 넣으면 그 순번부터 끝까지 진행합니다. 시험한 구간을 다시 보내면 비용이 더 들 수 있습니다.
+- **프롬프트 미리보기**에서 용어와 지시를 살펴보고 **AI 번역** 또는 Ctrl+Enter를 누릅니다. 전송 안내를 읽고 동의할 경우 진행합니다. 작업 중단을 눌러도 이미 전송된 요청은 처리될 수 있습니다.
+
+## 용어집
+
+**F3**을 누르고 대상 언어와 템플릿을 선택합니다. 원본 단어와 번역 단어를 넣고 **추가/수정**을 누릅니다. 목록에서 **적용 강도 ▼**를 한 번 클릭해 해당 단어의 강도를 고르세요.
+
+- **참고**는 문맥에 따라 다른 표현을 허용합니다.
+- **표준**은 문법적 변형을 허용합니다. `Анна → Анны`처럼 바뀌면 직접 확인할 후보로 표시될 수 있습니다.
+- **엄격**은 `Xdiz`처럼 대소문자와 공백까지 지킬 표기에 씁니다. 후속 단계에서 이미 지킨 엄격 표기가 깨지면 앞선 정상 번역을 유지합니다.
+- **기본값 사용**은 템플릿의 강도를 따릅니다. `기본값(표준)`은 현재 표준을 상속한다는 뜻입니다. 직접 지정한 강도는 기본값을 바꿔도 유지됩니다.
+
+![용어집의 단어별 강도 선택 메뉴. 기본값 사용과 참고, 표준, 엄격을 고를 수 있습니다.](images/glossary.png)
+
+여러 단어는 Ctrl 또는 Shift로 선택한 뒤 하단 **개별 강도**나 우클릭 메뉴로 함께 바꿉니다. 목록의 드롭다운은 누른 단어만 바꿉니다. 설정 창에서 **확인** 또는 Ctrl+S로 저장하고 **취소**로 변경을 버립니다. 기존 9열 CSV를 불러올 수 있고 11열 내보내기에는 기본·개별 강도가 포함됩니다.
+
+**F2 → 번역 단계 → 미해결 용어집 오류 자동 재검수**는 기본으로 꺼져 있습니다. 켜면 자막별 검사를 거쳐 표준·엄격 용어 확인이 남은 자막만 마지막 모델로 최대 한 번 더 검수합니다. 참고 표현이나 불확실한 후보만 있으면 추가 검수를 하지 않습니다.
+
+## 검토와 저장
+
+1. **F4**로 다음 검토 항목에 이동합니다. 주황색 행에서 길이, 용어, 누락, 단계 실패를 확인합니다. **Ctrl+F**로 원문과 번역문을 찾습니다.
+2. 자막 우클릭 → **단계별 번역 결과 보기**에서 문장을 비교하고 **적용**합니다. Ctrl+Z/Y로 적용을 되돌리거나 다시 적용할 수 있습니다. 후속 단계 실패 시 이전 번역이 남을 수 있으므로 경고도 읽으세요.
+3. 번역 칸을 더블클릭해 수정합니다. 모든 칸을 채운 뒤 **병합하기** 또는 Ctrl+S로 새 이름의 SRT를 저장하세요. 원본 순번과 타임코드에 현재 번역문이 들어갑니다. 단계별 이력은 SRT에 저장되지 않습니다.
+4. 다른 파일을 열기 전에 저장을 마치세요. 다음 원본을 열면 연결된 TXT가 맞는지 확인하세요.
+
+## 비용과 개인정보
+
+프로그램은 무료입니다. [ChatGPT 구독과 API 청구는 별도](https://help.openai.com/en/articles/9039756-managing-billing-for-chatgpt-and-the-api-platform)입니다. 모델과 입력·출력 분량, 추가 단계, 재검수 및 재시도에 따라 비용이 달라집니다. 단계 수가 곧 요청 횟수는 아닙니다.
+
+- **Gemini** · [사용량](https://aistudio.google.com/usage) · [결제](https://aistudio.google.com/billing) · [요금표](https://aistudio.google.com/docs/pricing) · [청구 안내](https://aistudio.google.com/docs/billing)
+- **OpenAI** · [사용량](https://platform.openai.com/usage) · [결제](https://platform.openai.com/settings/organization/billing/overview) · [요금표](https://developers.openai.com/api/docs/pricing) · [사용량 권한과 표시 지연](https://help.openai.com/en/articles/10478918-reviewing-api-usage-and-costs)
+
+올바른 조직·프로젝트와 기간을 선택하세요. 실제 비용은 공급자 화면에서 확인합니다. AI 번역에는 관련 용어와 지시문, 선택 범위 바깥 앞뒤 원문 각 최대 5개, 이전 번역과 검수 내용이 포함될 수 있습니다. 공급자가 다르면 앞 모델의 출력이 다음 공급자에게 전달될 수 있습니다. 전송 권한이 있는 자료만 사용하세요. [개인정보 안내](../PRIVACY.md)
+
+## 업데이트
+
+자동 업데이트는 없습니다. 작업 저장 → 앱 종료 → [공식 릴리스](https://github.com/qwerzxc1090/SubBridgeAI/releases)에서 새 파일 받기 → [파일 확인](#파일-확인) → 새 폴더에서 실행 순서로 진행합니다. 같은 Windows 계정에서는 `%LOCALAPPDATA%\안김 소프트\SubBridgeAI`의 설정과 용어집이 유지됩니다. 포터블이지만 설정은 PC에 남습니다. [이전 버전 beta.5](https://github.com/qwerzxc1090/SubBridgeAI/releases/tag/v0.1.0-beta.5)로 돌아가기 전에는 용어집을 내보내고 호환성을 확인하세요.
+
+## 자주 묻는 질문
+
+**AI 모델 선택이 회색이에요.** 원문이 있는 SRT를 먼저 여세요. 모델이 안 보이면 모델 노출을 전체로 바꾸세요.
+
+**401·403 또는 모델을 찾을 수 없다고 나와요.** 선택한 모델과 키의 공급자, 키 만료, 프로젝트 권한, 지역, 결제와 모델 지원 상태를 확인하세요. F2에서 검수 단계에 다른 공급자를 지정했는지도 확인하세요.
+
+**429가 뜨거나 연결이 끊겼어요.** 속도 제한이면 잠시 기다립니다. 한도나 잔액 문제면 공급자 사용량을 먼저 확인합니다. 연결이 돌아오면 이미 완료된 구간을 확인하고 남은 범위만 다시 시도하세요.
+
+**병합이 안 되거나 번역이 밀려요.** 빈 번역 칸이 하나라도 있으면 저장이 차단됩니다. 구간 번역만 했다면 남은 칸도 채우세요. TXT 줄 수가 다르면 경고가 떠도 불러올 수 있으니 처음 어긋난 줄부터 고치세요.
+
+**문자가 깨지거나 원문이 너무 길어요.** 원본을 보관한 뒤 UTF-8 사본으로 확인하세요. 원문이 200자를 넘으면 AI 번역에서 제외됩니다. `<빈줄>`이나 길이 초과 안내가 실제 대사로 저장되지 않도록 직접 수정하세요. 번역 길이 경고는 기본 한 줄 45자이며 F2 → 도우미에서 조정할 수 있습니다.
+
+**다음 실행 때 키가 사라졌어요.** 키 유지 방식을 확인하세요. 암호화 저장을 선택하지 않았다면 종료 후 다시 입력해야 합니다.
+
+[질문 검색](https://github.com/qwerzxc1090/SubBridgeAI/discussions/categories/%EC%A7%88%EB%AC%B8-%EB%8B%B5%EB%B3%80) · [질문하기](https://github.com/qwerzxc1090/SubBridgeAI/discussions/new?category=%EC%A7%88%EB%AC%B8-%EB%8B%B5%EB%B3%80) · [오류 신고](https://github.com/qwerzxc1090/SubBridgeAI/issues/new?template=bug_report.yml) · [기능 제안](https://github.com/qwerzxc1090/SubBridgeAI/discussions/new?category=%EA%B0%9C%EC%84%A0-%EC%9A%94%EC%B2%AD) · [비공개 보안 신고](https://github.com/qwerzxc1090/SubBridgeAI/security/advisories/new)
+
+글을 쓸 때는 API 키·로그·설정·개인 자막 대신 직접 만든 짧은 예시를 사용하세요.

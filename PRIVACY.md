@@ -1,6 +1,9 @@
 # 개인정보 및 외부 API 전송 안내
 
-최종 수정일: 2026-12-28
+최종 수정일: 2026-12-29
+
+**English summary** · Opening, editing and merging files do not require AI. AI features send selected content, instructions, glossary terms, up to five surrounding subtitles on each side and earlier results to the provider chosen for each stage. Another provider may receive those results. Use only authorized material and review provider terms and charges. Settings and logs remain on your PC. Only the encrypted key option persists keys between sessions. [Costs and privacy](guide/en.md#costs-and-privacy) · [Private reports](https://github.com/qwerzxc1090/SubBridgeAI/security/advisories/new)
+
 프로그램/공급자: SubBridgeAI / 안김 소프트
 
 ## 처리 개요
@@ -28,9 +31,9 @@ Gemini API의 무상 서비스는 입력과 출력이 제품 개선에 사용되
 
 공식 정책:
 
-- [OpenAI API 데이터 관리](https://platform.openai.com/docs/guides/your-data)
-- [Google Gemini API 추가 이용약관](https://ai.google.dev/gemini-api/terms)
-- [Google Gemini API 키 보안](https://ai.google.dev/gemini-api/docs/api-key)
+- [OpenAI API 데이터 관리](https://developers.openai.com/api/docs/guides/your-data)
+- [Google Gemini API 추가 이용약관](https://aistudio.google.com/docs/terms)
+- [Google Gemini API 키 보안](https://aistudio.google.com/docs/api-key)
 
 ## 로컬 데이터와 삭제
 
@@ -42,4 +45,4 @@ API 요금과 할당량은 사용자의 Google/OpenAI 계정에 부과됩니다.
 
 ## 문의
 
-일반 문의는 [GitHub Issues](https://github.com/qwerzxc1090/SubBridgeAI/issues), 취약점과 민감한 신고는 [GitHub Private Vulnerability Reporting](https://github.com/qwerzxc1090/SubBridgeAI/security/advisories/new)을 사용합니다. 앱은 피드백과 사용 기록을 자동 전송하지 않습니다.
+일반 문의는 [질문·답변](https://github.com/qwerzxc1090/SubBridgeAI/discussions/categories/%EC%A7%88%EB%AC%B8-%EB%8B%B5%EB%B3%80), 재현 가능한 오류는 [오류 신고](https://github.com/qwerzxc1090/SubBridgeAI/issues/new?template=bug_report.yml), 보안 취약점은 [GitHub Private Vulnerability Reporting](https://github.com/qwerzxc1090/SubBridgeAI/security/advisories/new)을 사용합니다. 앱은 피드백과 사용 기록을 자동 전송하지 않습니다.
