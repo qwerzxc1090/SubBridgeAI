@@ -6,7 +6,7 @@
 
 [![포터블 ZIP 다운로드 · 설명서 포함 / Download portable ZIP](guide/images/download-zip.svg)](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.6/SubBridgeAI-v0.1.0-beta.6-windows-x64.zip) [![실행 파일만 다운로드 / Download EXE only](guide/images/download-exe.svg)](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.6/SubBridgeAI-v0.1.0-beta.6-windows-x64.exe)
 
-처음이라면 **[포터블 ZIP](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.6/SubBridgeAI-v0.1.0-beta.6-windows-x64.zip)**을 권장합니다. 파일을 확인하고 **모두 압축 풀기**를 선택한 뒤 EXE를 실행하세요. 설명서가 필요 없다면 [EXE 한 파일](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.6/SubBridgeAI-v0.1.0-beta.6-windows-x64.exe)로 충분합니다. Python은 필요 없습니다.
+처음이라면 [**포터블 ZIP**](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.6/SubBridgeAI-v0.1.0-beta.6-windows-x64.zip)을 권장합니다. 파일을 확인하고 **모두 압축 풀기**를 선택한 뒤 EXE를 실행하세요. 설명서가 필요 없다면 [EXE 한 파일](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.6/SubBridgeAI-v0.1.0-beta.6-windows-x64.exe)로 충분합니다. Python은 필요 없습니다.
 
 미서명 베타입니다. [파일 확인과 Windows 경고 안내](guide/ko.md#파일-확인) · [이전 버전](https://github.com/qwerzxc1090/SubBridgeAI/releases) · [업데이트 내역](CHANGELOG.md)
 
