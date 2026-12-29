@@ -1,8 +1,14 @@
-# SubBridgeAI
+# SubBridgeAI · AI 자막 번역과 검수
 
-**무료 Windows 자막 편집기** · Windows 10/11 x64 · [v0.1.0-beta.7](https://github.com/qwerzxc1090/SubBridgeAI/releases/tag/v0.1.0-beta.7) · [English guide](guide/en.md)
+[English guide](guide/en.md) · Windows 10/11 x64 · 설치 없이 실행 · [v0.1.0-beta.7](https://github.com/qwerzxc1090/SubBridgeAI/releases/tag/v0.1.0-beta.7)
 
-원본 SRT와 번역문을 나란히 보며 편집하고 원본 타임코드에 맞춰 자막을 저장하세요. **Gemini·GPT·Claude**로 번역하고 검수할 수 있습니다.
+SRT 파일을 열고 **Gemini·GPT·Claude**로 번역하세요. 용어집에 등록한 이름이 다르게 번역된 줄을 찾아 원문과 비교하고, 원래 타임코드에 맞춰 새 SRT로 저장할 수 있습니다.
+
+> **AI 번역에는 본인 API 키가 필요하며 별도 비용이 발생할 수 있습니다.**
+>
+> 프로그램은 무료입니다. 자막 편집·추출·병합은 키 없이 사용할 수 있습니다. [API 키 등록](guide/ko.md#api-키-등록) · [비용과 전송 범위](guide/ko.md#비용과-개인정보)
+>
+> **AI translation requires your own API key and may incur additional charges.** Editing and merging are free.
 
 [![포터블 ZIP 다운로드 · 설명서 포함 / Download portable ZIP](guide/images/download-zip.svg)](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.7/SubBridgeAI-v0.1.0-beta.7-windows-x64.zip) [![실행 파일만 다운로드 / Download EXE only](guide/images/download-exe.svg)](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.7/SubBridgeAI-v0.1.0-beta.7-windows-x64.exe)
 
@@ -12,31 +18,50 @@
 
 [사용 설명서](guide/ko.md)　[FAQ](guide/ko.md#자주-묻는-질문)　[질문하기](https://github.com/qwerzxc1090/SubBridgeAI/discussions/new?category=%EC%A7%88%EB%AC%B8-%EB%8B%B5%EB%B3%80)　[오류 신고](https://github.com/qwerzxc1090/SubBridgeAI/issues/new?template=bug_report.yml)　[기능 제안](https://github.com/qwerzxc1090/SubBridgeAI/discussions/new?category=%EA%B0%9C%EC%84%A0-%EC%9A%94%EC%B2%AD)
 
-**새 기능 · Claude 지원**　[Claude 키 등록](guide/ko.md#claude-키-등록) → [모델 선택](guide/ko.md#어떤-모델을-고를까요) → [단계별 조합 예시](guide/ko.md#단계별-조합)
+## 번역한 자막에서 검토할 줄 찾기
 
-**Argon을 쓰셨다면** 기존 선택이 [유료 전용 Carbon](https://aistudio.google.com/docs/pricing#gemini-4-carbon)으로 바뀝니다. 번역 전 메인 모델과 F2의 번역 단계를 확인하세요. [Argon 설정 이전 안내](guide/ko.md#모델-선택)
+[![한국어 원문과 영어 번역문이 나란히 표시된 SubBridgeAI. 검토할 5번과 10번 자막이 주황색으로 표시됩니다.](guide/images/dev-main.png)](guide/images/dev-main.png)
+
+**F4**를 누르면 다음 검토 항목으로 이동합니다. 위 화면에서는 5번과 10번 자막이 검토 대상입니다. 표시된 줄은 원문과 비교한 뒤 수정 여부를 결정하세요.
+
+*방탄소년단 콘서트에 가는 두 팬의 대화를 예시로 창작했습니다. 화면의 번역은 설명을 위해 만든 모의 응답입니다.*
 
 ## 빠른 시작
 
-1. **파일 열기**로 원본 SRT를 엽니다.
-2. **번역문이 있으면** 자막 하나당 한 줄로 TXT를 준비해 **번역 TXT 열기**로 불러옵니다. 직접 입력하려면 번역 칸을 더블클릭합니다.
-3. **AI로 번역하려면** [본인 API 키를 등록](guide/ko.md#api-키-등록)하고 모델과 대상 언어를 고릅니다. **모두 번역**을 끄고 범위에 `1-3`을 입력한 뒤 **AI 번역**으로 먼저 시험해 보세요.
-4. **F4**로 검토할 자막을 찾습니다. 모든 번역 칸을 채우고 **병합하기**(`Ctrl+S`)로 새 이름의 SRT를 저장합니다.
+1. **파일 열기**로 원본 SRT를 열고 대상 언어를 선택합니다.
+2. **F2 → 보안**에서 [Gemini](guide/ko.md#google-gemini), [OpenAI](guide/ko.md#openai), [Claude](guide/ko.md#claude-키-등록) 중 사용할 공급자의 키를 등록하고 메인 모델을 고릅니다.
+3. **F3 → 용어집**에서 인물명과 그룹명을 등록합니다. 예를 들어 `방탄소년단 → BTS`를 **엄격**으로 지정하면 대소문자까지 확인합니다.
+4. **모두 번역**을 끄고 범위에 `1-3`을 입력해 앞부분부터 번역합니다. **프롬프트 미리보기**에서 전송할 내용을 먼저 확인하세요.
+5. **F4**로 검토하고 번역 칸을 더블클릭해 수정합니다. 모든 자막의 번역을 채운 뒤 **병합하기**(Ctrl+S)로 새 이름의 SRT를 저장하세요.
 
-편집·추출·병합은 키 없이 무료입니다. AI 번역은 선택한 공급자에게 자막과 문맥을 보내며 **API 비용이 별도로 발생할 수 있습니다.** [요금과 전송 범위](guide/ko.md#비용과-개인정보)
-
-[![Claude Sonnet 5.6을 선택한 실행 화면. 왼쪽은 순번과 시간, 중앙은 한국어 원문, 오른쪽은 러시아어 번역 예시입니다.](guide/images/dev-main.png)](guide/images/dev-main.png)
-
-*예시용 자막과 모의 응답으로 촬영한 화면입니다. 이미지를 누르면 크게 볼 수 있습니다.*
+이미 번역한 TXT가 있다면 **번역 TXT 열기**로 불러와 바로 비교하세요. [자막 두 줄로 병합해 보기](guide/ko.md#키-없이-시작)
 
 ## Claude와 1~3단계 번역
 
-- **[Claude 모델 3개](guide/ko.md#어떤-모델을-고를까요)** · 일반 번역은 Sonnet 5.6, 전문 감수는 Opus 5.6, 빠른 초벌 번역은 Haiku 5.5로 시작해 보세요. F2 → 보안에서 [한 워크스페이스용 키](https://platform.claude.com/keys/api-keys)를 등록합니다.
-- **[1~3단계 번역과 교차 검수](guide/ko.md#번역-모드)** · 기본은 한 모델로 번역과 검수를 하는 **정밀 번역 2단계**입니다. 3단계에서는 말투와 자막 길이도 다듬습니다. F2 → 번역 단계 → **단계별 AI 모델 직접 지정**을 켜면 각 단계에서 서로 다른 모델을 쓸 수 있습니다.
-- **[용어집 추가 검수](guide/ko.md#용어집)** · 자막마다 해당 용어를 찾아 표기를 검사합니다. 자동 재검수를 켜면 표준·엄격 용어 확인이 필요한 자막만 마지막 모델로 최대 한 번 더 검수합니다. 기본은 꺼짐입니다.
-- **[결과 비교와 복원](guide/ko.md#검토와-저장)** · 후속 검수에 실패하거나 앞서 지킨 엄격 표기가 깨지면 직전 정상 번역을 유지합니다. 자막을 우클릭하면 단계별 문장을 비교하고 원하는 결과를 적용할 수 있습니다.
+| 작업 | 번역 모드 | 확인할 내용 |
+| --- | --- | --- |
+| 초벌 번역 | 빠른 번역 · 1단계 | 문맥을 반영한 번역 |
+| 번역과 원문 대조 | 정밀 번역 · 2단계 (기본) | 오역, 누락, 숫자, 용어 |
+| 자막 문장 다듬기 | 최고 품질 · 3단계 | 검수 후 말투와 자막 길이 |
 
-공급자를 조합하면 각 공급자의 키와 전송 동의가 필요합니다. 이전 단계의 번역이 다른 공급자에게 전송될 수 있고 단계와 재검수를 추가하면 비용이 늘 수 있습니다.
+기본은 메인 모델 하나로 번역과 검수를 진행합니다. [F2 → 번역 단계 → 단계별 AI 모델 직접 지정](guide/ko.md#단계별-조합)을 켜면 GPT로 번역하고 Claude로 검수한 뒤 Gemini로 문장을 다듬을 수 있습니다. [추천 모델과 전체 15개 모델](guide/ko.md#어떤-모델을-고를까요)
+
+<details>
+<summary>단계별 번역 결과 비교 및 복원 화면 보기</summary>
+
+예시 원문은 “방탄소년단 콘서트는 처음이에요?”입니다. 자막을 우클릭하고 **단계별 번역 결과 보기**를 선택하세요. 각 문장의 바뀐 부분과 용어집 검사 결과를 확인한 뒤 원하는 문장 옆의 **적용**을 누릅니다.
+
+![창작 대화를 바탕으로 만든 세 가지 영어 번역 예시와 BTS 표기 검사 결과](guide/images/dev-compare.png)
+
+[결과 비교와 저장 방법](guide/ko.md#검토와-저장)
+
+</details>
+
+**[용어집 추가 검수](guide/ko.md#용어집)** · 기본으로 꺼져 있습니다. 켜면 표준·엄격 용어 확인이 남은 자막만 마지막 활성 모델로 최대 한 번 더 검수합니다. 후속 검수에 실패하거나 앞서 지킨 엄격 표기가 깨지면 직전 정상 번역을 유지합니다.
+
+**요금과 개인정보** · 단계와 재검수를 추가하면 처리 시간과 API 비용이 늘 수 있습니다. 여러 공급자를 사용하면 각 공급자의 키와 전송 동의가 필요합니다. 앞선 번역과 주변 자막이 다른 공급자에게 전달될 수 있습니다. [개인정보 안내](PRIVACY.md)
+
+**Argon을 쓰셨다면** 기존 선택이 [유료 전용 Carbon](https://aistudio.google.com/docs/pricing#gemini-4-carbon)으로 바뀝니다. 번역 전 메인 모델과 F2의 번역 단계를 확인하세요. [Argon 설정 이전 안내](guide/ko.md#모델-선택)
 
 ## 한국어 사용 설명서
 
@@ -50,7 +75,9 @@
 
 [Download ZIP](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.7/SubBridgeAI-v0.1.0-beta.7-windows-x64.zip) · [EXE only](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.7/SubBridgeAI-v0.1.0-beta.7-windows-x64.exe) · [Start here](guide/en.md) · [FAQ](guide/en.md#faq) · [Ask a question](https://github.com/qwerzxc1090/SubBridgeAI/discussions/new?category=%EC%A7%88%EB%AC%B8-%EB%8B%B5%EB%B3%80) · [Report a bug](https://github.com/qwerzxc1090/SubBridgeAI/issues/new?template=bug_report.yml) · [Suggest a feature](https://github.com/qwerzxc1090/SubBridgeAI/discussions/new?category=%EA%B0%9C%EC%84%A0-%EC%9A%94%EC%B2%AD)
 
-Free portable SRT editor for Windows 10/11 x64. The interface is in Korean. See the [English walkthrough](guide/en.md) for button labels, file verification and updates. AI translation requires your own API key and may incur charges.
+SubBridgeAI is a portable **AI subtitle translator and SRT editor for Windows**. Translate with Gemini, GPT or Claude, check names against your glossary, and press **F4** to jump to flagged lines. Compare the Korean original and English translation in the [example screenshot](guide/images/dev-main.png). It shows fictional dialogue between two BTS fans and simulated translations.
+
+The interface is in Korean. [Follow the English walkthrough](guide/en.md) for button labels. **AI translation and review require your own API key and may incur additional charges.** You can edit and merge existing subtitles for free without a key.
 
 **New in beta.7** · [Set up Claude](guide/en.md#set-up-a-claude-key) and choose Sonnet 5.6, Opus 5.6 or Haiku 5.5. [Combine Gemini, GPT and Claude](guide/en.md#combine-models-across-stages) across up to three stages. The last model can [recheck glossary terms](guide/en.md#glossary). Each provider needs its own key and may receive earlier translations.
 

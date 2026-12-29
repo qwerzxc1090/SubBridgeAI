@@ -3,6 +3,9 @@ Public beta v0.1.0-beta.7 | 2026-12-29 | 안김 소프트 (Angim Soft)
 한국어: readme.txt
 Illustrated guide and FAQ  https://github.com/qwerzxc1090/SubBridgeAI/blob/main/guide/en.md
 
+AI translation requires your own API key and may incur additional charges.
+Editing and merging existing subtitles are free and require no key.
+
 New in beta.7
 - Claude Sonnet 5.6, Claude Opus 5.6 and Claude Haiku 5.5 are available.
   Open [F2 → 보안] to add your Claude key. See section 3 for setup and
@@ -31,20 +34,21 @@ extracting, and merging SRT/TXT files can also be used without AI.
 The interface is currently in Korean. Korean button names are included below.
 
 Practice without an API key
+The example is an original, fictional conversation between two fans on their way to a BTS concert. It contains no interview excerpts or lyrics.
 Save these two cues as sample.srt in UTF-8.
 
 1
 00:00:01,000 --> 00:00:03,000
-창문을 열까요?
+방탄소년단 콘서트는 처음이에요?
 
 2
 00:00:04,000 --> 00:00:06,000
-네, 좋아요.
+네. 어젯밤부터 짐을 쌌어요.
 
 Save these two lines as sample.txt in UTF-8.
 
-Shall I open the window?
-Yes, please.
+Is this your first BTS concert?
+Yes. I started packing last night.
 
 Open sample.srt with [파일 열기] and sample.txt with [번역 TXT 열기]. Check both rows,
 then press Ctrl+S and save as sample-en.srt. Expect the original times and two English lines.
@@ -211,7 +215,7 @@ and click [추가/수정] (Add or edit).
 - [참고] allows alternatives that fit the context.
 - [표준], the default, allows grammatical changes. Forms such as Анны for Анна
   are flagged for review when the app cannot confirm the inflection.
-- [엄격] requires exact spelling, including case and spaces, as in Xdiz.
+- [엄격] requires exact spelling, including case and spaces, as in BTS.
 
 Click a cell in [적용 강도] once and choose a level for that term only.
 [기본값 사용] follows the template default. For example, 기본값(표준) means

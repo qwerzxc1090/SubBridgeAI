@@ -3,6 +3,9 @@ SubBridgeAI 사용자 설명서 — 한국어
 English: readme_en.txt
 그림과 FAQ가 있는 웹 설명서  https://github.com/qwerzxc1090/SubBridgeAI/blob/main/guide/ko.md
 
+AI 번역에는 본인 API 키가 필요하며 별도 비용이 발생할 수 있습니다.
+기존 자막의 편집·추출·병합은 키 없이 무료로 이용할 수 있습니다.
+
 이번 버전의 주요 변경 사항
 - Claude Sonnet 5.6, Claude Opus 5.6, Claude Haiku 5.5를 추가했습니다.
   [F2 → 보안]에서 Claude 키를 등록합니다. 발급은 3절, 모델 조합은 6절을 보세요.
@@ -28,20 +31,21 @@ Claude용 API 키를 직접 입력하면 앱 안에서 AI 번역을 사용할 �
 AI 없이 SRT/TXT 열기, 편집, 추출, 병합 기능도 사용할 수 있습니다.
 
 키 없이 저장 연습
+방탄소년단 콘서트에 가는 두 팬의 대화를 예시로 창작했습니다. 실제 인터뷰나 가사를 인용하지 않았습니다.
 아래 두 자막을 UTF-8로 sample.srt에 저장하세요.
 
 1
 00:00:01,000 --> 00:00:03,000
-창문을 열까요?
+방탄소년단 콘서트는 처음이에요?
 
 2
 00:00:04,000 --> 00:00:06,000
-네, 좋아요.
+네. 어젯밤부터 짐을 쌌어요.
 
 다음 두 줄은 UTF-8로 sample.txt에 저장하세요.
 
-Shall I open the window?
-Yes, please.
+Is this your first BTS concert?
+Yes. I started packing last night.
 
 [파일 열기]에서 sample.srt를 연 뒤 [번역 TXT 열기]에서 sample.txt를 엽니다.
 두 줄을 확인하고 Ctrl+S로 sample-en.srt를 저장합니다. 원래 시간과 영어 두 줄이 남습니다.
@@ -199,7 +203,7 @@ C   Gemini 4 Hydrogen  → Claude Sonnet 5.6 → Claude Opus 5.6
 F3에서 대상 언어와 템플릿을 고릅니다. 원본과 번역을 입력하고 [추가/수정]을 누릅니다.
 - 참고는 문맥에 맞는 다른 표현을 허용합니다.
 - 표준은 기본 강도입니다. Анна가 Анны로 바뀌는 문법적 변형은 검토 후보로 남깁니다.
-- 엄격은 Xdiz처럼 대소문자와 공백까지 고정할 때 사용합니다.
+- 엄격은 BTS처럼 대소문자와 공백까지 고정할 때 사용합니다.
 
 목록에서 [적용 강도 ▼] 칸을 한 번 클릭해 해당 단어의 강도를 고르세요.
 [기본값 사용]을 고르면 기본값(표준)처럼 현재 강도가 함께 표시됩니다. 위쪽 기본 강도를 바꾸면

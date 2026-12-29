@@ -10,7 +10,7 @@
 
 **Claude는 어디서 쓰나요?** [v0.1.0-beta.7 다운로드](https://github.com/qwerzxc1090/SubBridgeAI/releases/tag/v0.1.0-beta.7) 후 SRT를 열고 **AI 모델**에서 Claude Sonnet 5.6, Opus 5.6, Haiku 5.5를 선택하세요. 보이지 않으면 창 제목의 버전과 **모델 노출 → 전체**를 확인하세요. [Claude 키 등록](https://github.com/qwerzxc1090/SubBridgeAI/blob/main/guide/ko.md#claude-키-등록)
 
-**키가 세 개 다 필요한가요?** [키 없이 두 줄로 저장 연습](https://github.com/qwerzxc1090/SubBridgeAI/blob/main/guide/ko.md#키-없이-시작)도 가능합니다. AI 번역에는 활성 단계에서 쓸 공급자의 키만 필요합니다. Claude만 쓴다면 [워크스페이스 한 곳의 키](https://platform.claude.com/keys/api-keys)를 **F2 → 보안 → Claude API 키**에 등록하세요. [단계별 모델 직접 지정](https://github.com/qwerzxc1090/SubBridgeAI/blob/main/guide/ko.md#단계별-조합)을 켜면 Gemini·GPT·Claude를 조합할 수 있습니다.
+**키가 세 개 다 필요한가요?** [키 없이 두 줄로 저장 연습](https://github.com/qwerzxc1090/SubBridgeAI/blob/main/guide/ko.md#키-없이-시작)도 가능합니다. AI 번역에는 활성 단계에서 쓸 공급자별로 본인 API 키가 필요하며 별도 비용이 발생할 수 있습니다. Claude만 쓴다면 [워크스페이스 한 곳의 키](https://platform.claude.com/keys/api-keys)를 **F2 → 보안 → Claude API 키**에 등록하세요. [단계별 모델 직접 지정](https://github.com/qwerzxc1090/SubBridgeAI/blob/main/guide/ko.md#단계별-조합)을 켜면 Gemini·GPT·Claude를 조합할 수 있습니다.
 
 **용어집은 언제 다시 검사하나요?** [F2 → 번역 단계](https://github.com/qwerzxc1090/SubBridgeAI/blob/main/guide/ko.md#용어집)에서 자동 재검수를 켜면 미해결 표준·엄격 용어가 있는 자막만 마지막 활성 모델로 최대 한 번 더 검수합니다. 추가 비용이 들 수 있습니다.
 
@@ -30,13 +30,13 @@
 
 - **사용법을 모르겠다면** 질문·답변을 이용하세요. 해결되면 도움이 된 답변 아래 **Mark as answer**를 눌러 주세요.
 - **같은 오류가 있다면** 새 신고 대신 기존 이슈에 재현 조건을 덧붙여 주세요. 오류는 Issues에, 새 기능 제안은 개선 요청에 한 번만 남기면 됩니다.
-- [공지·이용 안내](https://github.com/qwerzxc1090/SubBridgeAI/discussions/categories/%EA%B3%B5%EC%A7%80-%EC%9D%B4%EC%9A%A9-%EC%95%88%EB%82%B4)에는 운영 안내를, [릴리스](https://github.com/qwerzxc1090/SubBridgeAI/releases)에는 새 버전과 다운로드를 모읍니다. 프로그램은 미서명 무료 베타이며 AI 번역에는 본인의 API 키와 별도 요금이 필요할 수 있습니다.
+- [공지·이용 안내](https://github.com/qwerzxc1090/SubBridgeAI/discussions/categories/%EA%B3%B5%EC%A7%80-%EC%9D%B4%EC%9A%A9-%EC%95%88%EB%82%B4)에는 운영 안내를, [릴리스](https://github.com/qwerzxc1090/SubBridgeAI/releases)에는 새 버전과 다운로드를 모읍니다. 프로그램은 미서명 무료 베타입니다. **AI 번역에는 본인 API 키가 필요하며 별도 비용이 발생할 수 있습니다.**
 
 ### English
 
 **Where is Claude?** [Download v0.1.0-beta.7](https://github.com/qwerzxc1090/SubBridgeAI/releases/tag/v0.1.0-beta.7), open an SRT and select Sonnet 5.6, Opus 5.6 or Haiku 5.5. If missing, check your version and select **모델 노출 → 전체** (All). [Set up Claude](https://github.com/qwerzxc1090/SubBridgeAI/blob/main/guide/en.md#set-up-a-claude-key).
 
-**Do I need three keys?** [Try two subtitles offline](https://github.com/qwerzxc1090/SubBridgeAI/blob/main/guide/en.md#work-offline) without a key. Only active providers need keys. For Claude alone, add a [single-workspace key](https://platform.claude.com/keys/api-keys) in **F2 → 보안 → Claude API 키**. [Per-stage selection](https://github.com/qwerzxc1090/SubBridgeAI/blob/main/guide/en.md#combine-models-across-stages) lets you combine Gemini, GPT and Claude.
+**Do I need three keys?** [Try two subtitles offline](https://github.com/qwerzxc1090/SubBridgeAI/blob/main/guide/en.md#work-offline) without a key. AI translation requires your own API key for each active provider and may incur additional charges. For Claude alone, add a [single-workspace key](https://platform.claude.com/keys/api-keys) in **F2 → 보안 → Claude API 키**. [Per-stage selection](https://github.com/qwerzxc1090/SubBridgeAI/blob/main/guide/en.md#combine-models-across-stages) lets you combine Gemini, GPT and Claude.
 
 **When are terms rechecked?** Enable [glossary review](https://github.com/qwerzxc1090/SubBridgeAI/blob/main/guide/en.md#glossary) to have the final model recheck affected cues with unresolved standard or strict terms at most once. Additional charges may apply.
 

@@ -8,6 +8,8 @@
 
 ## Download
 
+**AI translation requires your own API key and may incur additional charges.** Editing, extracting and merging existing subtitles need no key.
+
 SubBridgeAI is a free Windows 10/11 x64 subtitle editor with a Korean interface. No installer, Python or GitHub account is needed. **Choose one download.**
 
 | File | How to use it |
@@ -46,32 +48,34 @@ Read the terms on first launch and continue if you agree. Open a timed SRT file 
 <details>
 <summary>Try merging two example subtitles</summary>
 
+The example is an original, fictional conversation between two fans on their way to a BTS concert. It contains no interview excerpts or lyrics.
+
 In Notepad, save the following as `sample.srt` using UTF-8 and the **All files** type.
 
 ```text
 1
 00:00:01,000 --> 00:00:03,000
-창문을 열까요?
+방탄소년단 콘서트는 처음이에요?
 
 2
 00:00:04,000 --> 00:00:06,000
-네, 좋아요.
+네. 어젯밤부터 짐을 쌌어요.
 ```
 
 Save these two lines as `sample.txt` in UTF-8.
 
 ```text
-Shall I open the window?
-Yes, please.
+Is this your first BTS concert?
+Yes. I started packing last night.
 ```
 
 Open the SRT with **파일 열기**, then the TXT with **번역 TXT 열기**. Check both rows and press Ctrl+S to save `sample-en.srt`. It should have the original times and the two English lines.
 
 </details>
 
-![SubBridgeAI with sample data. Timecodes are on the left, Korean source in the middle and sample Russian translations on the right.](images/main.png)
+![SubBridgeAI with sample data. Timecodes are on the left, Korean source in the middle and sample English translations on the right.](images/main.png)
 
-*Screenshots use sample subtitles and simulated responses. The text and timings do not measure API quality or speed.*
+*Screenshots use original fictional dialogue between two BTS fans and simulated responses. The text and timings do not measure API quality or speed.*
 
 ## API keys
 
@@ -185,10 +189,10 @@ Press **F3**. Select a language and template. Enter the original and translated 
 
 - **참고** (Reference) allows context-dependent alternatives.
 - **표준** (Standard) permits grammatical changes. A form such as `Анны` for `Анна` may be marked for human review.
-- **엄격** (Strict) checks exact spelling, capitalization and spaces. If a later pass breaks a previously correct spelling such as `Xdiz`, the app retains the earlier text.
+- **엄격** (Strict) checks exact spelling, capitalization and spaces. If a later pass breaks a previously correct spelling such as `BTS`, the app retains the earlier text.
 - **기본값 사용** (Inherit) follows the template. `기본값(표준)` means the inherited level is currently Standard. Explicit overrides stay unchanged when you edit the default.
 
-![Glossary dropdown with inherited, Reference, Standard and Strict levels.](images/glossary.png)
+![Glossary dropdown set to Strict to preserve BTS for 방탄소년단.](images/glossary.png)
 
 Select several terms with Ctrl or Shift and use **개별 강도** below the list or the right-click menu for a bulk change. A dropdown in the list edits just its own term. Save with **확인** or Ctrl+S in Settings. **취소** cancels edits. The app reads older nine-column CSV files. Eleven-column exports include template and individual levels.
 
