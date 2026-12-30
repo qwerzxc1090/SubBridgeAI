@@ -33,6 +33,6 @@ body:
   attributes:
     label: 실행 환경 / Environment
     description: 앱 버전과 Windows 버전, 관련 모델을 아는 만큼만 적어 주세요. / Add any known versions or model.
-    placeholder: v0.1.0-beta.8 · Windows 11 · AI 미사용 / no AI
+    placeholder: v0.1.0-beta.9 · Windows 11 · AI 미사용 / no AI
   validations:
     required: false

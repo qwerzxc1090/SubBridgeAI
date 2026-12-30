@@ -1,6 +1,6 @@
 # SubBridgeAI user guide
 
-[English home](../README.en.md) · [한국어](ko.md) · **v0.1.0-beta.8** · 2026-12-29
+[English home](../README.en.md) · [한국어](ko.md) · **v0.1.0-beta.9** · 2026-12-30
 
 [Download](#download) · [Work offline](#work-offline) · [API keys](#api-keys) · [Models](#models) · [Translation modes](#translation-modes) · [Glossary](#glossary) · [Review and save](#review-and-save) · [Costs](#costs-and-privacy) · [FAQ](#faq)
 
@@ -14,15 +14,15 @@ SubBridgeAI is a free Windows 10/11 x64 subtitle editor with an English or Korea
 
 | File | How to use it |
 | --- | --- |
-| [Portable ZIP · recommended](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.8/SubBridgeAI-v0.1.0-beta.8-windows-x64-en.zip) | Right-click → **Extract All** → run the EXE. Includes both manuals, license, terms, privacy, security and third-party notices. |
-| [Standalone EXE](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.8/SubBridgeAI-v0.1.0-beta.8-windows-x64-en.exe) | Save it in a folder of your choice. Verify the file, then double-click it. |
-| [Manuals only](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.8/SubBridgeAI-v0.1.0-beta.8-user-guides-ko-en.zip) | Extract and open `readme_en.txt` or `readme.txt`. No app included. |
+| [Portable ZIP · recommended](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.9/SubBridgeAI-v0.1.0-beta.9-windows-x64-en.zip) | Right-click → **Extract All** → run the EXE. Includes both manuals, license, terms, privacy, security and third-party notices. |
+| [Standalone EXE](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.9/SubBridgeAI-v0.1.0-beta.9-windows-x64-en.exe) | Save it in a folder of your choice. Verify the file, then double-click it. |
+| [Manuals only](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.9/SubBridgeAI-v0.1.0-beta.9-user-guides-ko-en.zip) | Extract and open `readme_en.txt` or `readme.txt`. No app included. |
 
-On the [release page](https://github.com/qwerzxc1090/SubBridgeAI/releases/tag/v0.1.0-beta.8), expand **Assets**. Files ending in `.sha256` are checksums. **Source code** and **Code → Download ZIP** contain public documentation only. The app is proprietary [freeware](../LICENSE).
+On the [release page](https://github.com/qwerzxc1090/SubBridgeAI/releases/tag/v0.1.0-beta.9), expand **Assets**. Files ending in `.sha256` are checksums. **Source code** and **Code → Download ZIP** contain public documentation only. The app is proprietary [freeware](../LICENSE).
 
 ### Interface language
 
-The **-en** downloads above start in English. The [Korean ZIP](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.8/SubBridgeAI-v0.1.0-beta.8-windows-x64.zip) and [Korean EXE](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.8/SubBridgeAI-v0.1.0-beta.8-windows-x64.exe) start in Korean. They offer the same tools.
+The **-en** downloads above start in English. The [Korean ZIP](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.9/SubBridgeAI-v0.1.0-beta.9-windows-x64.zip) and [Korean EXE](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.9/SubBridgeAI-v0.1.0-beta.9-windows-x64.exe) start in Korean. They offer the same tools.
 
 1. Click the language link in the upper right or press **F2 → Language**. From Korean, click **English**.
 2. Select **English**, **한국어** (Korean) or **Use Windows language**. The Windows option uses Korean for a Korean display language and English otherwise.
@@ -34,13 +34,13 @@ Choose the **translation target** beside **AI model**. The interface language is
 
 ### Verify your file
 
-1. Open the matching checksum for the [portable ZIP](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.8/SubBridgeAI-v0.1.0-beta.8-windows-x64-en.zip.sha256), [EXE](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.8/SubBridgeAI-v0.1.0-beta.8-windows-x64-en.exe.sha256) or [manuals](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.8/SubBridgeAI-v0.1.0-beta.8-user-guides-ko-en.zip.sha256).
+1. Open the matching checksum for the [portable ZIP](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.9/SubBridgeAI-v0.1.0-beta.9-windows-x64-en.zip.sha256), [EXE](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.9/SubBridgeAI-v0.1.0-beta.9-windows-x64-en.exe.sha256) or [manuals](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.9/SubBridgeAI-v0.1.0-beta.9-user-guides-ko-en.zip.sha256).
 2. Open PowerShell in the download folder. Run **only the line for your file**. Adjust the name if your browser renamed it.
 
 ```powershell
-Get-FileHash ".\SubBridgeAI-v0.1.0-beta.8-windows-x64-en.zip" -Algorithm SHA256
-Get-FileHash ".\SubBridgeAI-v0.1.0-beta.8-windows-x64-en.exe" -Algorithm SHA256
-Get-FileHash ".\SubBridgeAI-v0.1.0-beta.8-user-guides-ko-en.zip" -Algorithm SHA256
+Get-FileHash ".\SubBridgeAI-v0.1.0-beta.9-windows-x64-en.zip" -Algorithm SHA256
+Get-FileHash ".\SubBridgeAI-v0.1.0-beta.9-windows-x64-en.exe" -Algorithm SHA256
+Get-FileHash ".\SubBridgeAI-v0.1.0-beta.9-user-guides-ko-en.zip" -Algorithm SHA256
 ```
 
 3. Compare all 64 characters of **Hash** with the first 64 characters in the matching checksum file. Check a ZIP before extracting it. If they differ, stop and download again from the official release.
@@ -177,6 +177,29 @@ By default all stages use the main model. In **F2 → Stages**, enable **Choose 
 - For **the rest of the file**, enable **Translate all** and enter one starting number. Repeating a range can incur more charges.
 - Check **Preview prompt** for instructions and terms. Press **Translate** or Ctrl+Enter, review the data transfer notice and continue if you agree. A request already sent may finish even after you stop the job.
 
+### Token guide
+
+Open **T Token guide** in the main window to see the range, stages and number of active terms and styles. Hover over a **T** marker for an explanation. Enabling automatic rechecks adds no request when there are no terms to recheck.
+
+| Efficiency | Examples for the same subtitles and model |
+| --- | --- |
+| 5/5 | Fast |
+| 4/5 | Fast with a term recheck for some cues |
+| 3/5 | Precise |
+| 2/5 | Precise with a term recheck for some cues |
+| 1/5 | Best quality |
+
+A higher score means fewer tokens for comparable work. Scores are illustrative, not measured counts, prices or quality ratings. The developer recommends GPT for its balance of subtitle translation performance and token efficiency. Results and charges vary with the model, language and length.
+
+To try a short section, clear **Translate all** and enter `1-3`. A blank range targets the whole file. Manual edits use no AI tokens. **Retranslate this line** sends a new request using the selected stages.
+
+<details>
+<summary>See current settings and compare scores</summary>
+
+![Token guide showing the three-stage mode and the five-point comparison](images/en/token-guide.png)
+
+</details>
+
 ### Combine models across stages
 
 To try the combinations below, open **F2 → Stages**, choose **Best quality** (three stages) and enable **Choose a different model for each stage**. Check the **Model in use** column and press **OK**.
@@ -200,7 +223,7 @@ To try the combinations below, open **F2 → Stages**, choose **Best quality** (
 Press **F3**. Select a language and template. Enter the original and translated terms, then choose **Add / Update**. Click a dropdown in the **Strength** column once to set a rule for that term.
 
 - **Flexible** allows context-dependent alternatives.
-- **Standard** permits grammatical changes. A form such as `Анны` for `Анна` may be marked for human review.
+- **Standard** allows grammatical changes. Recognized Russian inflections such as `Анна` → `Анны` are accepted. Review uncertain forms in context.
 - **Strict** checks exact spelling, capitalization and spaces. If a later pass breaks a previously correct spelling such as `BTS`, the app retains the earlier text.
 - **Use default** follows the template. `Default (Standard)` means the inherited level is currently Standard. Explicit overrides stay unchanged when you edit the default.
 
@@ -209,6 +232,8 @@ Press **F3**. Select a language and template. Enter the original and translated 
 Select several terms with Ctrl or Shift and use **Strength** below the list or the right-click menu for a bulk change. A dropdown in the list edits just its own term. Save with **OK** or Ctrl+S in Settings. **Cancel** cancels edits. The app reads older nine-column CSV files. Eleven-column exports include template and individual levels.
 
 **F2 → Stages → Recheck unresolved glossary issues automatically** is off by default. If enabled, the last model checks only subtitles with unresolved Standard or Strict terms, at most once more. Flexible or uncertain matches alone do not trigger another pass.
+
+Use **Preview prompt** to see the active glossary, matching terms and instructions. By default, requests include the full active glossary. Near the input limit, the app splits the range. If the full list still does not fit, it prioritizes relevant terms. The **Activity log** shows how many were excluded and why.
 
 ## Review and save
 
@@ -224,6 +249,16 @@ Select several terms with Ctrl or Shift and use **Strength** below the list or t
 
 </details>
 
+### Review flags and missing translations
+
+![Cue 5 selected with a prompt to review a plural form below the list](images/en/dev-main.png)
+
+- **Press F4 or select a row** to read the reason below the list. In cue 5, `battery` becomes `six batteries`. Keep the plural if it fits the context. For long lines, the panel shows the line number and highlights the extra characters.
+- **Activity log** groups cue numbers by reason. A cue can appear in several categories but counts only once in the total.
+- **Blank or broken lines.** SubBridgeAI retains valid results and tries to repair formatting and line breaks locally first. Each unresolved cue may be retried once per translation, review or refinement stage with the same model. Multiple cues can be retried in groups. Extra requests may cost more. Automatic glossary rechecks do not use this retry.
+- **Russian subtitles.** Checks distinguish `…?` from `?..` and `…` from `...`. Clear changes are restored. Inspect ambiguous cases and compare name variants against the linked cue numbers.
+- **Before merging**, check any missing text or formatting warnings. You can cancel the save and make corrections before exporting the final subtitles.
+
 ## Costs and privacy
 
 The program is free. [OpenAI bills API usage separately from ChatGPT](https://help.openai.com/en/articles/9039756-managing-billing-for-chatgpt-and-the-api-platform). Cost depends on the model, input, output, stages, glossary review and retries. One stage can involve several requests.
@@ -232,7 +267,7 @@ The program is free. [OpenAI bills API usage separately from ChatGPT](https://he
 - **OpenAI** · [Usage](https://platform.openai.com/usage) · [Billing](https://platform.openai.com/settings/organization/billing/overview) · [Prices](https://developers.openai.com/api/docs/pricing) · [Permissions and reporting delays](https://help.openai.com/en/articles/10478918-reviewing-api-usage-and-costs)
 - **Claude** · [Usage](https://platform.claude.com/spending/api-usage) · [Billing and credits](https://platform.claude.com/spending/billing) · [Prices](https://platform.claude.com/docs/en/about-claude/pricing) · [Retention policy](https://platform.claude.com/docs/en/manage-claude/api-and-data-retention)
 
-Check the correct organization, project and date range. AI requests may include instructions, related terms, up to five source subtitles on either side of the selection, previous translations and review findings. A later provider can receive another provider's output. Only send material you are authorized to share. [Privacy notice](../PRIVACY.md)
+Check the correct organization, project and date range. Requests can include the active glossary, instructions, up to five source cues and available translations on each side, previous results and reasons for review. Selected names and their translations from elsewhere in the same file may also be included. A later provider can receive earlier outputs. Only send material you are authorized to share. [Privacy notice](../PRIVACY.md)
 
 ## Update
 
@@ -264,4 +299,4 @@ Use short invented examples. Keep keys, logs, settings and private subtitles out
 
 ## Development
 
-[English UI and language switching](https://github.com/qwerzxc1090/SubBridgeAI/releases/tag/v0.1.0-beta.8) are included in the public beta. [Version history](../CHANGELOG.md) · [Download](#download) · [Work offline](#work-offline) · [FAQ](#faq)
+[Line recovery, review details and the token guide](https://github.com/qwerzxc1090/SubBridgeAI/releases/tag/v0.1.0-beta.9) are included in the public beta. [Version history](../CHANGELOG.md) · [Download](#download) · [Work offline](#work-offline) · [FAQ](#faq)

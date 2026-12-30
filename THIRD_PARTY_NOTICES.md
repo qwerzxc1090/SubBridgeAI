@@ -2,7 +2,7 @@
 
 SubBridgeAI 자체 코드는 [Freeware License](LICENSE)를 따릅니다. 아래 제3자 구성요소는 각 프로젝트의 별도 라이선스를 따르며, 이 문서는 해당 권리를 제한하지 않습니다.
 
-## 공개판 v0.1.0-beta.8 / Current download
+## 공개판 v0.1.0-beta.9 / Current download
 
 | 구성요소 | 용도 | 라이선스/공식 정보 |
 |---|---|---|
@@ -16,7 +16,7 @@ SubBridgeAI 자체 코드는 [Freeware License](LICENSE)를 따릅니다. 아래
 
 [Claude 키 등록](https://github.com/qwerzxc1090/SubBridgeAI/blob/main/guide/ko.md#claude-키-등록) · [Set up Claude](https://github.com/qwerzxc1090/SubBridgeAI/blob/main/guide/en.md#set-up-a-claude-key) · [개인정보와 전송 안내 / Privacy](PRIVACY.md)
 
-## v0.1.0-beta.8 빌드 환경 / Build environment
+## v0.1.0-beta.9 빌드 환경 / Build environment
 
 아래는 이 버전을 만들 때 사용한 Python 환경의 패키지 목록입니다. 빌드 도구도 포함하므로 실행 파일에 모두 들어 있다는 뜻은 아닙니다. 라이선스 표기는 설치 패키지의 메타데이터를 요약한 것입니다. 구체적인 조건과 별도 제공 구성요소는 각 프로젝트의 해당 버전 고지를 확인하세요.
 
@@ -73,6 +73,6 @@ The inventory includes build tools and dependencies present in the Windows build
 
 </details>
 
-[포터블 ZIP](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.8/SubBridgeAI-v0.1.0-beta.8-windows-x64.zip)의 `THIRD_PARTY_NOTICES.md` 부록에서 설치 패키지에서 가져온 라이선스와 고지 원문을 확인할 수 있습니다.
+[포터블 ZIP](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.9/SubBridgeAI-v0.1.0-beta.9-windows-x64.zip)의 `THIRD_PARTY_NOTICES.md` 부록에서 설치 패키지에서 가져온 라이선스와 고지 원문을 확인할 수 있습니다.
 
-The appendix in `THIRD_PARTY_NOTICES.md` in the [English portable ZIP](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.8/SubBridgeAI-v0.1.0-beta.8-windows-x64-en.zip) includes license and notice texts from the installed packages.
+The appendix in `THIRD_PARTY_NOTICES.md` in the [English portable ZIP](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.9/SubBridgeAI-v0.1.0-beta.9-windows-x64-en.zip) includes license and notice texts from the installed packages.

@@ -1,12 +1,23 @@
 SubBridgeAI User Guide — English
-Public beta v0.1.0-beta.8 | 2026-12-29 | 안김 소프트 (Angim Soft)
+Public beta v0.1.0-beta.9 | 2026-12-30 | 안김 소프트 (Angim Soft)
 한국어: readme.txt
 Illustrated guide and FAQ  https://github.com/qwerzxc1090/SubBridgeAI/blob/main/guide/en.md
 
 AI translation requires your own API key and may incur additional charges.
 Editing and merging existing subtitles are free and require no key.
 
-New in beta.8
+New in beta.9
+- Recover line breaks and formatting locally when possible. Retry only unresolved
+  cues within limits. Keep the previous valid result if a review fails. Extra requests
+  may incur charges.
+- Preview active terms and matching cues. Recheck unresolved terms and review
+  Russian name inflections and punctuation against the source.
+- Press F4 to see why a cue was flagged and highlight excess characters. The log
+  groups cue numbers by issue. Review outstanding issues before merging.
+- Open [T Token guide] to compare the selected range and stages. Scores closer to
+  5 indicate better token efficiency. Check actual usage with your API provider.
+
+Choosing a download and interface language
 - Choose a download ending in -en.zip or -en.exe to start in English.
   The other edition starts in Korean. Both have the same features.
 - Click the language link at the top right or press F2 and open Language.
@@ -34,10 +45,11 @@ AI translation and models
 
 Translation and review
 - Choose one to three translation stages. Two stages are enabled by default.
-- The app matches glossary entries per subtitle and checks the output.
+- Requests include the active glossary and matches for each subtitle.
   Optional glossary review in F2 uses the final model for up to one extra pass
   on subtitles with unresolved Standard or Strict terms. It is off by default.
-- If a later pass breaks a previously correct Strict term, the earlier text is kept.
+- The previous result is kept if a later pass loses a confirmed Standard
+  or Strict term or breaks the subtitle format.
 - Extra passes can increase processing time and API costs.
 
 1. About SubBridgeAI
@@ -159,6 +171,10 @@ revoke the key in the provider console and issue a replacement.
 5) Read the results. Double-click a translation cell to make corrections.
 6) Click [Merge] or press Ctrl+S to save a new SRT.
    To keep edits made in the table, complete the merge/save operation.
+   If text is missing or damaged, [Review cues] opens the first problem.
+   [Save as is] puts <빈줄> on blank lines and keeps existing translations,
+   source length markers, cue IDs and timings. [Cancel] or Esc returns to
+   the editor. Saving never starts an AI request.
 
 A stop request in the progress window may not immediately end an API request
 already in progress. Check completed results before resuming from the required
@@ -207,6 +223,19 @@ levels and their uses. The current applied level is described only in the ? help
 The model selection list does not show reasoning information.
 Reasoning levels cannot be changed in the app.
 
+Token guide
+Open [T Token guide] at the top of the main window to check your current range
+and settings. Hover over a T to see how that control affects token use.
+For the same subtitles and model, higher scores mean fewer tokens. Fast scores
+5/5, Precise 3/5 and Best quality 1/5. Scores of 4/5 and 2/5 illustrate Fast
+and Precise with a glossary recheck for some cues. No extra tokens are used
+for a recheck if no cues need it. Extra requests still add tokens at 1/5.
+Scores are relative guidance, not measured counts, prices or quality ratings.
+We recommend GPT for its balance of subtitle translation performance and token
+efficiency. Results vary by language and model. Turn off [Translate all] and try
+a short range like 1-5 first. A blank range targets the whole file. Opening the
+guide and editing manually use no AI tokens.
+
 Translation stages and models
 By default, every stage follows the main model. Open [Stage settings] or
 F2 > [Stages] and enable [Choose a different model for each stage] to choose models
@@ -228,8 +257,8 @@ Glossary
 Press F3, select a language and template, enter the source and target terms,
 and click [Add / Update].
 - [Flexible] allows alternatives that fit the context.
-- [Standard], the default, allows grammatical changes. Forms such as Анны for Анна
-  are flagged for review when the app cannot confirm the inflection.
+- [Standard], the default, allows grammatical changes. Russian forms such as
+  Анны for Анна are recognized. Use F4 to check uncertain forms and homonyms.
 - [Strict] requires exact spelling, including case and spaces, as in BTS.
 
 Click a cell in [Strength] once and choose a level for that term only.
@@ -241,16 +270,58 @@ below the list or the right-click menu. Save with [OK] or Ctrl+S.
 [Cancel] discards changes. You can import older nine-column CSV files.
 The eleven-column export includes both template and individual levels.
 
-[Preview prompt] shows matched terms and instructions for each stage.
+[Preview prompt] shows the active glossary, matches by cue, estimated term
+counts per request and instructions for each stage. Large requests may be
+split. If the glossary still does not fit, relevant entries take priority.
+The log shows the number of omitted entries and the reason.
 Optional glossary review uses the last active model for up to one extra
 pass on subtitles with unresolved terms. Additional API charges may apply.
 
 7. Review and editing
 
+Response format, line breaks and retries
+If an AI response is damaged, the app first checks entries with a clear
+cue ID and complete text. It fixes simple line wraps and misplaced commas
+locally at no cost. It leaves unclear speaker changes and captions for review.
+
+The same model may retry each failed cue once per translation, review or
+polish stage. If several cues fail, the app can retry them in smaller groups.
+For example, if it cannot read the first 30 cues, it retries three groups
+of 10. Extra API costs depend on the number and size of these requests.
+Glossary rechecks do not trigger retries. If a retry fails, the app keeps
+your edits or the last usable translation.
+
+The limit is three extra requests per original batch. The limit for a job
+is 10% of selected cues rounded up, with a minimum allowance of three.
+Retries stop after three consecutive retry requests recover no cues.
+Connection retries, input size splits, selected stages and glossary
+rechecks are separate. The activity log lists the number of extra requests,
+the number of cues recovered and any IDs still missing.
+
+Line length and names
+Review and polish requests include the line number, length, limit and excess
+for each line that runs long. The app compares clearly identified names,
+roles and companies within the same file, language and glossary template.
+Manual edits and repeated spellings can guide later translations. Press F4
+and open [Compare translation stages] to see related IDs and both spellings.
+These checks leave your translation and glossary unchanged.
+
 - Double-click a translation cell: apply with Enter or by clicking elsewhere.
   cancel the edit with Esc.
 - Ctrl+F: search original and translated text. Use Find or Enter for the next hit.
-- F4 moves through glossary, length, missing text and failed stage warnings.
+- The first pass already aims for your line limit while keeping the meaning.
+  Length alone never triggers a paid recheck. Connected dialogue keeps the
+  original timings and cue count.
+- Russian translations retain the source punctuation, including distinctions
+  between “...”, “…” and combinations like “…?” and “?..”. It fixes clear errors and unwanted
+  final periods. It leaves manual edits untouched.
+- F4 moves through glossary, punctuation, length, missing text and failed stage warnings.
+  You can also select a flagged cue to see why it needs review at the bottom.
+  For long lines, check the line number and the extra characters highlighted
+  in red. For inconsistent names, compare the spellings and related cue ID.
+  Scroll the details if there is more to read.
+  The activity log groups cue counts and IDs by reason. Each cue counts once
+  toward the total and appears in each relevant category.
 - Right-click a row and choose [Compare translation stages] to compare stages and
   check outstanding issues. Click [Apply] to restore a result. Ctrl+Z undoes
   the change and Ctrl+Y reapplies it. History lasts for the current file
@@ -294,9 +365,13 @@ close the app and delete this user-data folder. Back up settings or glossary
 data you want to keep to a safe location under your control first.
 
 Each active provider (Google, OpenAI or Anthropic) receives subtitles, instructions,
-target language and relevant terms. Context may include up to five subtitles
-on each side outside your selection, earlier translations, output from another
-model and review findings. Use only content you are authorized to transmit.
+the full active target-language glossary and term strengths. Even unused
+entries are included, which may increase input costs. The app asks once
+per provider for consent to this expanded scope. Context may include source
+text and translations for up to five cues on either side, timing gaps, output
+from another model and review findings. Relevant names, titles and their
+translations, including manual edits, may also come from more distant
+cues in the same file. Only send authorized content.
 Claude Opus 5.6 requires 30-day retention unless your organization qualifies
 for zero data retention. See https://platform.claude.com/docs/en/manage-claude/api-and-data-retention
 The app does not automatically send feedback or usage telemetry to the developer.
@@ -318,12 +393,12 @@ current settings and check compatibility with that version.
 - Missing Claude field? Check your version. The beta.6 EXE has no Claude support.
 - The app does not retry authentication or billing failures. Check the key,
   workspace, credits and spending limits. Overload and timeout retries are limited.
-- Responses cut short by the output limit are discarded. Retry a smaller range.
+- For output limits, completed valid cues are kept. Review the remaining IDs.
 
 - Model unavailable/403: check the correct provider key, model access, and billing.
 - 429/quota exceeded: check rate limits, usage, and balance in the provider console.
 - Network error: check connectivity and resume after the completed range.
-- Merge blocked: fill all translation cells. A TXT count mismatch triggers a warning.
+- Check missing cues before saving. A TXT count mismatch triggers a separate warning.
 - Misaligned TXT: restore the original subtitle count and line order.
 - Incorrect AI output: edit the translation cell and merge/save again.
 

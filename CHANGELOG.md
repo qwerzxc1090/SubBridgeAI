@@ -4,14 +4,33 @@
 
 | 버전 / Version | 주요 변경 / Highlights |
 | --- | --- |
-| **[v0.1.0-beta.8](https://github.com/qwerzxc1090/SubBridgeAI/releases/tag/v0.1.0-beta.8)** · 2026-12-29 | 한국어·영어 UI 전환, 영어 기본 EXE와 ZIP, 배율별 레이아웃 / English UI, separate English downloads and adaptive layouts |
+| **[v0.1.0-beta.9](https://github.com/qwerzxc1090/SubBridgeAI/releases/tag/v0.1.0-beta.9)** · 2026-12-30 | 빈줄 복구, 용어집·러시아어 검수, F4 사유와 토큰 가이드 · Cue recovery, glossary checks, review details and token guide |
+| [v0.1.0-beta.8](https://github.com/qwerzxc1090/SubBridgeAI/releases/tag/v0.1.0-beta.8) · 2026-12-29 | 한국어·영어 UI 전환, 영어 기본 EXE와 ZIP, 배율별 레이아웃 / English UI, separate English downloads and adaptive layouts |
 | [v0.1.0-beta.7](https://github.com/qwerzxc1090/SubBridgeAI/releases/tag/v0.1.0-beta.7) · 2026-12-29 | Claude 모델 3개, 단계별 교차 검수, Argon 설정 이전 / Three Claude models, mixed-provider review and Argon migration |
 | [v0.1.0-beta.6](https://github.com/qwerzxc1090/SubBridgeAI/releases/tag/v0.1.0-beta.6) · 2026-12-29 | 1~3단계 번역, 자막별 용어 확인·추가 검수, 결과 비교와 복원 / Up to three stages, selective glossary review and result comparison |
 | [v0.1.0-beta.5](https://github.com/qwerzxc1090/SubBridgeAI/releases/tag/v0.1.0-beta.5) · 2026-10-27 | 모델 노출 설정, 추천·사용자 정의 목록, 한·영 설명서 / Model visibility, recommended and custom lists, bilingual manuals |
 
-네 공개 버전은 모두 미서명 Windows x64 베타입니다. beta.1~4는 과거 개발 기록입니다. [지원 모델 확인](guide/ko.md#모델-선택)
+공개 버전은 모두 미서명 Windows x64 베타입니다. beta.1~4는 과거 개발 기록입니다. [지원 모델 확인](guide/ko.md#모델-선택)
 
-All four releases are unsigned Windows x64 betas. Entries for beta.1–4 describe earlier development. [Check current models](guide/en.md#models).
+All public releases are unsigned Windows x64 betas. Entries for beta.1–4 describe earlier development. [Check current models](guide/en.md#models).
+
+## [0.1.0-beta.9] - 2026-12-30
+
+[한국어 ZIP](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.9/SubBridgeAI-v0.1.0-beta.9-windows-x64.zip) · [한국어 EXE](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.9/SubBridgeAI-v0.1.0-beta.9-windows-x64.exe) · [English ZIP](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.9/SubBridgeAI-v0.1.0-beta.9-windows-x64-en.zip) · [English EXE](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.9/SubBridgeAI-v0.1.0-beta.9-windows-x64-en.exe) · [Release notes](https://github.com/qwerzxc1090/SubBridgeAI/releases/tag/v0.1.0-beta.9)
+
+- 잘린 응답에서 정상 자막을 보존하고 줄바꿈과 형식 오류를 먼저 PC에서 복구합니다. 남은 자막만 같은 모델에 제한적으로 다시 요청합니다.
+- 1~3단계 번역·검수에서 이전 정상 결과를 보호합니다. 활성 용어집 전체와 적용 후보를 미리 확인하고 미해결 표준·엄격 용어를 추가로 검수할 수 있습니다.
+- 러시아어 이름의 문법적 변형, 파일 내 명칭 일관성, `…?`와 `?..` 같은 원문 특수 문장부호 검사를 개선했습니다.
+- F4 검토 사유, 초과 글자 강조, 사유별 작업 로그와 병합 전 확인을 추가했습니다. 영어판의 번역 완료 창을 열 때 발생하던 멈춤도 보완했습니다.
+- [T 토큰 가이드](guide/ko.md#토큰-가이드)에 상대적인 효율 예시와 개발자의 GPT 추천을 담았습니다. 재시도·재검수는 추가 비용이 발생할 수 있습니다.
+
+### English highlights
+
+- Recover formatting locally and preserve valid cues from incomplete responses. Only unresolved cues are retried, with limits.
+- Protect earlier translations across one to three stages, preview the full active glossary and recheck outstanding terms.
+- Improved checks cover inflected Russian names, consistent spelling across cues and original punctuation.
+- See why each cue was flagged with F4, highlight excess characters, check the activity log and review warnings before merging. The report now reuses the progress font to avoid a freeze observed in English.
+- Compare settings in the [Token guide](guide/en.md#token-guide) and read the developer’s GPT recommendation. Scores are relative. Retries and rechecks can incur additional costs.
 
 ## [0.1.0-beta.8] - 2026-12-29
 

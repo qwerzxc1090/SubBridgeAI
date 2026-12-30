@@ -10,7 +10,7 @@
 
 **메뉴 언어는 어떻게 바꾸나요?** [F2 → 언어 / Language](https://github.com/qwerzxc1090/SubBridgeAI/blob/main/guide/ko.md#메뉴-언어)에서 한국어·English·Windows 언어 사용 중 하나를 고르고 확인을 누르세요. 번역 대상 언어는 AI 모델 옆에서 고릅니다.
 
-**Claude는 어디서 쓰나요?** [v0.1.0-beta.8 다운로드](https://github.com/qwerzxc1090/SubBridgeAI/releases/tag/v0.1.0-beta.8) 후 SRT를 열고 **AI 모델**에서 Claude Sonnet 5.6, Opus 5.6, Haiku 5.5를 선택하세요. 보이지 않으면 창 제목의 버전과 **모델 노출 → 전체**를 확인하세요. [Claude 키 등록](https://github.com/qwerzxc1090/SubBridgeAI/blob/main/guide/ko.md#claude-키-등록)
+**Claude는 어디서 쓰나요?** [v0.1.0-beta.9 다운로드](https://github.com/qwerzxc1090/SubBridgeAI/releases/tag/v0.1.0-beta.9) 후 SRT를 열고 **AI 모델**에서 Claude Sonnet 5.6, Opus 5.6, Haiku 5.5를 선택하세요. 보이지 않으면 창 제목의 버전과 **모델 노출 → 전체**를 확인하세요. [Claude 키 등록](https://github.com/qwerzxc1090/SubBridgeAI/blob/main/guide/ko.md#claude-키-등록)
 
 **키가 세 개 다 필요한가요?** [키 없이 두 줄로 저장 연습](https://github.com/qwerzxc1090/SubBridgeAI/blob/main/guide/ko.md#키-없이-시작)도 가능합니다. AI 번역에는 활성 단계에서 쓸 공급자별로 본인 API 키가 필요하며 별도 비용이 발생할 수 있습니다. Claude만 쓴다면 [워크스페이스 한 곳의 키](https://platform.claude.com/keys/api-keys)를 **F2 → 보안 → Claude API 키**에 등록하세요. [단계별 모델 직접 지정](https://github.com/qwerzxc1090/SubBridgeAI/blob/main/guide/ko.md#단계별-조합)을 켜면 Gemini·GPT·Claude를 조합할 수 있습니다.
 
@@ -38,7 +38,7 @@
 
 **Need the English interface?** [Download the English edition](https://github.com/qwerzxc1090/SubBridgeAI/blob/main/README.en.md) or select English in **F2 → Language**. Click **OK** to apply. [See the controls](https://github.com/qwerzxc1090/SubBridgeAI/blob/main/guide/en.md#interface-language).
 
-**Where is Claude?** [Download v0.1.0-beta.8](https://github.com/qwerzxc1090/SubBridgeAI/releases/tag/v0.1.0-beta.8), open an SRT and select Sonnet 5.6, Opus 5.6 or Haiku 5.5. If missing, check your version and select **Show → All**. [Set up Claude](https://github.com/qwerzxc1090/SubBridgeAI/blob/main/guide/en.md#set-up-a-claude-key).
+**Where is Claude?** [Download v0.1.0-beta.9](https://github.com/qwerzxc1090/SubBridgeAI/releases/tag/v0.1.0-beta.9), open an SRT and select Sonnet 5.6, Opus 5.6 or Haiku 5.5. If missing, check your version and select **Show → All**. [Set up Claude](https://github.com/qwerzxc1090/SubBridgeAI/blob/main/guide/en.md#set-up-a-claude-key).
 
 **Do I need three keys?** [Try two subtitles offline](https://github.com/qwerzxc1090/SubBridgeAI/blob/main/guide/en.md#work-offline) without a key. AI translation requires your own API key for each active provider and may incur additional charges. For Claude alone, add a [single-workspace key](https://platform.claude.com/keys/api-keys) in **F2 → Security → Claude API key**. [Per-stage selection](https://github.com/qwerzxc1090/SubBridgeAI/blob/main/guide/en.md#combine-models-across-stages) lets you combine Gemini, GPT and Claude.
 

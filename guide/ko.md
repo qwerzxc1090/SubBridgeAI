@@ -1,6 +1,6 @@
 # SubBridgeAI 사용 설명서
 
-[처음으로](../README.md) · [English](en.md) · **v0.1.0-beta.8** · 2026-12-29
+[처음으로](../README.md) · [English](en.md) · **v0.1.0-beta.9** · 2026-12-30
 
 [다운로드](#다운로드) · [키 없이 시작](#키-없이-시작) · [API 키 등록](#api-키-등록) · [모델 선택](#모델-선택) · [번역 모드](#번역-모드) · [용어집](#용어집) · [검토와 저장](#검토와-저장) · [비용](#비용과-개인정보) · [FAQ](#자주-묻는-질문)
 
@@ -14,15 +14,15 @@ SubBridgeAI는 Windows 10/11 x64에서 설치 없이 쓰는 [무료 자막 편�
 
 | 선택 | 받은 뒤 할 일 |
 | --- | --- |
-| [포터블 ZIP · 추천](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.8/SubBridgeAI-v0.1.0-beta.8-windows-x64.zip) | 마우스 오른쪽 버튼 → **모두 압축 풀기** → 폴더 안 EXE 실행. 한·영 설명서, 라이선스, 개인정보·보안·외부 구성요소 안내 포함 |
-| [EXE만 받기](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.8/SubBridgeAI-v0.1.0-beta.8-windows-x64.exe) | 원하는 폴더에 저장하고 파일 확인 후 더블클릭 |
-| [한·영 설명서만 받기](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.8/SubBridgeAI-v0.1.0-beta.8-user-guides-ko-en.zip) | ZIP을 풀고 `readme.txt` 또는 `readme_en.txt` 열기. 실행 파일은 미포함 |
+| [포터블 ZIP · 추천](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.9/SubBridgeAI-v0.1.0-beta.9-windows-x64.zip) | 마우스 오른쪽 버튼 → **모두 압축 풀기** → 폴더 안 EXE 실행. 한·영 설명서, 라이선스, 개인정보·보안·외부 구성요소 안내 포함 |
+| [EXE만 받기](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.9/SubBridgeAI-v0.1.0-beta.9-windows-x64.exe) | 원하는 폴더에 저장하고 파일 확인 후 더블클릭 |
+| [한·영 설명서만 받기](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.9/SubBridgeAI-v0.1.0-beta.9-user-guides-ko-en.zip) | ZIP을 풀고 `readme.txt` 또는 `readme_en.txt` 열기. 실행 파일은 미포함 |
 
-[릴리스 페이지](https://github.com/qwerzxc1090/SubBridgeAI/releases/tag/v0.1.0-beta.8)에서 직접 받을 때는 **Assets**를 펼치세요. `.sha256`은 대조용 텍스트이며, GitHub가 자동으로 붙이는 **Source code**에는 안내 자료만 들어 있습니다. **Code → Download ZIP**도 프로그램 다운로드용이 아닙니다.
+[릴리스 페이지](https://github.com/qwerzxc1090/SubBridgeAI/releases/tag/v0.1.0-beta.9)에서 직접 받을 때는 **Assets**를 펼치세요. `.sha256`은 대조용 텍스트이며, GitHub가 자동으로 붙이는 **Source code**에는 안내 자료만 들어 있습니다. **Code → Download ZIP**도 프로그램 다운로드용이 아닙니다.
 
 ### 메뉴 언어
 
-위의 ZIP과 EXE는 한국어로 시작합니다. 영어로 시작하려면 [English ZIP](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.8/SubBridgeAI-v0.1.0-beta.8-windows-x64-en.zip) 또는 [English EXE](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.8/SubBridgeAI-v0.1.0-beta.8-windows-x64-en.exe)를 받으세요. 두 배포본은 기능이 같습니다.
+위의 ZIP과 EXE는 한국어로 시작합니다. 영어로 시작하려면 [English ZIP](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.9/SubBridgeAI-v0.1.0-beta.9-windows-x64-en.zip) 또는 [English EXE](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.9/SubBridgeAI-v0.1.0-beta.9-windows-x64-en.exe)를 받으세요. 두 배포본은 기능이 같습니다.
 
 1. 오른쪽 위 **English** 또는 **한국어**를 누릅니다. **F2 → 언어 / Language**에서도 열 수 있습니다.
 2. **한국어**, **English**, **Windows 언어 사용** 중 하나를 고릅니다. **Windows 언어 사용**을 선택하면 Windows 표시 언어가 한국어일 때 한국어로, 그 외에는 영어로 시작합니다.
@@ -34,13 +34,13 @@ SubBridgeAI는 Windows 10/11 x64에서 설치 없이 쓰는 [무료 자막 편�
 
 ### 파일 확인
 
-1. 받은 파일에 맞는 체크섬을 엽니다. [포터블 ZIP](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.8/SubBridgeAI-v0.1.0-beta.8-windows-x64.zip.sha256) · [EXE](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.8/SubBridgeAI-v0.1.0-beta.8-windows-x64.exe.sha256) · [설명서 ZIP](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.8/SubBridgeAI-v0.1.0-beta.8-user-guides-ko-en.zip.sha256)
+1. 받은 파일에 맞는 체크섬을 엽니다. [포터블 ZIP](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.9/SubBridgeAI-v0.1.0-beta.9-windows-x64.zip.sha256) · [EXE](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.9/SubBridgeAI-v0.1.0-beta.9-windows-x64.exe.sha256) · [설명서 ZIP](https://github.com/qwerzxc1090/SubBridgeAI/releases/download/v0.1.0-beta.9/SubBridgeAI-v0.1.0-beta.9-user-guides-ko-en.zip.sha256)
 2. 다운로드 폴더에서 PowerShell을 열고 받은 파일에 맞는 명령 **한 줄만** 실행하세요. 파일명이 바뀌었다면 실제 이름을 넣습니다.
 
 ```powershell
-Get-FileHash ".\SubBridgeAI-v0.1.0-beta.8-windows-x64.zip" -Algorithm SHA256
-Get-FileHash ".\SubBridgeAI-v0.1.0-beta.8-windows-x64.exe" -Algorithm SHA256
-Get-FileHash ".\SubBridgeAI-v0.1.0-beta.8-user-guides-ko-en.zip" -Algorithm SHA256
+Get-FileHash ".\SubBridgeAI-v0.1.0-beta.9-windows-x64.zip" -Algorithm SHA256
+Get-FileHash ".\SubBridgeAI-v0.1.0-beta.9-windows-x64.exe" -Algorithm SHA256
+Get-FileHash ".\SubBridgeAI-v0.1.0-beta.9-user-guides-ko-en.zip" -Algorithm SHA256
 ```
 
 3. 결과의 **Hash**와 체크섬 파일 앞의 64자 전체를 비교합니다. 다르면 실행하지 말고 공식 페이지에서 다시 받으세요. ZIP은 압축을 풀기 전에 비교합니다.
@@ -177,6 +177,29 @@ beta.7부터 메인·사용자 정의·단계별 모델에 남은 `gemini-4-argo
 - **모두 번역**은 시작 순번 하나를 넣으면 그 순번부터 끝까지 진행합니다. 시험한 구간을 다시 보내면 비용이 더 들 수 있습니다.
 - **프롬프트 미리보기**에서 용어와 지시를 살펴보고 **AI 번역** 또는 Ctrl+Enter를 누릅니다. 전송 안내를 읽고 동의할 경우 진행합니다. 작업 중단을 눌러도 이미 전송된 요청은 처리될 수 있습니다.
 
+### 토큰 가이드
+
+메인 화면의 **T 토큰 가이드**를 열면 번역 범위와 단계, 활성 용어·스타일 수를 확인할 수 있습니다. 각 **T**에 마우스를 올리면 사용량이 달라지는 이유가 표시됩니다. 자동 재검수를 켜도 대상이 없으면 추가 요청이 발생하지 않습니다.
+
+| 토큰 효율 | 같은 자막과 모델로 비교한 예시 |
+| --- | --- |
+| 5/5 | 빠른 번역 |
+| 4/5 | 빠른 번역 후 일부 자막의 용어 재검수 |
+| 3/5 | 정밀 번역 |
+| 2/5 | 정밀 번역 후 일부 자막의 용어 재검수 |
+| 1/5 | 최고 품질 |
+
+점수가 높을수록 토큰을 적게 쓰는 예시입니다. 실제 토큰 수나 요금, 번역 품질을 측정한 값은 아닙니다. 개발자는 자막 번역 성능과 토큰 효율을 고려해 GPT 계열을 추천합니다. 결과와 비용은 모델·언어·분량에 따라 달라집니다.
+
+**비용을 줄이려면** 모두 번역을 끄고 `1-3`처럼 짧은 구간을 입력하세요. 범위를 비우면 전체가 번역 대상입니다. 오타를 직접 수정하면 토큰을 쓰지 않습니다. **이 줄만 다시 번역**은 한 줄이어도 선택한 단계로 새 요청을 보냅니다.
+
+<details>
+<summary>현재 설정과 점수 비교 화면</summary>
+
+![3단계 번역의 토큰 효율을 보여 주는 토큰 가이드](images/token-guide.png)
+
+</details>
+
 ### 단계별 조합
 
 **F2 → 번역 단계 → 최고 품질**을 선택하고 **단계별 AI 모델 직접 지정**을 켜면 아래 예시처럼 세 모델을 고를 수 있습니다. **실제 사용 모델** 열을 확인한 뒤 **확인**을 누르세요.
@@ -200,7 +223,7 @@ beta.7부터 메인·사용자 정의·단계별 모델에 남은 `gemini-4-argo
 **F3**을 누르고 대상 언어와 템플릿을 선택합니다. 원본 단어와 번역 단어를 넣고 **추가/수정**을 누릅니다. 목록의 **적용 강도 ▼** 칸을 한 번 클릭해 해당 단어의 강도를 고르세요.
 
 - **참고**는 문맥에 따라 다른 표현을 허용합니다.
-- **표준**은 문법적 변형을 허용합니다. `Анна → Анны`처럼 바뀌면 직접 확인할 후보로 표시될 수 있습니다.
+- **표준**은 문법적 변형을 허용합니다. 러시아어 이름 `Анна`가 `Анны`로 바뀌는 등 확인 가능한 격변화는 허용합니다. 판단이 어려운 형태는 직접 확인하세요.
 - **엄격**은 `방탄소년단 → BTS`처럼 대소문자와 공백까지 지킬 표기에 씁니다. 후속 단계에서 이미 지킨 엄격 표기가 깨지면 앞선 정상 번역을 유지합니다.
 - **기본값 사용**은 템플릿의 강도를 따릅니다. `기본값(표준)`은 현재 표준을 상속한다는 뜻입니다. 직접 지정한 강도는 기본값을 바꿔도 유지됩니다.
 
@@ -209,6 +232,8 @@ beta.7부터 메인·사용자 정의·단계별 모델에 남은 `gemini-4-argo
 여러 단어는 Ctrl 또는 Shift로 선택한 뒤 하단 **개별 강도**나 우클릭 메뉴로 함께 바꿉니다. 목록의 드롭다운은 누른 단어만 바꿉니다. 설정 창에서 **확인** 또는 Ctrl+S로 저장하고 **취소**로 변경을 버립니다. 기존 9열 CSV를 불러올 수 있고 11열 내보내기에는 기본·개별 강도가 포함됩니다.
 
 **F2 → 번역 단계 → 미해결 용어집 오류 자동 재검수**는 기본으로 꺼져 있습니다. 켜면 자막별 검사를 거쳐 표준·엄격 용어 확인이 남은 자막만 마지막 모델로 최대 한 번 더 검수합니다. 참고 표현이나 불확실한 후보만 있으면 추가 검수를 하지 않습니다.
+
+**프롬프트 미리보기**에서 활성 용어집, 자막별 후보와 지시문을 확인하세요. 기본적으로 활성 용어집 전체를 함께 보냅니다. 입력 한도에 가까우면 구간을 나누고, 그래도 모두 담기 어려우면 관련 용어를 우선합니다. 제외된 수와 이유는 **작업 내용**에서 확인하세요.
 
 ## 검토와 저장
 
@@ -224,6 +249,16 @@ beta.7부터 메인·사용자 정의·단계별 모델에 남은 `gemini-4-argo
 
 </details>
 
+### 검토 사유와 빈줄 복구
+
+![5번 자막에서 복수형을 확인하도록 하단에 표시한 예시](images/dev-main.png)
+
+- **F4 또는 행 선택**으로 화면 하단에서 검토 이유를 읽습니다. 예시의 5번은 `battery`가 `six batteries`로 바뀌었습니다. 문맥에 맞는 복수형이라면 유지해도 됩니다. 길이 초과는 줄 번호와 초과한 글자 수, 강조된 구간을 확인하세요.
+- **작업 내용**에서 사유별 자막 번호를 확인합니다. 한 자막에 사유가 여럿이면 각 분류에 표시하고 전체 개수에서는 한 번만 셉니다.
+- **빈줄·줄바꿈**은 정상 응답을 보존하면서 형식과 줄바꿈을 PC에서 먼저 복구합니다. 해결하지 못한 자막은 번역·검수·감수 단계마다 같은 모델에 자막당 최대 한 번 더 요청할 수 있습니다. 여러 건은 나누어 보내며, 추가 비용이 발생할 수 있습니다. 용어집 자동 재검수 단계에서는 이 재시도를 하지 않습니다.
+- **러시아어 자막**은 `…?`와 `?..`, `…`와 `...`처럼 원문의 부호와 순서를 구분합니다. 명백한 차이는 복원하고 애매한 표기는 검토 대상으로 남깁니다. 이름이 다르게 번역됐으면 관련 자막 번호와 두 표기를 비교하세요.
+- **병합 전 확인**이 나타나면 누락이나 형식 문제가 있는 번호를 먼저 살펴보세요. 저장을 취소하고 수정할 수 있습니다. 경고를 무시하고 저장하기 전에 최종 번역문을 확인하세요.
+
 ## 비용과 개인정보
 
 프로그램은 무료입니다. [ChatGPT 구독과 API 청구는 별도](https://help.openai.com/en/articles/9039756-managing-billing-for-chatgpt-and-the-api-platform)입니다. 모델과 입력·출력 분량, 추가 단계, 재검수 및 재시도에 따라 비용이 달라집니다. 단계 수가 곧 요청 횟수는 아닙니다.
@@ -232,7 +267,7 @@ beta.7부터 메인·사용자 정의·단계별 모델에 남은 `gemini-4-argo
 - **OpenAI** · [사용량](https://platform.openai.com/usage) · [결제](https://platform.openai.com/settings/organization/billing/overview) · [요금표](https://developers.openai.com/api/docs/pricing) · [사용량 권한과 표시 지연](https://help.openai.com/en/articles/10478918-reviewing-api-usage-and-costs)
 - **Claude** · [사용량](https://platform.claude.com/spending/api-usage) · [결제·크레딧](https://platform.claude.com/spending/billing) · [요금표](https://platform.claude.com/docs/en/about-claude/pricing) · [보관 정책](https://platform.claude.com/docs/en/manage-claude/api-and-data-retention)
 
-올바른 조직·프로젝트와 기간을 선택하세요. 실제 비용은 공급자 화면에서 확인합니다. AI 번역에는 관련 용어와 지시문, 선택 범위 바깥 앞뒤 원문 각 최대 5개, 이전 번역과 검수 내용이 포함될 수 있습니다. 공급자가 다르면 앞 모델의 출력이 다음 공급자에게 전달될 수 있습니다. 전송 권한이 있는 자료만 사용하세요. [개인정보 안내](../PRIVACY.md)
+올바른 조직·프로젝트와 기간을 선택해 실제 사용량을 확인하세요. AI 요청에는 활성 용어집과 지시문, 선택 범위 앞뒤 각 최대 5개의 원문과 사용 가능한 번역문, 이전 단계 결과와 검수 사유가 포함될 수 있습니다. 같은 파일에서 범위 밖의 관련 명칭과 번역 표기도 선별해 보낼 수 있습니다. 단계별로 공급자가 다르면 앞 모델의 결과가 다음 공급자에게 전달될 수 있습니다. 전송 권한이 있는 자료만 사용하세요. [개인정보 안내](../PRIVACY.md)
 
 ## 업데이트
 
@@ -264,4 +299,4 @@ beta.7부터 메인·사용자 정의·단계별 모델에 남은 `gemini-4-argo
 
 ## 개발판
 
-[영어 UI와 언어 전환](https://github.com/qwerzxc1090/SubBridgeAI/releases/tag/v0.1.0-beta.8)은 공개 베타에 포함되었습니다. [이전 버전](../CHANGELOG.md) · [현재 공개판 다운로드](#다운로드) · [키 없이 저장 연습](#키-없이-시작) · [FAQ](#자주-묻는-질문)
+[빈줄 복구와 검토 사유, 토큰 가이드](https://github.com/qwerzxc1090/SubBridgeAI/releases/tag/v0.1.0-beta.9)는 공개 베타에 포함되었습니다. [이전 버전](../CHANGELOG.md) · [현재 공개판 다운로드](#다운로드) · [키 없이 저장 연습](#키-없이-시작) · [FAQ](#자주-묻는-질문)
